@@ -1,0 +1,49 @@
+One board does not prove the nominal LSI value of the STM32F0 family.
+
+base session=3682475174 CLOCK=HSE_BYPASS LSI start=40367 Hz end=40370 Hz drift=+0.01%
+PR   session=3682691662 CLOCK=HSE_BYPASS LSI start=40371 Hz end=40373 Hz drift=+0.00%
+PINRSTF also set on 32/32 IWDG resets (internal resets drive NRST, RM0360 7.1.2)
+threshold REFRESHED base |meas/pred - 1| <= 1%: prescaler step, phase <= 0.16% + LSI drift = 0.16%, below 1%
+threshold REFRESHED PR   |meas/pred - 1| <= 1%: prescaler step, phase <= 0.12% + LSI drift = 0.13%, below 1%
+threshold LIBRARY   base |meas/pred - 1| <= 1%: prescaler step, phase and LSI start <= 0.26% + LSI drift = 0.27%, below 1%
+threshold LIBRARY   PR   |meas/pred - 1| <= 1%: prescaler step, phase and LSI start <= 0.21% + LSI drift = 0.22%, below 1%
+
+MODE=REFRESHED (validated: decides the exit status)
+req_ms lib  PR/RLR  start   meas_ms  pred_ms meas/pred meas/req PINRSTF
+   100 base 0/799  0/4095     79.3     79.3    1.0005    0.793       1
+   100 PR   0/999  0/4095     99.1     99.1    1.0004    0.991       1
+   409 base 0/3271 0/4095    324.2    324.2    1.0001    0.793       1
+   409 PR   0/4089 0/4095    405.3    405.2    1.0002    0.991       1
+   410 base 0/3279 0/4095    325.0    325.0    1.0001    0.793       1
+   410 PR   1/2049 0/4095    406.2    406.2    0.9999    0.991       1
+   500 base 0/3999 0/4095    396.4    396.3    1.0001    0.793       1
+   500 PR   1/2499 0/4095    495.3    495.4    0.9999    0.991       1
+   512 base 0/4095 0/4095    405.9    405.9    1.0001    0.793       1
+   512 PR   1/2559 0/4095    507.2    507.3    0.9999    0.991       1
+   513 base 1/2051 0/4095    406.6    406.7    0.9999    0.793       1
+   513 PR   1/2564 0/4095    508.2    508.3    0.9999    0.991       1
+  1000 base 1/3999 0/4095    792.6    792.7    0.9999    0.793       1
+  1000 PR   2/2499 0/4095    990.5    990.8    0.9998    0.991       1
+  2000 base 2/3999 0/4095   1585.1   1585.4    0.9998    0.793       1
+  2000 PR   3/2499 0/4095   1980.9   1981.6    0.9997    0.990       1
+
+MODE=LIBRARY (exploratory: validates nothing)
+req_ms lib  PR/RLR  start   meas_ms  pred_ms meas/pred meas/req PINRSTF pred_start_ms follows
+   100 base 0/799  0/4095     79.3     79.3    1.0006    0.793       1         405.9 programmed
+   100 PR   0/999  0/4095     99.1     99.1    1.0005    0.991       1         405.8 programmed
+   409 base 0/3271 0/4095    324.2    324.2    1.0001    0.793       1         405.9 programmed
+   409 PR   0/4089 0/4095    405.3    405.2    1.0001    0.991       1         405.8 both
+   410 base 0/3279 0/4095    325.0    325.0    1.0001    0.793       1         405.9 programmed
+   410 PR   1/2049 0/4095    406.2    406.2    0.9999    0.991       1         811.6 programmed
+   500 base 0/3999 0/4095    396.4    396.3    1.0001    0.793       1         405.9 programmed
+   500 PR   1/2499 0/4095    495.3    495.4    0.9999    0.991       1         811.6 programmed
+   512 base 0/4095 0/4095    405.9    405.9    1.0001    0.793       1         405.9 both
+   512 PR   1/2559 0/4095    507.2    507.3    0.9999    0.991       1         811.6 programmed
+   513 base 1/2051 0/4095    406.6    406.7    0.9998    0.793       1         811.7 programmed
+   513 PR   1/2564 0/4095    508.2    508.3    0.9999    0.991       1         811.6 programmed
+  1000 base 1/3999 0/4095    792.6    792.7    0.9999    0.793       1         811.7 programmed
+  1000 PR   2/2499 0/4095    990.6    990.8    0.9998    0.991       1        1623.3 programmed
+  2000 base 2/3999 0/4095   1585.1   1585.4    0.9998    0.793       1        1623.4 programmed
+  2000 PR   3/2499 0/4095   1980.9   1981.6    0.9997    0.990       1        3246.6 programmed
+
+REFRESHED: all runs match their prediction

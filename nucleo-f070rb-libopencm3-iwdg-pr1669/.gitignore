@@ -1,0 +1,8 @@
+# Third-party clones, fetched as described in README.md
+/lcm3-base/
+/lcm3-pr/
+
+bench/build/
+__pycache__/
+*.partial
+.DS_Store
