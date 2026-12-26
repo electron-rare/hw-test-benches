@@ -1,0 +1,10 @@
+VERDICT FAIL
+phases requested: flash gdb restore
+all phases ran to their end: False
+stopped: gdb: st-util did not start listening
+stopped: restore: unplug every other ST-LINK; the target must be an STM32F070RB
+failed steps: 3
+103 read-after-gdb-load (FAIL)
+105 st-util-under-reset-listening (FAIL)
+106 identify (FAIL)
+logs: <bench>/runs/exec-20261226-215217

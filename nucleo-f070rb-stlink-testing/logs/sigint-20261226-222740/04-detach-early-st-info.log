@@ -1,0 +1,48 @@
+Failed to enter SWD mode
+Found 1 stlink programmers
+  version:    V2
+  serial:     <serial>
+  flash:      0 (pagesize: 0)
+  sram:       0
+  chipid:     0x000
+  dev-type:   unknown
+  voltage:    n/a
+2026-12-26T22:27:46 DEBUG stlink_fs_posix.c: Looking for chip description files in /opt/homebrew/bin/../share/stlink/config/chips
+2026-12-26T22:27:46 DEBUG common_legacy.c: *** looking up stlink version ***
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T22:27:49 ERROR usb.c: GET_VERSION send request failed: LIBUSB_ERROR_TIMEOUT
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T22:27:52 ERROR usb.c: GET_CURRENT_MODE send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T22:27:52 DEBUG common_legacy.c: stlink mode: unknown!
+2026-12-26T22:27:52 DEBUG usb.c: JTAG/SWD freq set to 0
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T22:27:56 ERROR usb.c: GET_CURRENT_MODE send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T22:27:56 DEBUG common_legacy.c: stlink mode: unknown!
+2026-12-26T22:27:56 DEBUG common_legacy.c: *** stlink_enter_swd_mode ***
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T22:27:59 ERROR usb.c: ENTER_SWD send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T22:27:59 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T22:27:59 DEBUG chipid.c: # Device Type: unknown
+2026-12-26T22:27:59 DEBUG chipid.c: # Reference Manual: RM0000
+2026-12-26T22:27:59 DEBUG chipid.c: #
+2026-12-26T22:27:59 DEBUG chipid.c: chip_id 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: flash_type 0
+2026-12-26T22:27:59 DEBUG chipid.c: flash_size_reg 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: flash_pagesize 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: sram_size 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: bootrom_base 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: bootrom_size 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: option_base 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: option_size 0x0
+2026-12-26T22:27:59 DEBUG chipid.c: flags 0
+
+2026-12-26T22:27:59 DEBUG chipid.c: otp_base 0
+
+2026-12-26T22:27:59 DEBUG chipid.c: otp_size 0
+
+2026-12-26T22:27:59 DEBUG common_legacy.c: *** reading target voltage
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T22:28:02 ERROR usb.c: GET_TARGET_VOLTAGE send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T22:28:02 DEBUG common_legacy.c: error reading target voltage
+2026-12-26T22:28:02 DEBUG common_legacy.c: *** stlink_close ***

@@ -1,0 +1,414 @@
+$ <work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len2049.bin 0x08010000
+# rc=0 seconds=0.2 verdict=PASS
+st-flash 1.9.0-91-ga3b7dac
+2026-12-26T21:52:18 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-src/config/chips
+2026-12-26T21:52:18 DEBUG adapter.c: *** looking up stlink version ***
+2026-12-26T21:52:18 DEBUG stlink_hw.c: stlink variant  = ST-LINK/V2-1
+2026-12-26T21:52:18 DEBUG stlink_hw.c: stlink features = 0x0dbf
+2026-12-26T21:52:18 DEBUG adapter.c: st vid         = 0x0483 (expect 0x0483)
+2026-12-26T21:52:18 DEBUG adapter.c: stlink pid     = 0x374b
+2026-12-26T21:52:18 DEBUG adapter.c: stlink version = 0x2
+2026-12-26T21:52:18 DEBUG adapter.c: jtag version   = 0x21
+2026-12-26T21:52:18 DEBUG adapter.c: swim version   = 0x19
+2026-12-26T21:52:18 DEBUG adapter.c: stlink current mode: mass
+2026-12-26T21:52:18 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-26T21:52:18 DEBUG adapter.c: stlink current mode: mass
+2026-12-26T21:52:18 DEBUG adapter.c: *** stlink_enter_swd_mode ***
+2026-12-26T21:52:18 DEBUG device.c: Loading device parameters....
+2026-12-26T21:52:18 DEBUG device.c: *** stlink_core_id ***
+2026-12-26T21:52:18 DEBUG device.c: core_id = 0x0bb11477
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-26T21:52:18 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T21:52:18 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-26T21:52:18 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-26T21:52:18 DEBUG chipid.c: #
+2026-12-26T21:52:18 DEBUG chipid.c: chip_id 0x448
+2026-12-26T21:52:18 DEBUG chipid.c: flash_type 2
+2026-12-26T21:52:18 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-26T21:52:18 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-26T21:52:18 DEBUG chipid.c: sram_size 0x4000
+2026-12-26T21:52:18 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-26T21:52:18 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-26T21:52:18 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-26T21:52:18 DEBUG chipid.c: option_size 0x10
+2026-12-26T21:52:18 DEBUG chipid.c: flags 0
+
+2026-12-26T21:52:18 DEBUG chipid.c: otp_base 0
+
+2026-12-26T21:52:18 DEBUG chipid.c: otp_size 0
+
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-26T21:52:18 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_force_debug_mode ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40015808
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00001800 to 0x40015808
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_reset ***
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_soft_reset (halt) ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0003 to 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x01000501 to 0xe000edfc
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000008 to 0xe000ed30
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x01030003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x05fa0004 to 0xe000ed0c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x03030003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00030003 at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x0000000b at 0xe000ed30
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x0000001f to 0xe000ed30
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 00030003
+2026-12-26T21:52:18 DEBUG target.c:   core status: halted
+file <bench>/runs/exec-20261226-215217/payload-len2049.bin md5 checksum: 24fea77f84f721f69be2a9e9bca8ec, stlink checksum: 0x0003ea03
+2026-12-26T21:52:18 INFO common_flash.c: Attempting to write 2049 (0x801) bytes to stm32 address: 134283264 (0x8010000)
+2026-12-26T21:52:18 DEBUG device.c: *** stlink_core_id ***
+2026-12-26T21:52:18 DEBUG device.c: core_id = 0x0bb11477
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000014 to 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000080 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x45670123 to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xcdef89ab to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG common_flash.c: Successfully unlocked flash
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000002 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x08010000 to 0x40022014
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000002 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000042 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000003 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000002 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000080 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+-> Flash page at 0x8010000 erased (size: 0x800)
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000014 to 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000080 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x45670123 to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xcdef89ab to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG common_flash.c: Successfully unlocked flash
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000002 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x08010800 to 0x40022014
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000002 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000042 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000023 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000002 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000080 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+-> Flash page at 0x8010800 erased (size: 0x800)
+
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000014 at 0x40021014
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000014 to 0x40021014
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000014 to 0x4002200c
+2026-12-26T21:52:18 INFO flash_loader.c: Starting Flash write for VL/F0/F3/F1_XL
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0003 to 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xa05f000b to 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_mem32 56 bytes to 0x20000000
+2026-12-26T21:52:18 INFO flash_loader.c: Successfully loaded flash loader in sram
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000001 at 0xe000ed30
+2026-12-26T21:52:18 INFO flash_loader.c: Clear DFSR
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000001 to 0xe000ed30
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0xe000ed28
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0xe000ed2c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000080 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x45670123 to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xcdef89ab to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG common_flash.c: Successfully unlocked flash
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000001 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000001 at 0x40022010
+2026-12-26T21:52:18 DEBUG common_flash.c: Successfully unlocked flash
+2026-12-26T21:52:18 DEBUG flash_loader.c: Finished unlocking flash, running loader!
+2026-12-26T21:52:18 DEBUG flash_loader.c: Running flash loader, write address:0x8010000, size: 2048, padded_size: 2048
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_mem32 2048 bytes to 0x20000038
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x0000aaaa to 0x40003000
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_run ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T21:52:18 DEBUG read_write.c:  (16) ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 8 0x8
+2026-12-26T21:52:18 DEBUG adapter.c:  80 00 20 ee 00 00 00 c1
+2026-12-26T21:52:18 DEBUG usb.c: r_idx (16) = 0xc1000000
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 01000009
+2026-12-26T21:52:18 DEBUG target.c:   core status: running
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 01000009
+2026-12-26T21:52:18 DEBUG target.c:   core status: running
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 01000009
+2026-12-26T21:52:18 DEBUG target.c:   core status: running
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 01000009
+2026-12-26T21:52:18 DEBUG target.c:   core status: running
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 0103000B
+2026-12-26T21:52:18 DEBUG target.c:   core status: halted
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T21:52:18 DEBUG read_write.c:  (2) ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 8 0x8
+2026-12-26T21:52:18 DEBUG adapter.c:  80 00 20 ee 00 00 00 00
+2026-12-26T21:52:18 DEBUG usb.c: r_idx ( 2) = 0x00000000
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000001 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000081 to 0x40022010
+  1/2   pages written
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000081 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x45670123 to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xcdef89ab to 0x40022004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000001 at 0x40022010
+2026-12-26T21:52:18 DEBUG common_flash.c: Successfully unlocked flash
+2026-12-26T21:52:18 DEBUG flash_loader.c: Finished unlocking flash, running loader!
+2026-12-26T21:52:18 DEBUG flash_loader.c: Running flash loader, write address:0x8010800, size: 1, padded_size: 2
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_mem8 ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x0000aaaa to 0x40003000
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_run ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T21:52:18 DEBUG read_write.c:  (16) ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 8 0x8
+2026-12-26T21:52:18 DEBUG adapter.c:  80 00 20 ee 00 00 00 61
+2026-12-26T21:52:18 DEBUG usb.c: r_idx (16) = 0x61000000
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 0103000B
+2026-12-26T21:52:18 DEBUG target.c:   core status: halted
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T21:52:18 DEBUG read_write.c:  (2) ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 8 0x8
+2026-12-26T21:52:18 DEBUG adapter.c:  80 00 20 ee ff ff ff ff
+2026-12-26T21:52:18 DEBUG usb.c: r_idx ( 2) = 0xffffffff
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000001 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000081 to 0x40022010
+  2/2   pages written
+
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000020 at 0x4002200c
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000081 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000080 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000081 at 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000081 to 0x40022010
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x0003000b at 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0003 to 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x00000014 at 0x40021014
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000014 to 0x40021014
+2026-12-26T21:52:18 INFO common_flash.c: Starting verification of write complete
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 2048 0x800
+2026-12-26T21:52:18 DEBUG adapter.c:  f4 38 88 96 09 00 01 08 fe e7 25 0f 19 71 e6 b9 7e 98 c7 f5 39 51 ad 2e 0d a8 01 76 3c 5e 78 13 dc 27 bd 6a 25 78 9b ff 50 c2 1d 27 fb e2 c1 c8 d5 0a 50 8f 7c bb c0 0f 60 c5 17 48 08 18 f5 b7 98 45 38 3e 0b e5 fc ea 3d 07 b6 fc c3 07 7a 00 5d d9 6d 17 42 9f f8 0c fd 63 9e 6b 47 6d b8 c0 60 0b e7 4c 48 6b 64 06 3d 17 fb f5 55 ae 2b 4a 3c 4e db 64 d0 b9 aa de 5a 94 14 6d 2e 6e c5 97 f0 0e fa 28 bf a8 ec 6c 8b 18 67 d8 83 ea ad 9b 22 8a e5 1e 57 11 01 5f 2b df bd bc 60 d8 2e f2 78 d7 bc fd 8b 15 73 4c f7 0b 27 d3 37 35 9d 5d 0a df 2f 14 db 15 84 db 1d a7 6b 27 e2 3c 67 40 ae 49 9f 59 cd d0 cc 41 04 36 14 a9 ac d1 e2 36 80 3b 48 4b 80 10 90 04 6e ab 8e a6 65 78 6b 51 3c 09 5f 40 f7 11 1c 79 14 0d ff 24 2a ae a5 1e 32 be 2e ba 62 ef 18 6d 22 83 05 35 38 27 aa e2 0c 4a 18 06 ff 7b c5 92 37 90 0c 66 53 4d 96 b7 b8 f3 69 f8 bd 58 d4 2e c4 7f aa 6b 7f 98 d7 c3 ce 4c 35 1d 05 a7 73 5f fd f3 87 67 1c 08 7c 1e 39 e1 c5 05 a1 02 3d 85 12 9f c6 ba ab 1d 15 00 fc 12 f1 7b f3 6a 5f 6e df 25 ac a6 71 34 a0 aa 16 29 b4 f9 1e ea 84 bb 62 23 c3 b5 65 42 df a1 a9 6d 1d 61 e7 22 cc e1 3e ad b8 ee 19 55 9f 61 7e eb ee b4 12 c5 6c dd 85 bd 28 c2 10 ea 41 d0 f9 18 d6 37 c8 61 cf 5d 74 fe bd 10 2f c0 4e c8 63 bc 39 fe 34 1d 8f 7c 11 06 9c cc 21 d5 81 ba c0 1f da 37 24 18 12 26 9c f5 07 ef b5 46 40 32 1d 63 cc 26 15 0d 55 91 d7 17 29 28 a5 bf fd 16 d5 60 a3 ca 9c 08 72 b0 94 21 74 33 e1 cd 58 a8 c6 b5 b3 e9 73 06 a6 aa fe 34 52 c7 19 81 c2 4b 67 f1 d5 9c b7 fa 8c a7 9f 8c b5 f8 17 66 65 fd ef 6e b7 43 7b b2 93 f6 b2 35 91 a8 95 07 05 da 89 ad 69 51 c6 9e 07 21 d7 a3 fb dd 90 d0 df 5f 8c 1b 5d 91 7a 0a d6 77 1b 7e ee aa fe f4 9f 52 07 ce 4b 86 78 2a 36 a5 a1 a7 9b 9b a0 d8 4b 13 4e f4 a9 22 11 57 98 30 78 2f 6b 37 02 31 79 41 a8 6d 45 82 0b fc 4d cf 7b 2c e0 d5 ba c3 56 a4 fe 75 5f 3d 12 67 60 16 80 05 81 1e a4 e7 9e 5d b4 48 3f c3 10 21 fd 0e 27 2e 14 cd aa 4f 55 a7 91 c8 04 51 57 f5 59 2f a5 6b 32 dd eb 78 3a 64 15 cd a5 c5 38 9f f8 3b 7a e1 1a 4a ef bf 56 25 3c d3 8c cd fd 8b 58 ad 0c af b2 37 89 94 1a ac 91 f4 56 85 23 f2 15 e9 6c 99 02 52 2a bd 95 49 13 d3 c0 55 de df 02 b0 a5 42 7e dd 97 4b eb ed c8 a7 c7 62 52 94 6a d9 db 28 0f ff fb 5b 23 9f bc 1b 20 8e a7 82 c9 75 fe b3 c5 db 82 7d 1a 97 a8 c2 81 07 19 b1 d4 8f d7 ca fe a0 4a 95 8b 25 46 ef c2 9e c0 a6 0a 1b f3 30 bc dc 31 27 96 cf 57 9e ee dd 4e fa 52 50 0c 4e b4 bb 69 67 a2 8d 6f a8 51 e1 6d 20 3f 71 5a db cc 7a 5d b1 e0 8f 15 42 d8 e3 33 75 f6 3b f5 cc 89 3a 35 5d 20 ef a3 3e e2 91 f4 ae 69 8d 03 b1 34 a9 69 40 3a 15 92 c7 03 05 08 d4 00 94 4b 33 8e 73 d5 f7 00 bf f3 62 c5 99 27 e7 10 b2 68 26 27 57 3b 3d 77 75 12 ec 74 79 cd 5d 6b 5b e0 4a 35 79 a1 16 a0 06 4a ee 63 15 42 9f 56 26 f0 f6 da 1f 78 07 65 d3 67 6a b1 42 46 2a 37 da ca e5 2c 1a 43 59 ba 0b 06 6d 36 1b 3e ec 1c 45 5e 29 ea e0 80 12 60 ed 8f e7 e2 6f bf f7 ce 9a 9c 1f 0d 6b 29 2f 21 ad 0f 54 28 75 ef a6 cb 49 00 d8 4f c6 a8 ce 7e e5 f7 05 f1 2f f5 65 8c fa 61 95 92 7b 4a 3c c8 0e 42 1e 7b 16 ff 6a 7e 82 04 0a 8e 7b d0 21 99 99 35 a5 ac a7 e0 c8 10 91 3a e4 11 e4 0b 5b bc 48 dc 8d e2 01 88 c5 cc 30 07 f0 38 c4 ff 56 1f 91 6b 8e 05 ca ca b2 13 57 b1 96 4a 5e 68 e1 bd 8a da 63 a9 af 21 e1 74 5f 35 d9 20 56 09 a6 97 d2 3b 26 f7 79 3a 41 83 e1 ec 21 38 e9 d8 e2 03 66 1a 59 30 81 0b 3a 8b e8 13 6b 87 db 69 a1 fc d9 64 99 46 c0 95 f8 39 11 b7 22 42 32 c2 fa 7c 46 62 6f 19 13 45 4a d2 0b 6c 3c e9 cd 3b ed 18 0d 70 0b b1 6a d2 74 4c 7a 6d ef e2 70 43 2c 2b 87 17 37 fb 11 bc bd c5 bb f9 66 bc 45 48 5e 77 7d 95 1d b6 d6 c2 f4 12 90 07 b9 62 de 48 08 1a 90 d5 f7 67 55 dc da e3 39 4e bd 3e e7 c0 02 a2 40 0d e2 89 d3 83 14 2e 49 d7 71 34 ba d6 b0 85 04 eb 52 0b ac ce bf 89 ca 93 1e 93 55 6a af 07 7b c9 6f 9e 64 79 aa f5 2f 88 1d dc 1c f2 de 36 f3 f8 2d 8b 94 4a 5f 0a 1a 73 a9 1b b4 06 fa c2 4c 68 7b 0b cc 77 c3 fd a9 d7 34 54 3e 3e ee eb 87 1d a0 c3 dc 5a 57 fa e3 07 b8 85 ae d0 fa 16 6b 5e 0b f6 25 95 8d 4d 58 fc 29 ed 5e b0 49 7b e6 0e 34 4e 6c d6 b6 d7 e9 c5 d3 dc 8c b7 81 82 12 c7 46 e3 fc 84 7b a9 ad 24 2d 5e 2f cd a3 b8 32 5e fa 8e bc 2a d2 39 f7 d6 f5 09 9f b9 a6 de 29 36 9f b3 1c 28 ed fe 89 59 4e f3 1f 12 2f 78 67 4d 01 6d 8c f1 0c 66 c1 72 52 c0 d4 2e c5 c3 26 4d 7e 90 b3 f7 81 b1 06 14 2f a5 21 d9 f2 53 8c c1 f2 cd 7f 60 4e 09 6a 92 cf 07 cc 01 08 aa 9b 9f ee 86 ae d0 7f 32 3d 90 3c 4e 3b 96 6c ca 46 53 3d 0c ff 3c 89 1c 11 a4 13 96 23 f1 36 9f 20 36 45 de 6d 05 63 5b af 54 15 61 74 ff d0 5a 31 24 52 00 13 ca 38 7b f2 02 27 f6 d3 a8 1b 1d 16 17 76 39 97 78 2b e3 65 21 f2 bc 4a e2 8f 7f 79 51 9a 5e 8e fc 7e 3f 35 a1 fd ea e6 ea 39 82 08 8c 0a 02 03 75 88 f0 db ed e4 74 fc 53 43 9d 69 9c c4 b4 bc 98 17 df 99 ae d1 ae 5a 03 a2 15 c6 32 56 22 66 7a d6 c3 f5 b4 da c6 fe 47 a0 3e b0 58 44 54 05 5b f0 3c af f8 d9 fa 6d a7 0a 93 8b 13 e3 4c 82 d8 93 3c 85 d9 c4 a3 17 be 9d 40 ca 61 f1 ef c2 d6 80 2f aa 68 3a 87 80 c5 96 57 23 70 1f 22 14 9c 6d 92 23 4a 5f 7a 1b 81 c6 25 8f fc f4 16 0a d5 12 9c b1 e4 fa 44 e2 12 41 ba 17 98 a5 3e 74 3d d0 3d f9 86 cd df 06 ad 1f f3 f8 2d ac 8e 12 ec 93 b3 41 0d 28 60 d8 4e b1 38 fe 3b c0 37 cf 65 d0 95 72 da cb 6e 4c 6c bd 61 9c a5 00 a6 cc c0 cc 93 11 64 f2 e9 b8 9c 14 44 87 b1 79 f1 ff 94 90 61 23 0a 4a ab b3 5a da c4 5a 28 0c 6f 78 1d be 27 de 7e 46 0f 97 1b 1d ef 91 58 8c 70 5d a9 20 35 1d 78 b9 4e cc 01 17 77 bf 32 79 5c 20 0c 1c ff e8 f0 8f 44 f6 b8 3e 00 f1 20 13 93 a9 cb 92 f7 21 d9 5e 0c 3e 32 e4 96 d4 ff ba 8f dd c2 35 92 c3 a2 ae 28 a2 54 8c c2 c6 38 3a 46 e3 39 2c 85 21 5c 99 ed 35 40 87 9b ca 8a 6b 11 96 0c 66 a6 21 2b 66 5e 06 df 68 f4 81 59 89 c2 7f 03 74 1e 04 25 39 3e cb 73 52 0a 83 25 3f 0f 70 22 4c c1 d4 9a 08 3c 20 4f fd 2a b1 69 4c 0b 19 bf b7 fc 82 bf 3d 20 3c 57 ae 14 af 04 dd b0 b6 80 3e 1b f0 a4 c9 8d 76 38 73 39 50 d5 b7 de 6f 96 82 32 da 6f c0 94 dc e5 24 4a d7 2f c1 56 84 22 28 98 70 98 3d ca b5 7d 55 04 ca 63 6e 9b 00 66 4c e7 c0 bf e9 ee 2d 16 41 57 07 e7 5f 83 06 a5 39 bf c0 aa 83 ac a2 31 d6 d3 d5 8c 61 d7 78 dc 75 5e e6 34 a0 36 f3 cb 87 c7 47 92 22 51 3a 7e fe 02 ae 63 83 fd 0d 0f d6 74 be 3a c6 55 c7 c3 2e 9a 73 7c 6d 5a 79 15 40 62 e9 25 33 c7 13 e4 3c 41 99 04 68 88 e3 f6 44 6a 29 6b ed 81 0e 34 a2 f1 db 5d ed 98 fc 88 65 d7 d2 e5 6f 03 1b 39 7c 7c 20 90 07 20 03 af bb 2e eb
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 4 0x4
+2026-12-26T21:52:18 DEBUG adapter.c:  5b ff ff ff
+2026-12-26T21:52:18 INFO common_flash.c: Flash written and verified! jolly good!
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x08010009 at 0x08010004
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_run ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T21:52:18 DEBUG read_write.c:  (16) ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 8 0x8
+2026-12-26T21:52:18 DEBUG adapter.c:  80 00 ff ff 00 00 00 81
+2026-12-26T21:52:18 DEBUG usb.c: r_idx (16) = 0x81000000
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 01000001
+2026-12-26T21:52:18 DEBUG target.c:   core status: running
+2026-12-26T21:52:18 DEBUG adapter.c: *** stlink_exit_debug_mode ***
+2026-12-26T21:52:18 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0000 to 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x01000401 at 0xe000edfc
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x01000000 to 0xe000edfc
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00000008 to 0xe000ed30
+2026-12-26T21:52:18 DEBUG adapter.c: *** stlink_close ***

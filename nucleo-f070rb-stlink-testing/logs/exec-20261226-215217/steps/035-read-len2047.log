@@ -1,0 +1,72 @@
+$ <work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len2047.bin 0x08010000 0x800
+# rc=0 seconds=0.1 verdict=PASS
+st-flash 1.9.0-91-ga3b7dac
+2026-12-26T21:52:18 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-src/config/chips
+2026-12-26T21:52:18 DEBUG adapter.c: *** looking up stlink version ***
+2026-12-26T21:52:18 DEBUG stlink_hw.c: stlink variant  = ST-LINK/V2-1
+2026-12-26T21:52:18 DEBUG stlink_hw.c: stlink features = 0x0dbf
+2026-12-26T21:52:18 DEBUG adapter.c: st vid         = 0x0483 (expect 0x0483)
+2026-12-26T21:52:18 DEBUG adapter.c: stlink pid     = 0x374b
+2026-12-26T21:52:18 DEBUG adapter.c: stlink version = 0x2
+2026-12-26T21:52:18 DEBUG adapter.c: jtag version   = 0x21
+2026-12-26T21:52:18 DEBUG adapter.c: swim version   = 0x19
+2026-12-26T21:52:18 DEBUG adapter.c: stlink current mode: mass
+2026-12-26T21:52:18 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-26T21:52:18 DEBUG adapter.c: stlink current mode: mass
+2026-12-26T21:52:18 DEBUG adapter.c: *** stlink_enter_swd_mode ***
+2026-12-26T21:52:18 DEBUG device.c: Loading device parameters....
+2026-12-26T21:52:18 DEBUG device.c: *** stlink_core_id ***
+2026-12-26T21:52:18 DEBUG device.c: core_id = 0x0bb11477
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-26T21:52:18 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T21:52:18 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-26T21:52:18 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-26T21:52:18 DEBUG chipid.c: #
+2026-12-26T21:52:18 DEBUG chipid.c: chip_id 0x448
+2026-12-26T21:52:18 DEBUG chipid.c: flash_type 2
+2026-12-26T21:52:18 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-26T21:52:18 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-26T21:52:18 DEBUG chipid.c: sram_size 0x4000
+2026-12-26T21:52:18 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-26T21:52:18 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-26T21:52:18 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-26T21:52:18 DEBUG chipid.c: option_size 0x10
+2026-12-26T21:52:18 DEBUG chipid.c: flags 0
+
+2026-12-26T21:52:18 DEBUG chipid.c: otp_base 0
+
+2026-12-26T21:52:18 DEBUG chipid.c: otp_size 0
+
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-26T21:52:18 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_force_debug_mode ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40015808
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0x00001800 to 0x40015808
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 01030003
+2026-12-26T21:52:18 DEBUG target.c:   core status: halted
+2026-12-26T21:52:18 INFO file_io.c: read from address 0x08010000 size 2048
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_mem 2048 bytes from 0x08010000 ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 1024 0x400
+2026-12-26T21:52:18 DEBUG adapter.c:  05 1d 99 4e 09 00 01 08 fe e7 f1 ab 47 f2 0d a4 33 75 a2 25 7d cb 3a 78 40 c0 67 2c 17 58 d8 66 ea 08 26 99 95 e3 fe b6 b0 b5 1b d2 2d fd f0 d7 69 42 90 27 e4 a1 eb 0b 83 a9 43 7d 7f 2e 64 80 27 9d 5d 22 0e f7 7b a4 dc 5f 66 7f 76 07 db c8 69 08 4c 51 11 d6 65 25 b4 e2 de f4 ac 54 cc 2a 3e 88 9d 95 a5 7f 6f 1e c1 11 98 bf 29 cf f0 2a 35 c7 bf 6a 79 7e 72 35 c4 f7 c6 d6 c7 c6 60 a8 e6 bd 9c af 86 dd ac 33 3f 64 ab 82 0d 45 c4 2b 63 79 a0 53 10 ca 64 cc b6 c6 c7 be 87 76 9f c0 e4 ff 57 c7 8c 21 20 66 ce be 4a a7 63 ea 45 84 35 74 16 3a 7f 16 3f 1e 29 18 a7 01 16 70 94 c4 61 76 c5 ed ea 42 8e 81 ed cc e4 eb 92 5c 2e 0b 1b af 9d 2e 30 64 c3 0c 64 33 51 ca 34 94 6d 17 b7 29 fc e6 97 8b 15 0b 5c b4 6f 54 7c db 52 a0 6f 0d dc 8a 61 24 a1 4c 70 51 ee db 4d 0d d3 f9 de 5b cf 58 ea f9 c7 36 4c 78 f5 12 62 3d 92 cf 24 15 62 26 f3 12 a7 5f 1a f5 1d 57 1d cd 52 13 33 e0 f3 0c 07 98 fb 19 fa 15 86 7e 24 15 dd 04 50 6b 49 ac f0 93 c3 7d 00 fb 62 3b 2c 77 a0 28 f2 f4 5f 4c 4f 16 0f 53 92 2a dd aa 10 88 08 a1 da 4a a7 ab 34 8f 7c 02 8e 5e 27 8f 72 a5 47 ab a7 72 2a 63 28 5d 1d f0 a6 cc 58 d3 cd 5d 84 c3 70 8c 5b a4 3c 78 47 7f 49 1e 61 9c bb f7 83 6f 93 aa 5a 11 b8 d8 b6 f6 dc a6 57 c1 43 4a 95 f1 b9 44 bf a3 05 a3 9b 03 17 ab 8e 3c e5 9d 1a 65 f6 48 94 45 38 61 08 3b a9 6b 6a 68 2c d9 74 74 a6 6f e2 24 ce a0 e9 c5 a9 38 ee 09 6f 40 81 29 51 26 b6 19 1b 0e 76 99 63 f1 ac 8e 2e ab 74 c6 89 f2 fe 11 57 e2 55 af 3b 72 e2 11 a1 f9 eb 1a 76 07 2e bb 3b 6e 8c 85 22 9e cd d4 0c dd 95 e1 a2 6f 1a 3e 6f c8 c7 d3 34 e5 86 46 47 6a 97 8d 10 0f bc 8f 05 3b 62 d8 24 ea 46 89 0a 24 ab a3 51 44 7d 98 7e 9c f0 7c a3 c4 47 cf cd 2e e6 ca 0e a5 b9 8d 2f 8b aa 23 42 d0 b0 8a 5e d9 c1 2b 8f 04 9d f3 81 0d a9 cb 0a 67 a4 ef 2d 3b 00 48 df f2 ee 2e 15 81 99 5c 48 ce ae 3f fd 51 13 f2 d7 05 17 0b b8 3b 0c 7f e8 9d 9e 90 9c 5d da 34 b3 be 72 cd 64 11 18 f7 ca 27 94 31 1d 6d 72 e6 f3 df b0 cb 74 d6 95 2f 2a af 59 86 ab 00 f5 f9 c9 7d d7 5d 18 c1 1b 7a bc ca 5f 56 46 be b1 01 11 ea e3 4e c4 6f c5 8d 83 77 88 bb 3a f4 b2 ce 94 14 2b c7 0d 2e b9 d7 59 2d 4e 5f bc 08 ee fd 3e bd ee db ae 3a 76 6a ba 04 94 ad d2 17 e7 e9 a2 3e ef d5 fd b9 15 67 b4 a0 fa f3 73 ca ea 09 01 34 20 ec b3 ec 94 da 29 e0 6d a6 6d 02 40 68 e2 cf dd ef 44 7f 2d 5c 52 25 7a 02 88 3f a3 00 02 cc e6 af c8 b8 a1 6a ee a1 38 7c 4a 7e 8a 1a 68 ba f1 64 91 bc 42 58 59 dc 13 f0 33 a9 46 d8 8d 18 82 73 48 48 d6 06 02 71 a3 07 c7 a7 7b e8 34 50 f2 18 19 33 cb ee f5 d3 07 1f 30 fb 46 24 5e 2a 64 5c ad 5f 30 7b fa 80 02 84 af 7f 7d 68 ff 7a 33 15 52 9a 1b 42 6d 47 b5 03 b1 3d fb fa a4 aa cb 85 b6 7f a7 37 4e 37 fc 88 28 9c 9d c2 2b d9 7c bb f9 01 a4 78 e1 18 42 2f 8a c4 b9 31 19 df 86 5c c3 dc e1 33 78 36 67 bc 99 c9 a4 ad 72 aa 86 96 26 70 04 ae 57 4b 46 1f 86 dd e3 07 72 cc 42 d0 a6 f0 28 bc 7f 75 f4 de 38 4f 06 71 40 91 a0 9c 3a 5c 3d c3 67 c1 13 e8 69 92 4c 23 a5 7c 21 2e e4 37 a4 a6 66 b6 1d a9 1e 61 da 40 bf e1 b6 a5 39 fa ea 39 e5 b4 8b 0f ba d7 54 0a 8f f9 81 0f 1a a8 d1 4c e9 ba 7b e1 f9 a9 d5 ce c8 8b 48 03 64 2c a9 59 88 d5 bc 7b e8 42 0d 0d 14 2a f9 5f 8d ce b8 d2 88 fe f0 10 b2 94 a3 0a
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 1024 0x400
+2026-12-26T21:52:18 DEBUG adapter.c:  8c d6 20 ee 1e f3 0c 21 c1 96 12 54 52 6d d9 f3 94 3b 71 0a 84 91 ab 10 c3 6f 8e 2a 3e d4 5c e7 1c 62 68 0f 4a 41 51 c5 af 36 bc 15 6f ee 26 2c 8f ef 0d 16 35 fb 6a 40 af 30 99 0e 96 0c 89 d1 1b a5 93 2a 5b a0 fe 6a 87 14 05 61 94 9c 1a 5b 6c cc 16 72 a6 d0 c3 c8 62 43 87 62 0e b8 97 2d da e0 c4 2f 22 43 d6 bb e6 bc 69 32 01 0e bf ab af 4f a5 cf b9 ce 4f 19 a3 02 49 7f 5d 42 43 ab 1d 46 ec 17 01 52 33 8f 98 e8 3d a2 d5 8b 9e 80 a2 0c 04 25 6d 67 3c fa 86 ed 48 53 9c 4d 0e 40 7d 49 fb 6f e6 05 88 25 3d 07 1c a3 ed c4 1f 74 31 a1 09 f4 b5 3f c6 a5 83 d0 01 65 6d 93 5b ba 6b ed 55 c2 b7 4a 7a 77 6e ba 5f d3 c9 72 c2 63 39 19 22 9c 03 71 bf 62 f1 94 ef 15 38 c4 19 be ea 28 1d 42 57 0e 22 44 42 f3 69 2a fd 62 94 a3 2e 34 b6 cc 67 c1 39 22 8f af 69 60 42 75 0a ff ca 75 f4 24 65 f2 8f 5a db fe 39 b4 a4 f0 f1 98 46 a6 24 cd c7 88 75 86 17 4d cb 98 e9 cb 4f 32 01 e1 d0 5d 0c c4 42 85 95 8a a4 a0 0b f3 ca a7 de 20 b8 f9 12 86 13 00 d9 d3 77 61 19 cc 26 b3 17 23 a3 7f 8c 55 8c 93 be ab 42 e2 2b 8d d0 8c f8 0a 8d f4 03 8e 6b 26 a3 45 e6 71 c2 90 cb 69 a2 fb 8f dd 53 2a cc b7 9c d8 3b 4f 87 6e 8e 63 16 91 20 b4 91 9e 5a cf 7c 5b d7 27 a3 ec 2e 55 15 5f 55 be 50 7a f7 d6 e9 80 77 35 14 a4 1e 36 99 67 e0 2a b8 9b 17 db d9 ee 36 71 c9 d9 92 58 95 46 49 d9 36 fb 80 58 21 60 22 ef 8a 6d 80 5f 3c 2f f2 79 e6 f0 21 41 2f e1 6d 25 74 51 a2 a3 5d a9 b1 95 48 96 d5 8c f1 6d 3e 9b e9 03 08 e0 ef 2b ba 66 4e 65 3a f5 4b 3d 67 14 1c 16 40 16 41 ca e2 3a 3b d9 c7 2a 2d 93 48 0f 0e c4 96 24 ef 30 59 52 c2 fb ec 27 23 ce 6d 2a 7b 87 cc c7 3b cf c9 38 ab 0d 9b 82 0d 90 8c 72 8b 8a 82 67 60 ad 45 ce b8 67 d4 66 9f 43 e0 e4 5d 3b e0 50 76 5d 9e 7f c3 36 dd 00 77 d1 2f f3 2a 0c d1 56 51 d7 4c de 81 1c 69 65 4c c6 ab ee 57 4d d6 27 8b c7 47 aa 6f 48 d5 13 16 52 a4 e9 57 86 91 fa fa 70 2c a7 53 b8 50 06 54 55 6c 2c 8c d0 5b 48 81 e5 01 34 0a 3f 38 01 a7 99 61 32 9f 2d e8 b2 43 ac 3f ee e1 43 ea 44 0a b1 3d 9b a2 86 89 37 75 ed 3f a2 48 8a dd 28 d4 37 6b 3d b2 aa 50 86 ec 6d 67 bd 22 5f a3 04 8c 29 a9 71 1e 42 69 c6 49 76 da 81 10 a9 99 14 da 22 5e 96 4c 4d 04 31 13 b4 18 ad 4d 8e 2d 1f 79 4b ad 8e 5a b7 ba 87 39 4f 6b 1b 90 90 d0 8e 5d 34 77 5b 47 7d f9 85 d1 fe 0c 40 5c a1 b3 45 72 dd 6a 90 8b 9c 40 e3 19 4b f8 f0 2f ca 38 dd 0d b0 97 1f d3 d8 ab 74 5e bf ce f0 8c cf d2 0b ed 24 a0 79 90 dc 03 d0 0b 89 9a 56 ec d0 ea 59 40 54 4c 20 a8 cc da a8 be 4e f3 b1 ad a4 25 d0 31 44 d3 b4 50 6f 04 59 3c 2c 5a d7 49 e3 1f 6e f4 63 9a d9 a6 86 03 1a 54 90 3f 7c c4 4e 40 fd b9 20 26 82 96 13 35 89 2a 86 3a 30 f6 ef 3f 47 6d 6d 5a 5e 16 9a f6 ae 21 f6 8a f8 2a cf 5d a9 d1 8d 41 bb 52 51 cc 75 18 c9 60 c3 34 fd 2e 1b 21 92 3f f3 4d af 68 09 80 42 bf a6 32 eb 47 dc 03 53 2d 50 9d 1f 54 ef 5b 03 2a 3b 67 af 25 c1 58 e2 67 44 93 78 ad c9 6e 85 f6 6e bd 41 00 dd 2d 2f 6c d3 3b 7f cf 5e 59 14 7b b3 bd 2d 67 22 39 a2 d8 48 a7 4b 13 48 80 35 14 da 8b 3b 6a ff 6a fd bc 48 bc 88 1d 56 d2 be 97 40 81 e7 c8 a8 47 9c fa 23 6a 65 6a 71 73 be 54 8d 97 b8 96 06 08 e0 3d 29 7d 3a 23 82 0b 23 34 8b 2a 6b 8a 97 c7 7c c0 5a 15 52 51 9f 71 1b 3b d7 da 79 c9 1a 1b ba f6 ab 8d 50 bf ff
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_status ***
+2026-12-26T21:52:18 DEBUG usb.c: core status: 00030003
+2026-12-26T21:52:18 DEBUG target.c:   core status: halted
+2026-12-26T21:52:18 DEBUG target.c: *** stlink_run ***
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T21:52:18 DEBUG read_write.c:  (16) ***
+2026-12-26T21:52:18 DEBUG adapter.c: data_len = 8 0x8
+2026-12-26T21:52:18 DEBUG adapter.c:  80 00 20 ee 00 00 00 81
+2026-12-26T21:52:18 DEBUG usb.c: r_idx (16) = 0x81000000
+2026-12-26T21:52:18 DEBUG adapter.c: *** stlink_exit_debug_mode ***
+2026-12-26T21:52:18 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0000 to 0xe000edf0
+2026-12-26T21:52:18 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edfc
+2026-12-26T21:52:18 DEBUG adapter.c: *** stlink_close ***

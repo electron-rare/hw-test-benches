@@ -1,0 +1,1 @@
+image check: accepts the image itself, rejects an image at the option base and an empty one

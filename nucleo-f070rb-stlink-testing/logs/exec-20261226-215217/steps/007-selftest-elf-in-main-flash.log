@@ -1,0 +1,1 @@
+the loadable segments of fw.elf are exactly fw.bin from 0x08000000

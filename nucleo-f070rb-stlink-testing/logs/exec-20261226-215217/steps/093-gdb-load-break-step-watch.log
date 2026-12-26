@@ -1,0 +1,47 @@
+$ ~/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261226-215217/gdb-load-break-step-watch.gdb <bench>/runs/exec-20261226-215217/fw/fw.elf
+# rc=0 seconds=1.6 verdict=PASS
+<signal handler called>
+Loading section .isr_vector, size 0x40 lma 0x8000000
+Loading section .text, size 0xa0 lma 0x8000040
+Loading section .data, size 0x4 lma 0x80000e0
+Start address 0x08000070, load size 228
+Transfer rate: 1 KB/sec, 76 bytes/write.
+Section .isr_vector, range 0x8000000 -- 0x8000040: matched.
+Section .text, range 0x8000040 -- 0x80000e0: matched.
+Section .data, range 0x80000e0 -- 0x80000e4: matched.
+VEC0=0x20004000
+Breakpoint 1 at 0x8000044: file <bench>/fw/main.c, line 18.
+Note: automatically using hardware breakpoints for read-only addresses.
+
+Breakpoint 1, tick () at <bench>/fw/main.c:18
+18	    loop_count++;
+0x08000046	18	    loop_count++;
+STEPI_MOVED=1
+19	    if ((loop_count & 0x3FFu) == 0u) {
+Hardware watchpoint 2: watched
+
+Program received signal SIGTRAP, Trace/breakpoint trap.
+tick () at <bench>/fw/main.c:22
+22	}
+WATCHED=0x400
+WATCH_PC_IN_TICK=1
+
+Program received signal SIGTRAP, Trace/breakpoint trap.
+tick () at <bench>/fw/main.c:22
+22	}
+WATCHED_AGAIN=0x800
+WATCH_AGAIN_PC_IN_TICK=1
+RESET_PC_OK=1
+MAGIC_CLEARED=0
+LOOP_SPOILED=0xf0000000
+Breakpoint 3 at 0x8000044: file <bench>/fw/main.c, line 18.
+
+Breakpoint 3, tick () at <bench>/fw/main.c:18
+18	    loop_count++;
+MAGIC=0x57ac0de5
+LOOP_AT_BREAK=0
+LOOP_SPOILED_AGAIN=0xf0000000
+PC_IN_TICK_BEFORE_JTAG_RESET=1
+JTAG_RESET_SEEN=1
+pc             0x8000070           0x8000070 <Reset_Handler>
+END=1

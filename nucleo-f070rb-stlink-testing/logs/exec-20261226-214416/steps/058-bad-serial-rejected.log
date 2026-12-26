@@ -1,0 +1,5 @@
+$ <work>/stlink-build/bin/st-flash --debug --serial 00DEADBEEF00DEADBEEF0000 read <bench>/runs/exec-20261226-214416/never.bin 0x08000000 4
+# rc=255 seconds=0.0 verdict=PASS
+st-flash 1.9.0-91-ga3b7dac
+2026-12-26T21:44:19 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-src/config/chips
+2026-12-26T21:44:19 WARN usb.c: Couldn't find any ST-Link devices

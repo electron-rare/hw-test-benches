@@ -1,0 +1,6 @@
+$ ~/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261226-220004/gdb-detach-info.gdb <bench>/runs/exec-20261226-220004/fw/fw.elf
+# rc=1 seconds=0.2 verdict=INFO
+Reset_Handler () at <bench>/fw/main.c:24
+24	void Reset_Handler(void) {
+<bench>/runs/exec-20261226-220004/gdb-detach-info.gdb:4: Error in sourced command file:
+Remote doesn't know how to detach

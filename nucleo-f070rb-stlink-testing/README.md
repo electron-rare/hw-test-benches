@@ -1,0 +1,61 @@
+# stlink `testing` on a NUCLEO-F070RB
+
+Hardware test of the `testing` branch of
+[stlink-org/stlink](https://github.com/stlink-org/stlink) at `a3b7dac`, asked
+for in issue 1519 before the v1.9.1 release candidate.
+
+- Board: NUCLEO-F070RB, on-board ST-LINK/V2-1 with firmware V2J33S25, target
+  STM32F070RBT6 (chip id 0x448).
+- Host: macOS 27.3 on Apple silicon, libusb 1.0.30, arm-none-eabi-gdb 13.2.90.
+- Date: 2026-12-26.
+
+## What is here
+
+| Path | Content |
+|---|---|
+| `bench.py` | the bench: phases `probe` (read only), `flash`, `gdb`, `restore` |
+| `repro_sigint.py` | loop that stops st-util with SIGINT after a gdb session |
+| `fw/` | the bare-metal test image the bench loads (228 bytes, touches no pin) |
+| `logs/exec-*/` | one directory per run of `bench.py`: `RESULTS.tsv`, `VERDICT.txt`, `steps/*.log` |
+| `logs/sigint-*/` | one directory per run of `repro_sigint.py`: `SUMMARY.txt` and the st-util, gdb and st-info output of each cycle |
+
+In the logs the serial number of the probe is replaced by `<serial>`, the
+bench directory by `<bench>` and the directory of the stlink build by `<work>`.
+The default paths in the two scripts match the layout used for these runs;
+pass `--stlink-bin`, `--chips-dir`, `--gdb` and `--fw-dir` for another one.
+
+## Runs
+
+| Run | What | Verdict |
+|---|---|---|
+| `exec-20261226-214416` | `probe`: connect, under reset, hot plug, 13 SWD frequencies, backup | PASS, 63 steps |
+| `exec-20261226-215217` | `flash`, then `gdb` | `flash` passed; FAIL in `gdb`: 3 steps after the probe stopped answering |
+| `exec-20261226-215500` | `restore` after replugging the board | PASS |
+| `exec-20261226-220004` | `gdb` again, then `restore` | PASS, 52 steps |
+| `sigint-20261226-215635` | SIGINT loop, `testing`, 3 cycles per variant | probe dead on cycle 11 (`detach`, immediate SIGINT) |
+| `sigint-20261226-221434` | SIGINT loop, `testing`, immediate SIGINT only | 0 in 10 after `disconnect`, probe dead on the first cycle after `detach` |
+| `sigint-20261226-222740` | same loop with the released v1.9.0 | st-util aborted on cycles 2 and 4, probe dead on cycle 4 |
+
+`bench.py` was changed after `exec-20261226-215217`: it now waits before
+stopping st-util. The version here is the later one.
+
+## What it shows
+
+- Connect, erase, program with odd lengths, range checks, st-util with gdb:
+  see `RESULTS.tsv` of each run.
+- A SIGINT that reaches st-util right after a gdb session ended with `detach`
+  can leave the ST-LINK unresponsive until it is replugged. In the st-util log
+  the signal handler runs USB commands while one is pending
+  (`LIBUSB_ERROR_BUSY`), libusb asserts and st-util aborts.
+- Not covered: WAIT retries, DP/AP register access, several adapters, option
+  byte writes, writes shorter than 10 bytes. Option bytes were only read.
+- One board, one host.
+
+## How this was made
+
+The bench was written and reviewed with AI agents, then run on a physical
+NUCLEO-F070RB.
+
+## Licence
+
+MIT, see `LICENSE` at the root of this repository. stlink is not included.

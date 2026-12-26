@@ -1,0 +1,17 @@
+$ <work>/stlink-build/bin/st-info --probe
+# rc=0 seconds=13.4 verdict=FAIL
+# missing expected text: 'chipid:     0x448'
+# missing expected text: 'flash:      131072 (pagesize: 2048)'
+# missing expected text: 'sram:       16384'
+libusb: warning [darwin_transfer_status] transfer error: timed out
+libusb: warning [darwin_transfer_status] transfer error: timed out
+libusb: warning [darwin_transfer_status] transfer error: timed out
+libusb: warning [darwin_transfer_status] transfer error: timed out
+Found 1 stlink programmers
+  version:    V2
+  serial:     <serial>
+  flash:      0 (pagesize: 0)
+  sram:       0
+  chipid:     0x000
+  dev-type:   unknown
+  voltage:    n/a

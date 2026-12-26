@@ -1,0 +1,107 @@
+step	name	rc	verdict	seconds	command
+001	selftest-markers	-	PASS	0.0	marker lines: exact value passes; longer number, duplicate and missing marker fail
+002	selftest-payload	-	PASS	0.0	payload carries a reset vector that points at its own `b .`
+003	selftest-set-freq-pattern	-	PASS	0.0	frequency command: a retried WAIT is accepted, a final wait error and a transfer error are not
+004	selftest-pages	-	PASS	0.0	page rounding
+005	selftest-image-check	-	PASS	0.0	image check: accepts the image itself, rejects an image at the option base and an empty one
+006	selftest-ihex-in-main-flash	-	PASS	0.0	fw.hex holds exactly the 228 bytes of fw.bin from 0x08000000
+007	selftest-elf-in-main-flash	-	PASS	0.0	the loadable segments of fw.elf are exactly fw.bin from 0x08000000
+008	selftest-image-vectors	-	PASS	0.0	test image: initial SP at the top of SRAM, Thumb reset vector inside the image
+009	identify	0	PASS	0.1	<work>/stlink-build/bin/st-info --probe
+010	identify-serial	-	PASS	0.0	serial and ST-LINK firmware version parsed from st-info --probe
+011	identify-firmware	-	PASS	0.0	ST-LINK firmware V2J33S25; frequency setup needs J22 or later
+012	backup-trusted	-	PASS	0.0	two full read-outs match the recorded sha256, option baseline present
+013	backup-same-probe	-	PASS	0.0	the backup was read through the ST-LINK that is plugged in now
+014	option-read-before-flash	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/option-before-flash.bin 0x1ffff800 0x10
+015	option-bytes-unchanged-before-flash	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
+016	write-len11	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len11.bin 0x08010000
+017	read-len11	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len11.bin 0x08010000 0x800
+018	compare-len11	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+019	write-len13	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len13.bin 0x08010000
+020	read-len13	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len13.bin 0x08010000 0x800
+021	compare-len13	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+022	write-len15	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len15.bin 0x08010000
+023	read-len15	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len15.bin 0x08010000 0x800
+024	compare-len15	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+025	write-len255	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len255.bin 0x08010000
+026	read-len255	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len255.bin 0x08010000 0x800
+027	compare-len255	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+028	write-len1023	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len1023.bin 0x08010000
+029	read-len1023	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len1023.bin 0x08010000 0x800
+030	compare-len1023	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+031	write-len1025	0	PASS	0.3	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len1025.bin 0x08010000
+032	read-len1025	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len1025.bin 0x08010000 0x800
+033	compare-len1025	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+034	write-len2047	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len2047.bin 0x08010000
+035	read-len2047	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len2047.bin 0x08010000 0x800
+036	compare-len2047	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+037	write-len2049	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len2049.bin 0x08010000
+038	read-len2049	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len2049.bin 0x08010000 0x1000
+039	compare-len2049	-	PASS	0.0	got 4096 bytes, want 4096 bytes, first difference at offset None
+040	write-len4097	0	PASS	0.6	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len4097.bin 0x08010000
+041	read-len4097	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len4097.bin 0x08010000 0x1800
+042	compare-len4097	-	PASS	0.0	got 6144 bytes, want 6144 bytes, first difference at offset None
+043	write-len12345	0	PASS	1.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-len12345.bin 0x08010000
+044	read-len12345	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-len12345.bin 0x08010000 0x3800
+045	compare-len12345	-	PASS	0.0	got 14336 bytes, want 14336 bytes, first difference at offset None
+046	write-tail2049	0	PASS	0.3	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-tail2049.bin 0x0801f000
+047	read-tail2049	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-tail2049.bin 0x0801f000 0x1000
+048	compare-tail2049	-	PASS	0.0	got 4096 bytes, want 4096 bytes, first difference at offset None
+049	read-last-page-before	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/last-page-before-overrun.bin 0x0801f800 0x800
+050	write-overrun-rejected	255	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-overrun.bin 0x0801f800
+051	read-last-page-after	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/last-page-after-overrun.bin 0x0801f800 0x800
+052	last-page-untouched	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+053	read-scratch-before-unaligned	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/scratch-before-unaligned.bin 0x08010000 0x800
+054	write-unaligned-rejected	255	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261226-215217/payload-unaligned.bin 0x08010004
+055	read-scratch-after-unaligned	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/scratch-after-unaligned.bin 0x08010000 0x800
+056	scratch-page-untouched	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+057	read-before-erase-two-pages	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/before-erase-two-pages.bin 0x08010000 0x1000
+058	not-blank-before-erase-two-pages	-	PASS	0.0	the range holds data, so the erase has something to prove
+059	erase-two-pages	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> erase 0x08010000 0x1000
+060	read-erase-two-pages	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-erase-two-pages.bin 0x08010000 0x1000
+061	compare-erase-two-pages	-	PASS	0.0	got 4096 bytes, want 4096 bytes, first difference at offset None
+062	read-before-mass-erase	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/before-mass-erase-tail.bin 0x0801f000 0x1000
+063	not-blank-before-mass-erase	-	PASS	0.0	the flash holds data before the mass erase
+064	mass-erase	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> erase
+065	read-mass-erase	0	PASS	2.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-mass-erase.bin 0x08000000 0x20000
+066	compare-mass-erase	-	PASS	0.0	got 131072 bytes, want 131072 bytes, first difference at offset None
+067	write-ihex	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> --reset --format ihex write <bench>/runs/exec-20261226-215217/fw/fw.hex
+068	read-ihex	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-ihex.bin 0x08000000 0x800
+069	compare-ihex	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+070	read-before-erase-page0-before-bin	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/before-erase-page0-before-bin.bin 0x08000000 0x800
+071	not-blank-before-erase-page0-before-bin	-	PASS	0.0	the range holds data, so the erase has something to prove
+072	erase-page0-before-bin	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> erase 0x08000000 0x800
+073	read-erase-page0-before-bin	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-erase-page0-before-bin.bin 0x08000000 0x800
+074	compare-erase-page0-before-bin	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+075	write-fw-bin-reset	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> --reset write <bench>/runs/exec-20261226-215217/payload-fw-bin-reset.bin 0x08000000
+076	read-fw-bin-reset	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-fw-bin-reset.bin 0x08000000 0x800
+077	compare-fw-bin-reset	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+078	reset	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> reset
+079	identify	0	PASS	0.1	<work>/stlink-build/bin/st-info --probe
+080	identify-serial	-	PASS	0.0	serial and ST-LINK firmware version parsed from st-info --probe
+081	identify-firmware	-	PASS	0.0	ST-LINK firmware V2J33S25; frequency setup needs J22 or later
+082	backup-trusted	-	PASS	0.0	two full read-outs match the recorded sha256, option baseline present
+083	backup-same-probe	-	PASS	0.0	the backup was read through the ST-LINK that is plugged in now
+084	option-read-before-gdb	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/option-before-gdb.bin 0x1ffff800 0x10
+085	option-bytes-unchanged-before-gdb	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
+086	read-before-erase-page0-before-gdb-load	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/before-erase-page0-before-gdb-load.bin 0x08000000 0x800
+087	not-blank-before-erase-page0-before-gdb-load	-	PASS	0.0	the range holds data, so the erase has something to prove
+088	erase-page0-before-gdb-load	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> erase 0x08000000 0x800
+089	read-erase-page0-before-gdb-load	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-erase-page0-before-gdb-load.bin 0x08000000 0x800
+090	compare-erase-page0-before-gdb-load	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+091	st-util-multi-port-free	-	PASS	0.0	nothing else listens on 127.0.0.1:4242
+092	st-util-multi-listening	-	PASS	0.0	st-util pid 86563: 'Listening at' logged 1 time(s), want 1; exit code None
+093	gdb-load-break-step-watch	0	PASS	1.6	~/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261226-215217/gdb-load-break-step-watch.gdb <bench>/runs/exec-20261226-215217/fw/fw.elf
+094	gdb-load-break-step-watch-markers	-	PASS	0.0	all markers have the expected value
+095	gdb-sections-match	-	PASS	0.0	compare-sections: 3 section(s) matched, want 3, none mismatched
+096	st-util-no-reset-warning	-	PASS	0.0	no failed-reset warning in the st-util log
+097	st-util-saw-watchpoint	-	PASS	0.0	the st-util log shows the Z2 packet for the watchpoint
+098	st-util-multi-listening-again	-	PASS	0.0	st-util pid 86563: 'Listening at' logged 2 time(s), want 2; exit code None
+099	gdb-reconnect-multi	0	PASS	1.6	~/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261226-215217/gdb-reconnect-multi.gdb <bench>/runs/exec-20261226-215217/fw/fw.elf
+100	gdb-reconnect-multi-markers	-	PASS	0.0	all markers have the expected value
+101	st-util-multi-listening-third	-	PASS	0.0	st-util pid 86563: 'Listening at' logged 3 time(s), want 3; exit code None
+102	gdb-detach-info	1	INFO	1.1	~/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261226-215217/gdb-detach-info.gdb <bench>/runs/exec-20261226-215217/fw/fw.elf
+103	read-after-gdb-load	255	FAIL	16.3	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215217/readback-after-gdb-load.bin 0x08000000 0x800
+104	st-util-under-reset-port-free	-	PASS	0.0	nothing else listens on 127.0.0.1:4242
+105	st-util-under-reset-listening	-	FAIL	0.0	st-util pid 90246: 'Listening at' logged 0 time(s), want 1; exit code None
+106	identify	0	FAIL	13.4	<work>/stlink-build/bin/st-info --probe

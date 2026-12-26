@@ -1,0 +1,21 @@
+step	name	rc	verdict	seconds	command
+001	selftest-markers	-	PASS	0.0	marker lines: exact value passes; longer number, duplicate and missing marker fail
+002	selftest-payload	-	PASS	0.0	payload carries a reset vector that points at its own `b .`
+003	selftest-set-freq-pattern	-	PASS	0.0	frequency command: a retried WAIT is accepted, a final wait error and a transfer error are not
+004	selftest-pages	-	PASS	0.0	page rounding
+005	selftest-image-check	-	PASS	0.0	image check: accepts the image itself, rejects an image at the option base and an empty one
+006	selftest-ihex-in-main-flash	-	PASS	0.0	fw.hex holds exactly the 228 bytes of fw.bin from 0x08000000
+007	selftest-elf-in-main-flash	-	PASS	0.0	the loadable segments of fw.elf are exactly fw.bin from 0x08000000
+008	selftest-image-vectors	-	PASS	0.0	test image: initial SP at the top of SRAM, Thumb reset vector inside the image
+009	identify	0	PASS	0.1	<work>/stlink-build/bin/st-info --probe
+010	identify-serial	-	PASS	0.0	serial and ST-LINK firmware version parsed from st-info --probe
+011	identify-firmware	-	PASS	0.0	ST-LINK firmware V2J33S25; frequency setup needs J22 or later
+012	backup-trusted	-	PASS	0.0	two full read-outs match the recorded sha256, option baseline present
+013	backup-same-probe	-	PASS	0.0	the backup was read through the ST-LINK that is plugged in now
+014	option-read-before-restore	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215500/option-before-restore.bin 0x1ffff800 0x10
+015	option-bytes-unchanged-before-restore	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
+016	restore-write	0	PASS	11.4	<work>/stlink-build/bin/st-flash --debug --serial <serial> --reset write <bench>/runs/backup/flash-a.bin 0x08000000
+017	restore-read	0	PASS	1.7	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215500/readback-restore.bin 0x08000000 0x20000
+018	restore-compare	-	PASS	0.0	got 131072 bytes, want 131072 bytes, first difference at offset None
+019	option-read-at-end	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261226-215500/option-at-end.bin 0x1ffff800 0x10
+020	option-bytes-unchanged-at-end	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None

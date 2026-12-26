@@ -1,0 +1,77 @@
+Found 1 stlink programmers
+  version:    V2J33S25
+  serial:     <serial>
+  flash:      131072 (pagesize: 2048)
+  sram:       16384
+  chipid:     0x448
+  dev-type:   STM32F07x
+  voltage:    3250 mV
+2026-12-26T22:27:44 DEBUG stlink_fs_posix.c: Looking for chip description files in /opt/homebrew/bin/../share/stlink/config/chips
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** looking up stlink version ***
+2026-12-26T22:27:44 DEBUG common_legacy.c: st vid         = 0x0483 (expect 0x0483)
+2026-12-26T22:27:44 DEBUG common_legacy.c: stlink pid     = 0x374b
+2026-12-26T22:27:44 DEBUG common_legacy.c: stlink version = 0x2
+2026-12-26T22:27:44 DEBUG common_legacy.c: jtag version   = 0x21
+2026-12-26T22:27:44 DEBUG common_legacy.c: swim version   = 0x19
+2026-12-26T22:27:44 DEBUG common_legacy.c: stlink current mode: mass
+2026-12-26T22:27:44 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-26T22:27:44 DEBUG common_legacy.c: stlink current mode: mass
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** stlink_enter_swd_mode ***
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** stlink_reset ***
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edf0
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** stlink_jtag_reset 0 ***
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** stlink_jtag_reset 1 ***
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0x03000000 at 0xe000edf0
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edf0
+2026-12-26T22:27:44 DEBUG common_legacy.c: Loading device parameters....
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** stlink_core_id ***
+2026-12-26T22:27:44 DEBUG common_legacy.c: core_id = 0x0bb11477
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-26T22:27:44 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T22:27:44 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-26T22:27:44 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-26T22:27:44 DEBUG chipid.c: #
+2026-12-26T22:27:44 DEBUG chipid.c: chip_id 0x448
+2026-12-26T22:27:44 DEBUG chipid.c: flash_type 2
+2026-12-26T22:27:44 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-26T22:27:44 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-26T22:27:44 DEBUG chipid.c: sram_size 0x4000
+2026-12-26T22:27:44 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-26T22:27:44 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-26T22:27:44 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-26T22:27:44 DEBUG chipid.c: option_size 0x10
+2026-12-26T22:27:44 DEBUG chipid.c: flags 0
+
+2026-12-26T22:27:44 DEBUG chipid.c: otp_base 0
+
+2026-12-26T22:27:44 DEBUG chipid.c: otp_size 0
+
+2026-12-26T22:27:44 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-26T22:27:44 INFO common_legacy.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-26T22:27:44 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T22:27:44 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-26T22:27:44 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-26T22:27:44 DEBUG chipid.c: #
+2026-12-26T22:27:44 DEBUG chipid.c: chip_id 0x448
+2026-12-26T22:27:44 DEBUG chipid.c: flash_type 2
+2026-12-26T22:27:44 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-26T22:27:44 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-26T22:27:44 DEBUG chipid.c: sram_size 0x4000
+2026-12-26T22:27:44 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-26T22:27:44 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-26T22:27:44 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-26T22:27:44 DEBUG chipid.c: option_size 0x10
+2026-12-26T22:27:44 DEBUG chipid.c: flags 0
+
+2026-12-26T22:27:44 DEBUG chipid.c: otp_base 0
+
+2026-12-26T22:27:44 DEBUG chipid.c: otp_size 0
+
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** reading target voltage
+2026-12-26T22:27:44 DEBUG usb.c: target voltage factor=000005f3 reading=0000080f
+2026-12-26T22:27:44 DEBUG common_legacy.c: target voltage = 3250mV
+2026-12-26T22:27:44 DEBUG common_legacy.c: *** stlink_close ***

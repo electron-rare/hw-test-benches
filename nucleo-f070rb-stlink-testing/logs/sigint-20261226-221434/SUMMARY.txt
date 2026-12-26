@@ -1,0 +1,12 @@
+01 quit-early    attempt 1: PROBE_OK st-util-exit=1
+02 quit-early    attempt 2: PROBE_OK st-util-exit=1
+03 quit-early    attempt 3: PROBE_OK st-util-exit=1
+04 quit-early    attempt 4: PROBE_OK st-util-exit=1
+05 quit-early    attempt 5: PROBE_OK st-util-exit=1
+06 quit-early    attempt 6: PROBE_OK st-util-exit=1
+07 quit-early    attempt 7: PROBE_OK st-util-exit=1
+08 quit-early    attempt 8: PROBE_OK st-util-exit=1
+09 quit-early    attempt 9: PROBE_OK st-util-exit=1
+10 quit-early    attempt 10: PROBE_OK st-util-exit=1
+11 detach-early  attempt 1: PROBE_HUNG st-util-exit=-6
+stopped at the first variant that left the probe unusable

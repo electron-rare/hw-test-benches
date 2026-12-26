@@ -1,0 +1,21 @@
+$ <work>/stlink-build/bin/st-util -v -p 4242 --serial <serial> --connect-under-reset
+use serial <serial>
+st-util 1.9.0-91-ga3b7dac
+2026-12-26T21:52:51 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-src/config/chips
+2026-12-26T21:52:51 DEBUG adapter.c: *** looking up stlink version ***
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T21:52:54 ERROR usb.c: GET_VERSION send request failed: LIBUSB_ERROR_TIMEOUT
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T21:52:58 ERROR usb.c: GET_CURRENT_MODE send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T21:52:58 DEBUG adapter.c: stlink mode: unknown!
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T21:53:01 ERROR usb.c: DRIVE_NRST send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T21:53:01 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-26T21:53:01 DEBUG adapter.c: *** stlink_enter_swd_mode ***
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T21:53:04 ERROR usb.c: ENTER_SWD send request failed: LIBUSB_ERROR_TIMEOUT
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T21:53:07 ERROR usb.c: READDEBUGREG send request failed: LIBUSB_ERROR_TIMEOUT
+2026-12-26T21:53:07 DEBUG usb.c: ST-LINK firmware cannot initialise an access port
+libusb: warning [darwin_transfer_status] transfer error: timed out
+2026-12-26T21:53:11 ERROR usb.c: WRITEDEBUGREG send request failed: LIBUSB_ERROR_TIMEOUT
