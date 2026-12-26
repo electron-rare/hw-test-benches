@@ -1,0 +1,64 @@
+
+base capture: source=teensy41 sha=3039be2773e86daf1f381a1e8bdc1e6a55ed11f1
+case                   meas:|out|>8192 vs:!=base  vs:!=pr vs:rms_id model:oob model:wrapped begin voices
+passthru          PASS               0         0        0       0.0         0             0     1     -1 
+passthru_depth    PASS               0         0        0       0.0         0             0     1      1 
+static            PASS               0         0        0       0.3         0             0     1     -1 
+depth0            PASS               0         0     3989    1866.8         0             0     1     -1 
+inbounds          PASS               0         0     3945    1866.1         0             0     1      1 
+oob_begin         PASS              82         0     3848    1615.2       171             0     1     -1 
+oob_begin_neg     PASS              73         0     3848    1615.2       171             0     1     -1 
+oob_voices        PASS              82         0     3867    1615.2       171             0     1      1 
+oob_voices_neg    PASS              73         0     3867    1615.2       171             0     1      1 
+negdepth          PASS               0         0     4079    1627.2         0             0     1      1 
+example_begin     PASS               0         0     3766    1782.5         0             0     1     -1 
+example_voices    PASS               0         0     3765    1782.5         0             0     1      1 
+example05_begin   PASS               0         0    24378    2165.2         0             0     1     -1 
+example05_voices  PASS               0         0    24344    2165.2         0             0     1      1 
+doc_short_begin   PASS             593         0     4094       nan      1314             0     0     -1 
+doc_short_voices  PASS             593         0     4059       nan      1314             0     1      0 
+doc_long_begin    PASS              21         0     8170       nan        57             0     0     -1 
+doc_long_voices   PASS              21         0     7586       nan        57             0     1      0 
+
+pr capture: source=teensy41 sha=c77a5f8e53fe45b6922595d3ce331d1f8299baa6
+case                   meas:|out|>8192 vs:!=base  vs:!=pr vs:rms_id model:oob model:wrapped begin voices
+passthru          PASS               0         0        0       0.0         0             0     1     -1 
+passthru_depth    PASS               0         0        0       0.0         0             0     1      0 
+static            PASS               0         0        0       0.3         0             0     1     -1 
+depth0            PASS               0      3989        0       0.3         0             0     1     -1 
+inbounds          PASS               0      3945        0      19.2         0             0     1      1 
+oob_begin         PASS               0      3848        0      29.8         0          3244     1     -1 
+oob_begin_neg     PASS               0      3848        0      29.8         0          3244     1     -1 
+oob_voices        PASS               0      3867        0    2587.2         0             0     1      0 
+oob_voices_neg    PASS               0      3867        0    2587.2         0             0     1      0 
+negdepth          PASS               0      4079        0    2692.7         0             0     1      0 
+example_begin     PASS               0      3766        0      57.6         0           168     1     -1 
+example_voices    PASS               0      3765        0    1651.4         0             0     1      0 
+example05_begin   PASS               0     24378        0      95.2         0          2845     1     -1 
+example05_voices  PASS               0     24344        0    1824.6         0             0     1      0 
+doc_short_begin   PASS               0      4094        0       nan         0          8137     0     -1 
+doc_short_voices  PASS               0      4059        0       nan         0             0     1      0 
+doc_long_begin    PASS               0      8170        0       nan         0         15736     0     -1 
+doc_long_voices   PASS               0      7586        0       nan         0             0     1      0 
+
+before/after, source=teensy41
+case              meas:diff meas:|out|>8192 b/pr vs:rms_ideal b/pr  out_rng% model:base interp error (smp)
+passthru                  0           0/0            0.0/0.0           0.0 0.000
+passthru_depth            0           0/0            0.0/0.0           0.0 n/a, PR depth 100 -> 0
+static                    0           0/0            0.3/0.3           0.0 0.000
+depth0                 3989           0/0         1866.8/0.3           0.0 0.999
+inbounds               3945           0/0         1866.1/19.2          0.0 1.978
+oob_begin              3848          82/0         1615.2/29.8         39.8 1.965
+oob_begin_neg          3848          73/0         1615.2/29.8         39.8 1.965
+oob_voices             3867          82/0         1615.2/2587.2       39.8 n/a, PR depth 100 -> 55
+oob_voices_neg         3867          73/0         1615.2/2587.2       39.8 n/a, PR depth 100 -> 55
+negdepth               4079           0/0         1627.2/2692.7       46.8 n/a, PR depth -50 -> -20
+example_begin          3766           0/0         1782.5/57.6          4.1 1.975
+example_voices         3765           0/0         1782.5/1651.4        4.1 n/a, PR depth 192 -> 191
+example05_begin       24378           0/0         2165.2/95.2         11.7 1.992
+example05_voices      24344           0/0         2165.2/1824.6       11.7 n/a, PR depth 192 -> 191
+doc_short_begin        4094         593/0            nan/nan         100.0 1.991
+doc_short_voices       4059         593/0            nan/nan         100.0 n/a, PR depth 64 -> 0
+doc_long_begin         8170          21/0            nan/nan         100.0 1.995
+doc_long_voices        7586          21/0            nan/nan         100.0 n/a, PR depth 192 -> 0
+overall: PASS

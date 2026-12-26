@@ -1,0 +1,12 @@
+# Third-party clones, fetched as described in README.md
+/Audio-base/
+/Audio-pr/
+
+# Build and simulation outputs
+.pio/
+bench/host/sim/out/
+
+__pycache__/
+*.partial
+*.partial.*
+.DS_Store
