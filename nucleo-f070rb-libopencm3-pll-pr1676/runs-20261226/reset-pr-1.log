@@ -1,0 +1,2 @@
+st-flash 1.9.0-91-ga3b7dac
+2026-12-26T23:23:57 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.

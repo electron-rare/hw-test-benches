@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>IOObjectClass</key>
+		<string>IOUSBHostDevice</string>
+		<key>IORegistryEntryChildren</key>
+		<array>
+			<dict>
+				<key>IOObjectClass</key>
+				<string>AppleUSBCDCCompositeDevice</string>
+			</dict>
+			<dict>
+				<key>IOObjectClass</key>
+				<string>IOUSBHostInterface</string>
+				<key>IORegistryEntryChildren</key>
+				<array>
+					<dict>
+						<key>IOObjectClass</key>
+						<string>AppleUSBACMControl</string>
+						<key>bInterfaceClass</key>
+						<integer>2</integer>
+						<key>bInterfaceProtocol</key>
+						<integer>1</integer>
+						<key>bInterfaceSubClass</key>
+						<integer>2</integer>
+					</dict>
+				</array>
+				<key>USB Product Name</key>
+				<string>USB Serial</string>
+				<key>USB Serial Number</key>
+				<string>00000000</string>
+				<key>bAlternateSetting</key>
+				<integer>0</integer>
+				<key>bInterfaceClass</key>
+				<integer>2</integer>
+				<key>bInterfaceNumber</key>
+				<integer>0</integer>
+				<key>bInterfaceProtocol</key>
+				<integer>1</integer>
+				<key>bInterfaceSubClass</key>
+				<integer>2</integer>
+				<key>bNumEndpoints</key>
+				<integer>1</integer>
+				<key>bcdDevice</key>
+				<integer>640</integer>
+				<key>idProduct</key>
+				<integer>1155</integer>
+				<key>idVendor</key>
+				<integer>5824</integer>
+				<key>locationID</key>
+				<integer>1</integer>
+			</dict>
+			<dict>
+				<key>IOObjectClass</key>
+				<string>IOUSBHostInterface</string>
+				<key>IORegistryEntryChildren</key>
+				<array>
+					<dict>
+						<key>IOObjectClass</key>
+						<string>AppleUSBACMData</string>
+						<key>IORegistryEntryChildren</key>
+						<array>
+							<dict>
+								<key>IOCalloutDevice</key>
+								<string>/dev/cu.usbmodem000000001</string>
+								<key>IOObjectClass</key>
+								<string>IOSerialBSDClient</string>
+								<key>IOTTYSuffix</key>
+								<string>000000001</string>
+							</dict>
+						</array>
+						<key>IOTTYSuffix</key>
+						<string>000000001</string>
+						<key>bInterfaceClass</key>
+						<integer>10</integer>
+						<key>bInterfaceSubClass</key>
+						<integer>0</integer>
+						<key>idProduct</key>
+						<integer>1155</integer>
+						<key>idVendor</key>
+						<integer>5824</integer>
+					</dict>
+				</array>
+				<key>USB Product Name</key>
+				<string>USB Serial</string>
+				<key>USB Serial Number</key>
+				<string>00000000</string>
+				<key>bAlternateSetting</key>
+				<integer>0</integer>
+				<key>bInterfaceClass</key>
+				<integer>10</integer>
+				<key>bInterfaceNumber</key>
+				<integer>1</integer>
+				<key>bInterfaceProtocol</key>
+				<integer>0</integer>
+				<key>bInterfaceSubClass</key>
+				<integer>0</integer>
+				<key>bNumEndpoints</key>
+				<integer>2</integer>
+				<key>bcdDevice</key>
+				<integer>640</integer>
+				<key>idProduct</key>
+				<integer>1155</integer>
+				<key>idVendor</key>
+				<integer>5824</integer>
+				<key>locationID</key>
+				<integer>1</integer>
+			</dict>
+			<dict>
+				<key>IOObjectClass</key>
+				<string>IOUSBHostInterface</string>
+				<key>USB Product Name</key>
+				<string>USB Serial</string>
+				<key>USB Serial Number</key>
+				<string>00000000</string>
+				<key>bAlternateSetting</key>
+				<integer>0</integer>
+				<key>bInterfaceClass</key>
+				<integer>255</integer>
+				<key>bInterfaceNumber</key>
+				<integer>2</integer>
+				<key>bInterfaceProtocol</key>
+				<integer>199</integer>
+				<key>bInterfaceSubClass</key>
+				<integer>106</integer>
+				<key>bNumEndpoints</key>
+				<integer>2</integer>
+				<key>bcdDevice</key>
+				<integer>640</integer>
+				<key>idProduct</key>
+				<integer>1155</integer>
+				<key>idVendor</key>
+				<integer>5824</integer>
+				<key>locationID</key>
+				<integer>1</integer>
+			</dict>
+		</array>
+		<key>USB Product Name</key>
+		<string>USB Serial</string>
+		<key>USB Serial Number</key>
+		<string>00000000</string>
+		<key>UsbLinkSpeed</key>
+		<integer>480000000</integer>
+		<key>bcdDevice</key>
+		<integer>640</integer>
+		<key>idProduct</key>
+		<integer>1155</integer>
+		<key>idVendor</key>
+		<integer>5824</integer>
+		<key>locationID</key>
+		<integer>1</integer>
+	</dict>
+</array>
+</plist>

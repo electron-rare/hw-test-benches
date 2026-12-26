@@ -1,0 +1,9 @@
+listening on /dev/cu.usbmodem<serial>, reset the board now
+written: pr-4.log (CLOCK=HSE_BYPASS)
+DIFF PENDING: PLLON on return: predicted 1, observed 0
+DIFF PENDING: PLLON/RDY after the wait: predicted (1, 1), observed (0, 0)
+DIFF PENDING: wait timed out: predicted 0, observed 1
+DIFF PENDING: SWS after the wait is PLL: predicted True, observed False
+DIFF PENDING: CFGR2 SW/SWS: predicted (2, 2), observed (2, 1)
+DIFF PENDING: on the PLL: predicted 1, observed 0
+DIFF PENDING: SYSCLK/REF within 3% of 3: predicted True, observed False

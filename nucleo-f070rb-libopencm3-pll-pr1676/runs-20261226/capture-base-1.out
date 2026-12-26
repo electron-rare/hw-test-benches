@@ -1,0 +1,2 @@
+listening on /dev/cu.usbmodem<serial>, reset the board now
+rejected: timeout without a complete block (kept in base-1.log.partial)

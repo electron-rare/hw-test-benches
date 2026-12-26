@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pio/
+.fw-overlay/
+build/
+lcm3-*/
+cores-pr/
+cores-base/
+.DS_Store

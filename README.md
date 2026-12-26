@@ -12,6 +12,8 @@ been posted upstream.
 | `teensy41-audio-flange-pr508/` | PaulStoffregen/Audio PR 508, `effect_flange` before and after | Teensy 4.1 |
 | `nucleo-f070rb-libopencm3-iwdg-pr1669/` | libopencm3 PR 1669, IWDG timeout before and after | NUCLEO-F070RB |
 | `nucleo-f070rb-stlink-testing/` | stlink `testing` branch before v1.9.1, st-flash and st-util | NUCLEO-F070RB |
+| `nucleo-f070rb-libopencm3-pll-pr1676/` | libopencm3 PR 1676, PLL shutdown before and after | NUCLEO-F070RB |
+| `teensy41-usb-midi2-pr803/` | PaulStoffregen/cores PR 803, USB MIDI 2.0, five USB types | Teensy 4.1 |
 
 ## Licence
 

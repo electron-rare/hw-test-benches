@@ -1,0 +1,4 @@
+st-flash 1.9.0-91-ga3b7dac
+2026-12-26T23:23:16 ERROR device.c: Can not connect to target. Please use 'connect under reset' and try again
+Failed to parse flash type or unrecognized flash type
+Failed to connect to target

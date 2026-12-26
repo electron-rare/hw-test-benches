@@ -1,0 +1,53 @@
+rcc_osc_off(RCC_PLL), 5 reset(s) per variant, SRC_SHA=fc50269d3d927265
+PLLRDY fall: us at the nominal HCLK, call and polling included. Spreads are min/median/max(count).
+
+case          lib  ok DIFF INC  rdy_fall_us              SYSCLK/ref
+NEVER_STARTED base  5    0   0  -                        -
+NEVER_STARTED PR    5    0   0  -                        -
+FREE          base  5    0   0  -                        -
+FREE          PR    5    0   0  13.375/13.375/13.375(5)  -
+OFF_TWICE     base  5    0   0  -                        -
+OFF_TWICE     PR    5    0   0  -                        -
+RECONFIG      base  5    0   0  -                        3.001/3.001/3.002(5)
+RECONFIG      PR    5    0   0  13.375/13.375/13.375(5)  6.002/6.002/6.003(5)
+SYSCLK        base  5    0   0  -                        3.001/3.001/3.002(5)
+SYSCLK        PR    5    0   0  -                        3.001/3.001/3.001(5)
+PENDING       base  5    0   0  -                        3.001/3.001/3.001(5)
+PENDING       PR    0    5   0  -                        -
+
+DIFF PR runs-20261226/pr-1.log PENDING: PLLON on return: predicted 1, observed 0
+DIFF PR runs-20261226/pr-1.log PENDING: PLLON/RDY after the wait: predicted (1, 1), observed (0, 0)
+DIFF PR runs-20261226/pr-1.log PENDING: wait timed out: predicted 0, observed 1
+DIFF PR runs-20261226/pr-1.log PENDING: SWS after the wait is PLL: predicted True, observed False
+DIFF PR runs-20261226/pr-1.log PENDING: CFGR2 SW/SWS: predicted (2, 2), observed (2, 1)
+DIFF PR runs-20261226/pr-1.log PENDING: on the PLL: predicted 1, observed 0
+DIFF PR runs-20261226/pr-1.log PENDING: SYSCLK/REF within 3% of 3: predicted True, observed False
+DIFF PR runs-20261226/pr-2.log PENDING: PLLON on return: predicted 1, observed 0
+DIFF PR runs-20261226/pr-2.log PENDING: PLLON/RDY after the wait: predicted (1, 1), observed (0, 0)
+DIFF PR runs-20261226/pr-2.log PENDING: wait timed out: predicted 0, observed 1
+DIFF PR runs-20261226/pr-2.log PENDING: SWS after the wait is PLL: predicted True, observed False
+DIFF PR runs-20261226/pr-2.log PENDING: CFGR2 SW/SWS: predicted (2, 2), observed (2, 1)
+DIFF PR runs-20261226/pr-2.log PENDING: on the PLL: predicted 1, observed 0
+DIFF PR runs-20261226/pr-2.log PENDING: SYSCLK/REF within 3% of 3: predicted True, observed False
+DIFF PR runs-20261226/pr-3.log PENDING: PLLON on return: predicted 1, observed 0
+DIFF PR runs-20261226/pr-3.log PENDING: PLLON/RDY after the wait: predicted (1, 1), observed (0, 0)
+DIFF PR runs-20261226/pr-3.log PENDING: wait timed out: predicted 0, observed 1
+DIFF PR runs-20261226/pr-3.log PENDING: SWS after the wait is PLL: predicted True, observed False
+DIFF PR runs-20261226/pr-3.log PENDING: CFGR2 SW/SWS: predicted (2, 2), observed (2, 1)
+DIFF PR runs-20261226/pr-3.log PENDING: on the PLL: predicted 1, observed 0
+DIFF PR runs-20261226/pr-3.log PENDING: SYSCLK/REF within 3% of 3: predicted True, observed False
+DIFF PR runs-20261226/pr-4.log PENDING: PLLON on return: predicted 1, observed 0
+DIFF PR runs-20261226/pr-4.log PENDING: PLLON/RDY after the wait: predicted (1, 1), observed (0, 0)
+DIFF PR runs-20261226/pr-4.log PENDING: wait timed out: predicted 0, observed 1
+DIFF PR runs-20261226/pr-4.log PENDING: SWS after the wait is PLL: predicted True, observed False
+DIFF PR runs-20261226/pr-4.log PENDING: CFGR2 SW/SWS: predicted (2, 2), observed (2, 1)
+DIFF PR runs-20261226/pr-4.log PENDING: on the PLL: predicted 1, observed 0
+DIFF PR runs-20261226/pr-4.log PENDING: SYSCLK/REF within 3% of 3: predicted True, observed False
+DIFF PR runs-20261226/pr-5.log PENDING: PLLON on return: predicted 1, observed 0
+DIFF PR runs-20261226/pr-5.log PENDING: PLLON/RDY after the wait: predicted (1, 1), observed (0, 0)
+DIFF PR runs-20261226/pr-5.log PENDING: wait timed out: predicted 0, observed 1
+DIFF PR runs-20261226/pr-5.log PENDING: SWS after the wait is PLL: predicted True, observed False
+DIFF PR runs-20261226/pr-5.log PENDING: CFGR2 SW/SWS: predicted (2, 2), observed (2, 1)
+DIFF PR runs-20261226/pr-5.log PENDING: on the PLL: predicted 1, observed 0
+DIFF PR runs-20261226/pr-5.log PENDING: SYSCLK/REF within 3% of 3: predicted True, observed False
+FAIL: 35 observation(s) away from the prediction

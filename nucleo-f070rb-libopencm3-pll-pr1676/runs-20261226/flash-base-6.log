@@ -1,0 +1,15 @@
+st-flash 1.9.0-91-ga3b7dac
+2026-12-26T23:24:44 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+file <work>/bench/build/pll-base.bin md5 checksum: de4172d9492fae588b128ecc148b80d6, stlink checksum: 0x0004e491
+2026-12-26T23:24:45 INFO common_flash.c: Attempting to write 3828 (0xef4) bytes to stm32 address: 134217728 (0x8000000)
+-> Flash page at 0x8000000 erased (size: 0x800)
+-> Flash page at 0x8000800 erased (size: 0x800)
+
+2026-12-26T23:24:45 INFO flash_loader.c: Starting Flash write for VL/F0/F3/F1_XL
+2026-12-26T23:24:45 INFO flash_loader.c: Successfully loaded flash loader in sram
+2026-12-26T23:24:45 INFO flash_loader.c: Clear DFSR
+  1/2   pages written
+  2/2   pages written
+
+2026-12-26T23:24:45 INFO common_flash.c: Starting verification of write complete
+2026-12-26T23:24:45 INFO common_flash.c: Flash written and verified! jolly good!
