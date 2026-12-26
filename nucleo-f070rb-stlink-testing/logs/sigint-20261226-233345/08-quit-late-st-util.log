@@ -1,0 +1,184 @@
+st-util 1.9.0-91-ga3b7dac-dirty
+2026-12-26T23:34:01 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-fix/config/chips
+2026-12-26T23:34:01 DEBUG adapter.c: *** looking up stlink version ***
+2026-12-26T23:34:01 DEBUG stlink_hw.c: stlink variant  = ST-LINK/V2-1
+2026-12-26T23:34:01 DEBUG stlink_hw.c: stlink features = 0x0dbf
+2026-12-26T23:34:01 DEBUG adapter.c: st vid         = 0x0483 (expect 0x0483)
+2026-12-26T23:34:01 DEBUG adapter.c: stlink pid     = 0x374b
+2026-12-26T23:34:01 DEBUG adapter.c: stlink version = 0x2
+2026-12-26T23:34:01 DEBUG adapter.c: jtag version   = 0x21
+2026-12-26T23:34:01 DEBUG adapter.c: swim version   = 0x19
+2026-12-26T23:34:01 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-26T23:34:01 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-26T23:34:01 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_reset ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edf0
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_jtag_reset 0 ***
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_jtag_reset 1 ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x03000000 at 0xe000edf0
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edf0
+2026-12-26T23:34:01 DEBUG device.c: Loading device parameters....
+2026-12-26T23:34:01 DEBUG device.c: *** stlink_core_id ***
+2026-12-26T23:34:01 DEBUG device.c: core_id = 0x0bb11477
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-26T23:34:01 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T23:34:01 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-26T23:34:01 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-26T23:34:01 DEBUG chipid.c: #
+2026-12-26T23:34:01 DEBUG chipid.c: chip_id 0x448
+2026-12-26T23:34:01 DEBUG chipid.c: flash_type 2
+2026-12-26T23:34:01 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-26T23:34:01 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-26T23:34:01 DEBUG chipid.c: sram_size 0x4000
+2026-12-26T23:34:01 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-26T23:34:01 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-26T23:34:01 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-26T23:34:01 DEBUG chipid.c: option_size 0x10
+2026-12-26T23:34:01 DEBUG chipid.c: flags 0
+
+2026-12-26T23:34:01 DEBUG chipid.c: otp_base 0
+
+2026-12-26T23:34:01 DEBUG chipid.c: otp_size 0
+
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-26T23:34:01 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-26T23:34:01 DEBUG gdb-server.c: Chip ID is 0x00000448, Core ID is 0xbb11477.
+2026-12-26T23:34:01 INFO gdb-server.c: Listening at *:4242 (address 127.0.0.1)...
+2026-12-26T23:34:01 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_reset ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edf0
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_jtag_reset 0 ***
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_jtag_reset 1 ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x03000000 at 0xe000edf0
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edf0
+2026-12-26T23:34:01 DEBUG device.c: Loading device parameters....
+2026-12-26T23:34:01 DEBUG device.c: *** stlink_core_id ***
+2026-12-26T23:34:01 DEBUG device.c: core_id = 0x0bb11477
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-26T23:34:01 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-26T23:34:01 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-26T23:34:01 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-26T23:34:01 DEBUG chipid.c: #
+2026-12-26T23:34:01 DEBUG chipid.c: chip_id 0x448
+2026-12-26T23:34:01 DEBUG chipid.c: flash_type 2
+2026-12-26T23:34:01 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-26T23:34:01 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-26T23:34:01 DEBUG chipid.c: sram_size 0x4000
+2026-12-26T23:34:01 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-26T23:34:01 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-26T23:34:01 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-26T23:34:01 DEBUG chipid.c: option_size 0x10
+2026-12-26T23:34:01 DEBUG chipid.c: flags 0
+
+2026-12-26T23:34:01 DEBUG chipid.c: otp_base 0
+
+2026-12-26T23:34:01 DEBUG chipid.c: otp_size 0
+
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-26T23:34:01 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_force_debug_mode ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x00001800 at 0x40015808
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0x00001800 to 0x40015808
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0x00000003 to 0xe0002000
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x00000041 at 0xe0002000
+2026-12-26T23:34:01 INFO gdb-server.c: Found 4 hw breakpoint registers
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0002008
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe000200c
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0002010
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0002014
+2026-12-26T23:34:01 DEBUG gdb-server.c: init watchpoints
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edfc
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0x01000000 to 0xe000edfc
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0001028
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0001038
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0001048
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_write_debug32 0000000000 to 0xe0001058
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0xe000ed7c
+2026-12-26T23:34:01 INFO gdb-server.c: GDB connected.
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qSupported:multiprocess+;swbreak+;hwbreak+;qRelocInsn+;fork-events+;vfork-events+;exec-events+;vContSupported+;QThreadEvents+;no-resumed+;memory-tagging+
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: Supported;multiprocess+;swbreak+;hwbreak+;qRelocInsn+;fork-events+;vfork-events+;exec-events+;vContSupported+;QThreadEvents+;no-resumed+;memory-tagging+
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: PacketSize=3fff;qXfer:memory-map:read+;qXfer:features:read+
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: vMustReplyEmpty
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: Hg0
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qXfer:features:read:target.xml:0,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: Xfer;features:read:target.xml:0,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: Xfer: type:features;op:read;annex:target.xml;addr:0;length:4096
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: m<?xml version="1.0"?><!DOCTYPE target SYSTEM "gdb-target.dtd"><target version="1.0">   <architecture>arm</architecture>   <osabi>none</osabi>   <feature name="org.gnu.gdb.arm.m-profile">       <reg name="r0" bitsize="32"/>       <reg name="r1" bitsize="32"/>       <reg name="r2" bitsize="32"/>       <reg name="r3" bitsize="32"/>       <reg name="r4" bitsize="32"/>       <reg name="r5" bitsize="32"/>       <reg name="r6" bitsize="32"/>       <reg name="r7" bitsize="32"/>       <reg name="r8" bitsize="32"/>       <reg name="r9" bitsize="32"/>       <reg name="r10" bitsize="32"/>       <reg name="r11" bitsize="32"/>       <reg name="r12" bitsize="32"/>       <reg name="sp" bitsize="32" type="data_ptr"/>       <reg name="lr" bitsize="32"/>       <reg name="pc" bitsize="32" type="code_ptr"/>       <reg name="xpsr" bitsize="32" regnum="25"/>       <reg name="control" bitsize="8" regnum="28" type="int" group="general" />       <reg name="faultmask" bitsize="8" regnum="29" type="int" group="general" />       <reg name="basepri" bitsize="8" regnum="30" type="int" group="general" />       <reg name="primask" bitsize="8" regnum="31" type="int" group="general" />       <reg name="s0" bitsize="32" regnum="32" type="float" group="float" />       <reg name="s1" bitsize="32" type="float" group="float" />       <reg name="s2" bitsize="32" type="float" group="float" />       <reg name="s3" bitsize="32" type="float" group="float" />       <reg name="s4" bitsize="32" type="float" group="float" />       <reg name="s5" bitsize="32" type="float" group="float" />       <reg name="s6" bitsize="32" type="float" group="float" />       <reg name="s7" bitsize="32" type="float" group="float" />       <reg name="s8" bitsize="32" type="float" group="float" />       <reg name="s9" bitsize="32" type="float" group="float" />       <reg name="s10" bitsize="32" type="float" group="float" />       <reg name="s11" bitsize="32" type="float" group="float" />       <reg name="s12" bitsize="32" type="float" group="float" />       <reg name="s13" bitsize="32" type="float" group="float" />       <reg name="s14" bitsize="32" type="float" group="float" />       <reg name="s15" bitsize="32" type="float" group="float" />       <reg name="s16" bitsize="32" type="float" group="float" />       <reg name="s17" bitsize="32" type="float" group="float" />       <reg name="s18" bitsize="32" type="float" group="float" />       <reg name="s19" bitsize="32" type="float" group="float" />       <reg name="s20" bitsize="32" type="float" group="float" />       <reg name="s21" bitsize="32" type="float" group="float" />       <reg name="s22" bitsize="32" type="float" group="float" />       <reg name="s23" bitsize="32" type="float" group="float" />       <reg name="s24" bitsize="32" type="float" group="float" />       <reg name="s25" bitsize="32" type="float" group="float" />       <reg name="s26" bitsize="32" type="float" group="float" />       <reg name="s27" bitsize="32" type="float" group="float" />       <reg name="s28" bitsize="32" type="float" group="float" />       <reg name="s29" bitsize="32" type="float" group="float" />       <reg name="s30" bitsize="32" type="float" group="float" />       <reg name="s31" bitsize="32" type="float" group="float" />       <reg name="fpscr" bitsize="32" type="int" group="float" />   </feature>   <feature name="org.gnu.gdb.arm.m-system">       <reg name="msp" bitsize="32" regnum="26" type="data_ptr" group="general" />       <reg name="psp" bitsize="32" regnum="27" type="data_ptr" group="general" />   </feature></target>
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qXfer:features:read:target.xml:de7,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: Xfer;features:read:target.xml:de7,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: Xfer: type:features;op:read;annex:target.xml;addr:3559;length:4096
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: l
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qTStatus
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: TStatus;
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: ?
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: S05
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qfThreadInfo
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: fThreadInfo;
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qL1200000000000000000
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: Hc-1
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qC
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qAttached
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: Attached;
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: g
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_all_regs ***
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 00010020ffffffff040000001ced00e032000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff80800206901000898010008
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qL1200000000000000000
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qXfer:memory-map:read::0,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: Xfer;memory-map:read::0,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: Xfer: type:memory-map;op:read;annex:;addr:0;length:4096
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: m<?xml version="1.0"?><!DOCTYPE memory-map PUBLIC "+//IDN gnu.org//DTD GDB Memory Map V1.0//EN"     "http://sourceware.org/gdb/gdb-memory-map.dtd"><memory-map>  <memory type="rom" start="0x00000000" length="0x20000"/>  <memory type="ram" start="0x20000000" length="0x4000"/>  <memory type="flash" start="0x08000000" length="0x20000">    <property name="blocksize">0x800</property>  </memory>  <memory type="ram" start="0x40000000" length="0x1fffffff"/>  <memory type="ram" start="0xe0000000" length="0x1fffffff"/>  <memory type="rom" start="0x1fffc800" length="0x3000"/>  <memory type="rom" start="0x1ffff800" length="0x10"/></memory-map>
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: qXfer:memory-map:read::27d,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: query: Xfer;memory-map:read::27d,1000
+2026-12-26T23:34:01 DEBUG gdb-server.c: Xfer: type:memory-map;op:read;annex:;addr:637;length:4096
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: l
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: m8000198,4
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_mem 4 bytes from 0x08000198 ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 00680028
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: p19
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T23:34:01 DEBUG read_write.c:  (16) ***
+2026-12-26T23:34:01 DEBUG usb.c: r_idx (16) = 0x21000000
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 00000021
+2026-12-26T23:34:01 DEBUG gdb-server.c: recv: m8000198,2
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_mem 2 bytes from 0x08000198 ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-26T23:34:01 DEBUG gdb-server.c: send: 0068
+2026-12-26T23:34:01 ERROR gdb-server.c: cannot recv: -2
+2026-12-26T23:34:01 DEBUG target.c: *** stlink_run ***
+2026-12-26T23:34:01 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T23:34:01 DEBUG read_write.c:  (16) ***
+2026-12-26T23:34:01 DEBUG usb.c: r_idx (16) = 0x21000000
+2026-12-26T23:34:01 INFO gdb-server.c: Listening at *:4242 (address 127.0.0.1)...
+2026-12-26T23:34:04 DEBUG target.c: *** stlink_run ***
+2026-12-26T23:34:04 DEBUG read_write.c: *** stlink_read_reg
+2026-12-26T23:34:04 DEBUG read_write.c:  (16) ***
+2026-12-26T23:34:04 DEBUG usb.c: r_idx (16) = 0x08000198
+2026-12-26T23:34:04 INFO target.c: Go to Thumb mode
+2026-12-26T23:34:04 DEBUG read_write.c: *** stlink_write_reg
+2026-12-26T23:34:04 DEBUG usb.c: WRITEREG verification error
+2026-12-26T23:34:04 WARN target.c: Failed to set the Thumb bit in xPSR
+Receive signal 2. Exiting...
+2026-12-26T23:34:04 DEBUG adapter.c: *** stlink_exit_debug_mode ***
+2026-12-26T23:34:04 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-26T23:34:04 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0000 to 0xe000edf0
+2026-12-26T23:34:04 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edfc
+2026-12-26T23:34:04 DEBUG adapter.c: *** stlink_close ***
+
+# SIGINT sent at 23:34:04, 3.0 s after gdb returned; st-util exit: 1

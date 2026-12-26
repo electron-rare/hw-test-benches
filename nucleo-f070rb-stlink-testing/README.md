@@ -44,6 +44,19 @@ Totals for `testing`, `detach` then immediate SIGINT: 13 cycles, probe dead
 5 times, st-util aborted 7 times (the probe survived 3 of those) and once
 did not exit. After a plain `disconnect`: 0 in 13. With a 3 s wait: 0 in 6.
 
+What decides is where the signal lands, not `detach` itself: in the 8 bad
+cycles "Receive signal 2" is logged during the `stlink_run()` that the main
+code does after the session; after `disconnect` it came before that call in
+12 cycles of 13, so the 0 in 13 does not show that `disconnect` is safe.
+
+With a patched st-util (the handler only sets a flag, the main thread closes
+the ST-LINK; `v1.9.0-91-ga3b7dac-dirty` in the logs):
+
+| Run | What | Result |
+|---|---|---|
+| `sigint-20261226-233309` | `detach` then immediate SIGINT, 20 cycles | probe fine 20 times, st-util exit 1, no BUSY line |
+| `sigint-20261226-233345` | the three other variants, 5 cycles each | probe fine 15 times, st-util exit 1 |
+
 `bench.py` was changed after `exec-20261226-215217`: it now waits before
 stopping st-util. The version here is the later one.
 

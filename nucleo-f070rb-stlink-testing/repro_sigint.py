@@ -87,6 +87,9 @@ def main() -> int:
     ap.add_argument("--repeat", type=int, default=3)
     ap.add_argument("--variants", default="quit-late,detach-late,quit-early,detach-early",
                     help="comma separated list of variants to run, in order")
+    ap.add_argument("--chips-dir", default=None,
+                    help="chip description directory to use with --stlink-bin "
+                         "(for a build that is not installed)")
     ap.add_argument("--stlink-bin", default=None,
                     help="directory of another stlink build to test (st-util, st-info), e.g. a released one; "
                          "its own chip files are used")
@@ -95,6 +98,8 @@ def main() -> int:
     if args.stlink_bin:
         BIN = Path(args.stlink_bin).resolve()
         ENV = {k: v for k, v in os.environ.items() if k != "STLINK_CHIPS_DIR"}
+        if args.chips_dir:
+            ENV["STLINK_CHIPS_DIR"] = str(Path(args.chips_dir).resolve())
     logdir = Path(args.log_dir).resolve() / time.strftime("sigint-%Y%m%d-%H%M%S")
     logdir.mkdir(parents=True)
     ok, text = probe_ok()
