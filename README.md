@@ -10,6 +10,8 @@ been posted upstream.
 | Directory | Tested | Board |
 |---|---|---|
 | `teensy41-audio-flange-pr508/` | PaulStoffregen/Audio PR 508, `effect_flange` before and after | Teensy 4.1 |
+| `nucleo-f070rb-libopencm3-iwdg-pr1669/` | libopencm3 PR 1669, IWDG timeout before and after | NUCLEO-F070RB |
+| `nucleo-f070rb-stlink-testing/` | stlink `testing` branch before v1.9.1, st-flash and st-util | NUCLEO-F070RB |
 
 ## Licence
 
