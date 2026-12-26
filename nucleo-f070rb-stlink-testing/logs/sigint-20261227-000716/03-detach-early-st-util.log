@@ -1,0 +1,17 @@
+st-util 1.9.0-91-ga3b7dac
+2026-12-27T00:07:20 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-27T00:07:20 INFO gdb-server.c: Listening at *:4242 (address 127.0.0.1)...
+2026-12-27T00:07:20 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-27T00:07:20 INFO gdb-server.c: Found 4 hw breakpoint registers
+2026-12-27T00:07:20 INFO gdb-server.c: GDB connected.
+2026-12-27T00:07:20 ERROR gdb-server.c: cannot recv: -2
+Receive signal 2. Exiting...
+2026-12-27T00:07:20 ERROR usb.c: READREG send request failed: LIBUSB_ERROR_BUSY
+2026-12-27T00:07:20 WARN target.c: Failed to read xPSR, Thumb bit not checked
+2026-12-27T00:07:20 ERROR usb.c: WRITEDEBUGREG send request failed: LIBUSB_ERROR_BUSY
+2026-12-27T00:07:20 ERROR usb.c: GET_CURRENT_MODE send request failed: LIBUSB_ERROR_BUSY
+libusb: error [do_close] Device handle closed while transfer was still being processed, but the device is still connected as far as we know
+libusb: error [do_close] A cancellation hasn't even been scheduled on the transfer for which the device is closing
+Assertion failed: (pthread_mutex_destroy(mutex) == 0), function usbi_mutex_destroy, file threads_posix.h, line 59.
+
+# SIGINT sent at 00:07:20, 0.0 s after gdb returned; st-util exit: -6

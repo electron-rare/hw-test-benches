@@ -34,6 +34,8 @@ WORK = Path.home() / "code/_workspaces/contrib-2026-12-26"
 BIN = WORK / "stlink-build/bin"
 GDB = Path.home() / ".platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb"
 ENV = dict(os.environ, STLINK_CHIPS_DIR=str(WORK / "stlink-src/config/chips"))
+SIGNAL = signal.SIGINT
+VERBOSE = ["-v"]
 PORT = 4242
 
 
@@ -50,7 +52,7 @@ def probe_ok() -> tuple[bool, str]:
 def run_variant(name: str, last_cmd: str, delay: float, logdir: Path, index: int) -> str:
     log = logdir / f"{index:02d}-{name}-st-util.log"
     with log.open("wb") as fh:
-        server = subprocess.Popen([str(BIN / "st-util"), "-v", "-p", str(PORT), "--multi"],
+        server = subprocess.Popen([str(BIN / "st-util"), *VERBOSE, "-p", str(PORT), "--multi"],
                                   stdout=fh, stderr=subprocess.STDOUT, env=ENV)
     try:
         deadline = time.monotonic() + 20
@@ -64,7 +66,7 @@ def run_variant(name: str, last_cmd: str, delay: float, logdir: Path, index: int
         (logdir / f"{index:02d}-{name}-gdb.log").write_text(f"rc={gdb.returncode}\n{gdb.stdout}{gdb.stderr}")
         time.sleep(delay)
         sent = time.strftime("%H:%M:%S")
-        server.send_signal(signal.SIGINT)
+        server.send_signal(SIGNAL)
         try:
             rc = server.wait(timeout=15)
         except subprocess.TimeoutExpired:
@@ -74,7 +76,7 @@ def run_variant(name: str, last_cmd: str, delay: float, logdir: Path, index: int
             server.kill()
             server.wait()
     with log.open("a") as fh:
-        fh.write(f"\n# SIGINT sent at {sent}, {delay} s after gdb returned; st-util exit: {rc}\n")
+        fh.write(f"\n# {SIGNAL.name} sent at {sent}, {delay} s after gdb returned; st-util exit: {rc}\n")
     time.sleep(1.0)
     ok, text = probe_ok()
     (logdir / f"{index:02d}-{name}-st-info.log").write_text(text)
@@ -87,6 +89,11 @@ def main() -> int:
     ap.add_argument("--repeat", type=int, default=3)
     ap.add_argument("--variants", default="quit-late,detach-late,quit-early,detach-early",
                     help="comma separated list of variants to run, in order")
+    ap.add_argument("--signal", choices=("INT", "TERM"), default="INT",
+                    help="signal sent to st-util (default INT)")
+    ap.add_argument("--quiet", action="store_true",
+                    help="run st-util without -v: its log is then nearly empty, "
+                         "but the timing is the one of normal use")
     ap.add_argument("--chips-dir", default=None,
                     help="chip description directory to use with --stlink-bin "
                          "(for a build that is not installed)")
@@ -95,6 +102,9 @@ def main() -> int:
                          "its own chip files are used")
     args = ap.parse_args()
     global BIN, ENV
+    global SIGNAL, VERBOSE
+    SIGNAL = signal.SIGINT if args.signal == "INT" else signal.SIGTERM
+    VERBOSE = [] if args.quiet else ["-v"]
     if args.stlink_bin:
         BIN = Path(args.stlink_bin).resolve()
         ENV = {k: v for k, v in os.environ.items() if k != "STLINK_CHIPS_DIR"}

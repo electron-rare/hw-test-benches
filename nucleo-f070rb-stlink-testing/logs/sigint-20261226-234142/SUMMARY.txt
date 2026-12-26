@@ -1,0 +1,4 @@
+01 detach-early  attempt 1: PROBE_OK st-util-exit=1
+02 detach-early  attempt 2: PROBE_OK st-util-exit=1
+03 detach-early  attempt 3: PROBE_OK st-util-exit=1
+no variant left the probe unusable

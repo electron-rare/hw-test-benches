@@ -56,6 +56,15 @@ the ST-LINK; `v1.9.0-91-ga3b7dac-dirty` in the logs):
 |---|---|---|
 | `sigint-20261226-233309` | `detach` then immediate SIGINT, 20 cycles | probe fine 20 times, st-util exit 1, no BUSY line |
 | `sigint-20261226-233345` | the three other variants, 5 cycles each | probe fine 15 times, st-util exit 1 |
+| `sigint-20261226-234115` | SIGTERM, after `detach` and after `disconnect`, 10 cycles each | probe fine 20 times, st-util exit 0 |
+| `sigint-20261226-234142` | `detach` then SIGINT, st-util without `-v`, 3 cycles | probe fine 3 times |
+
+Unpatched st-util again, other settings:
+
+| Run | What | Result |
+|---|---|---|
+| `sigint-20261227-000716` | without `-v`, `detach` then SIGINT | st-util aborted and probe dead on cycle 3 |
+| `sigint-20261227-000854` | SIGTERM after `detach` | st-util still running after 15 s, probe dead on cycle 1 |
 
 `bench.py` was changed after `exec-20261226-215217`: it now waits before
 stopping st-util. The version here is the later one.
