@@ -35,6 +35,14 @@ pass `--stlink-bin`, `--chips-dir`, `--gdb` and `--fw-dir` for another one.
 | `sigint-20261226-215635` | SIGINT loop, `testing`, 3 cycles per variant | probe dead on cycle 11 (`detach`, immediate SIGINT) |
 | `sigint-20261226-221434` | SIGINT loop, `testing`, immediate SIGINT only | 0 in 10 after `disconnect`, probe dead on the first cycle after `detach` |
 | `sigint-20261226-222740` | same loop with the released v1.9.0 | st-util aborted on cycles 2 and 4, probe dead on cycle 4 |
+| `sigint-20261226-230227` | `testing`, `detach` then immediate SIGINT | cycle 1: st-util aborted, probe fine; cycle 2: st-util still running after 15 s, probe dead |
+| `sigint-20261226-230322` | same | st-util aborted, probe dead on cycle 1 |
+| `sigint-20261226-230537` | same | st-util aborted, probe dead on cycle 1 |
+| `sigint-20261226-230613` | same, 6 cycles | probe fine every time; st-util aborted on cycles 4 and 6 |
+
+Totals for `testing`, `detach` then immediate SIGINT: 13 cycles, probe dead
+5 times, st-util aborted 7 times (the probe survived 3 of those) and once
+did not exit. After a plain `disconnect`: 0 in 13. With a 3 s wait: 0 in 6.
 
 `bench.py` was changed after `exec-20261226-215217`: it now waits before
 stopping st-util. The version here is the later one.

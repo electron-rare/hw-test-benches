@@ -1,0 +1,2 @@
+01 detach-early  attempt 1: PROBE_HUNG st-util-exit=-6
+stopped at the first variant that left the probe unusable

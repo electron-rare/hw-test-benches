@@ -1,0 +1,3 @@
+01 detach-early  attempt 1: PROBE_OK st-util-exit=-6
+02 detach-early  attempt 2: PROBE_HUNG st-util-exit=still running after 15 s
+stopped at the first variant that left the probe unusable
