@@ -1,0 +1,3 @@
+recheck-1: flash unchanged
+recheck-1: option area unchanged
+recheck-1: option word unchanged

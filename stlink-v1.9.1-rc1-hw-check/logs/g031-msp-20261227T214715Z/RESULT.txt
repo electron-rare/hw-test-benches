@@ -1,0 +1,1 @@
+DONE: all steps ran; flash and option bytes identical to the saved ones; core in Thread mode

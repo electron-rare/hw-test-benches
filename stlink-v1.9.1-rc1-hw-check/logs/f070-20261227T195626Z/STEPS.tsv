@@ -1,0 +1,8 @@
+utc	command	rc	output
+2026-12-27T19:56:26Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --version	0	steps/001-st-flash-version.log
+2026-12-27T19:56:26Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --version	0	steps/002-st-info-version.log
+2026-12-27T19:56:26Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/003-probe.log
+2026-12-27T19:56:26Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips PKG_CONFIG_PATH=<work>/prefix/lib/pkgconfig pkg-config --cflags --libs stlink	0	steps/004-pkg-config.log
+2026-12-27T19:56:27Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips cc -o dap_check dap_check.c -I<work>/prefix/include/stlink -I/opt/homebrew/Cellar/libusb/1.0.30/include/libusb-1.0 -L<work>/prefix/lib -lstlink -Wl,-rpath,<work>/prefix/lib	0	steps/005-cc.log
+2026-12-27T19:56:27Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/006-probe.log
+2026-12-27T19:56:27Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/bench/runs/f070-20261227T195626Z/dap/dap_check	0	dap/dap_check.log

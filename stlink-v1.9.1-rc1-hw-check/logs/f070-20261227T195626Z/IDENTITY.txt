@@ -1,0 +1,8 @@
+board f070
+probe_firmware V2J49S36
+flash 131072
+pagesize 2048
+sram 16384
+chipid 0x448
+descr STM32F07x
+voltage 3247 mV

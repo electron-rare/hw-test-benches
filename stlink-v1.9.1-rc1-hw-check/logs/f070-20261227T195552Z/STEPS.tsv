@@ -1,0 +1,4 @@
+utc	command	rc	output
+2026-12-27T19:55:52Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --version	0	steps/001-st-flash-version.log
+2026-12-27T19:55:52Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --version	0	steps/002-st-info-version.log
+2026-12-27T19:55:52Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/003-probe.log

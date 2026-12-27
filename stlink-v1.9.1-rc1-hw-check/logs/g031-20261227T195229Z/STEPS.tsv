@@ -1,0 +1,21 @@
+utc	command	rc	output
+2026-12-27T19:52:29Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --version --hot-plug	0	steps/001-st-flash-version.log
+2026-12-27T19:52:29Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --version --hot-plug	0	steps/002-st-info-version.log
+2026-12-27T19:52:29Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/003-probe.log
+2026-12-27T19:52:29Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/004-probe.log
+2026-12-27T19:52:29Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000 0	0	steps/005-before-flash.log
+2026-12-27T19:52:30Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/before/flash.second.bin 0x08000000 0	0	steps/006-before-flash.second.log
+2026-12-27T19:52:30Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/before/options.bin 0x1fff7800 128	0	steps/007-before-options.log
+2026-12-27T19:52:30Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/before/options.second.bin 0x1fff7800 128	0	steps/008-before-options.second.log
+2026-12-27T19:52:30Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug --area=option read <work>/bench/runs/g031-20261227T195229Z/before/optword.bin	0	steps/009-before-optword.log
+2026-12-27T19:52:30Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug --area=option read <work>/bench/runs/g031-20261227T195229Z/before/optword.second.bin	0	steps/010-before-optword.second.log
+2026-12-27T19:53:20Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/011-probe.log
+2026-12-27T19:54:15Z	ST_BIN=<work>/build-rc1/bin STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips /bin/sh hw_check.sh --serial <serial>	0	hwcheck/stdout.log
+2026-12-27T19:54:15Z	sha256 c0ba4d682315b16ff55ad5e27161fce7ec95c5379ee629603233d0eacab4b2f4	0	hwcheck/hw_check.log.orig
+2026-12-27T19:54:56Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/012-probe.log
+2026-12-27T19:54:57Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/after/flash.bin 0x08000000 0	0	steps/013-after-flash.log
+2026-12-27T19:54:57Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/after/flash.second.bin 0x08000000 0	0	steps/014-after-flash.second.log
+2026-12-27T19:54:57Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/after/options.bin 0x1fff7800 128	0	steps/015-after-options.log
+2026-12-27T19:54:57Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug read <work>/bench/runs/g031-20261227T195229Z/after/options.second.bin 0x1fff7800 128	0	steps/016-after-options.second.log
+2026-12-27T19:54:57Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug --area=option read <work>/bench/runs/g031-20261227T195229Z/after/optword.bin	0	steps/017-after-optword.log
+2026-12-27T19:54:57Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --hot-plug --area=option read <work>/bench/runs/g031-20261227T195229Z/after/optword.second.bin	0	steps/018-after-optword.second.log

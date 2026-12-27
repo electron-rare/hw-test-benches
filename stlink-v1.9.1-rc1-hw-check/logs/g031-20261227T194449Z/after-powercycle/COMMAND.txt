@@ -1,0 +1,1 @@
+openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c halt -c "reg pc" -c "reg msp" -c "reg xPSR" -c "mdw 0x40022020" -c "mdw 0x4002102c" -c "dump_image flash.bin 0x08000000 0x8000" -c "dump_image options.bin 0x1fff7800 128" -c resume -c shutdown

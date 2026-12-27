@@ -1,0 +1,8 @@
+board g031
+probe_firmware V2J34S25
+flash 32768
+pagesize 2048
+sram 8192
+chipid 0x466
+descr STM32G03x_G04x
+voltage 3190 mV

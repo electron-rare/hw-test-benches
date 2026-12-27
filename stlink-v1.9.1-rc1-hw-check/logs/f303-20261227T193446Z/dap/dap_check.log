@@ -1,0 +1,13 @@
+stlink library 1.9.1-rc1, 1 ST-LINK(s) found
+1: ST-LINK/V2-1
+  firmware V2J37, chip id 0x422
+  DP  DPIDR  0x2ba01477
+  AP0 TAR    0x1ffff7d0
+  AP0 TAR    write 0x20000554: read back
+  AP0 TAR    write 0x0aaaaaa8: read back
+  AP0 IDR    0x24770011
+  AP0 CSW    0x23000052
+  AP1 IDR    0x00000000
+  AP2 IDR    0x00000000
+  AP3 IDR    0x00000000
+1 passed, 0 failed, 0 skipped

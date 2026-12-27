@@ -1,0 +1,41 @@
+st-flash 1.9.1-rc1
+2026-12-27T20:54:57 INFO device.c: STM32G03x_G04x: 8 KiB SRAM, 32 KiB flash in at least 2 KiB pages.
+file ../before/flash.bin md5 checksum: 9fd4543b2437933733acd32ed0ca40ae, stlink checksum: 0x0074b3cb
+2026-12-27T20:54:57 INFO common_flash.c: Attempting to write 32768 (0x8000) bytes to stm32 address: 134217728 (0x8000000)
+-> Flash page at 0x8000000 erased (size: 0x800)
+-> Flash page at 0x8000800 erased (size: 0x800)
+-> Flash page at 0x8001000 erased (size: 0x800)
+-> Flash page at 0x8001800 erased (size: 0x800)
+-> Flash page at 0x8002000 erased (size: 0x800)
+-> Flash page at 0x8002800 erased (size: 0x800)
+-> Flash page at 0x8003000 erased (size: 0x800)
+-> Flash page at 0x8003800 erased (size: 0x800)
+-> Flash page at 0x8004000 erased (size: 0x800)
+-> Flash page at 0x8004800 erased (size: 0x800)
+-> Flash page at 0x8005000 erased (size: 0x800)
+-> Flash page at 0x8005800 erased (size: 0x800)
+-> Flash page at 0x8006000 erased (size: 0x800)
+-> Flash page at 0x8006800 erased (size: 0x800)
+-> Flash page at 0x8007000 erased (size: 0x800)
+-> Flash page at 0x8007800 erased (size: 0x800)
+
+2026-12-27T20:54:58 INFO flash_loader.c: Starting Flash write for WB/WL/G0/G4/C0/C5
+  1/16  pages written
+  2/16  pages written
+  3/16  pages written
+  4/16  pages written
+  5/16  pages written
+  6/16  pages written
+  7/16  pages written
+  8/16  pages written
+  9/16  pages written
+ 10/16  pages written
+ 11/16  pages written
+ 12/16  pages written
+ 13/16  pages written
+ 14/16  pages written
+ 15/16  pages written
+ 16/16  pages written
+
+2026-12-27T20:55:00 INFO common_flash.c: Starting verification of write complete
+2026-12-27T20:55:01 INFO common_flash.c: Flash written and verified! jolly good!

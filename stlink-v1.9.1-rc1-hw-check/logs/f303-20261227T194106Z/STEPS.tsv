@@ -1,0 +1,21 @@
+utc	command	rc	output
+2026-12-27T19:41:06Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --version	0	steps/001-st-flash-version.log
+2026-12-27T19:41:06Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --version	0	steps/002-st-info-version.log
+2026-12-27T19:41:06Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/003-probe.log
+2026-12-27T19:41:06Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/004-probe.log
+2026-12-27T19:41:09Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/before/flash.bin 0x08000000 0	0	steps/005-before-flash.log
+2026-12-27T19:41:11Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/before/flash.second.bin 0x08000000 0	0	steps/006-before-flash.second.log
+2026-12-27T19:41:11Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/before/options.bin 0x1ffff800 16	0	steps/007-before-options.log
+2026-12-27T19:41:11Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/before/options.second.bin 0x1ffff800 16	0	steps/008-before-options.second.log
+2026-12-27T19:41:11Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --area=option read <work>/bench/runs/f303-20261227T194106Z/before/optword.bin	0	steps/009-before-optword.log
+2026-12-27T19:41:11Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --area=option read <work>/bench/runs/f303-20261227T194106Z/before/optword.second.bin	0	steps/010-before-optword.second.log
+2026-12-27T19:41:38Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/011-probe.log
+2026-12-27T19:42:32Z	ST_BIN=<work>/build-rc1/bin STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips /bin/sh hw_check.sh --serial <serial>	0	hwcheck/stdout.log
+2026-12-27T19:42:32Z	sha256 8864e63a687c6af7ab1bacaed635ecbac34214a9dbfd4c30d13e6591c91b16b1	0	hwcheck/hw_check.log.orig
+2026-12-27T19:42:32Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-info --probe --hot-plug	0	steps/012-probe.log
+2026-12-27T19:42:35Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/after/flash.bin 0x08000000 0	0	steps/013-after-flash.log
+2026-12-27T19:42:37Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/after/flash.second.bin 0x08000000 0	0	steps/014-after-flash.second.log
+2026-12-27T19:42:37Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/after/options.bin 0x1ffff800 16	0	steps/015-after-options.log
+2026-12-27T19:42:37Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> read <work>/bench/runs/f303-20261227T194106Z/after/options.second.bin 0x1ffff800 16	0	steps/016-after-options.second.log
+2026-12-27T19:42:37Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --area=option read <work>/bench/runs/f303-20261227T194106Z/after/optword.bin	0	steps/017-after-optword.log
+2026-12-27T19:42:37Z	STLINK_CHIPS_DIR=<work>/stlink-rc1/config/chips <work>/build-rc1/bin/st-flash --serial <serial> --area=option read <work>/bench/runs/f303-20261227T194106Z/after/optword.second.bin	0	steps/018-after-optword.second.log

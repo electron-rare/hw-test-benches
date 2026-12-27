@@ -1,0 +1,13 @@
+PASS  write 1 bytes
+PASS  write 7 bytes
+PASS  write 8 bytes
+PASS  write 13 bytes
+PASS  write 255 bytes
+PASS  write 1023 bytes
+PASS  write 1025 bytes
+PASS  write 2049 bytes
+PASS  write 4097 bytes
+PASS  write 12345 bytes
+PASS  write 20000 bytes 20 times (0 errors)
+PASS  mass erase
+PASS  restore

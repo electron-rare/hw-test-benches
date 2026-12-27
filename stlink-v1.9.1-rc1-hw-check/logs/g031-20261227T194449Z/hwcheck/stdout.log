@@ -1,0 +1,24 @@
+Found 1 stlink programmers
+  version:    V2J34S25
+  flash:      32768 (pagesize: 2048)
+  sram:       8192
+  chipid:     0x466
+  dev-type:   STM32G03x_G04x
+  voltage:    3190 mV
+The flash of this device is overwritten and restored at the end.
+Can you program its firmware again in another way, and continue? [yes/no] INFO  backup of 32768 bytes
+INFO  read option bytes: exit code 0
+PASS  write 1 bytes
+PASS  write 7 bytes
+PASS  write 8 bytes
+PASS  write 13 bytes
+PASS  write 255 bytes
+PASS  write 1023 bytes
+PASS  write 1025 bytes
+PASS  write 2049 bytes
+PASS  write 4097 bytes
+PASS  write 12345 bytes
+PASS  write 20000 bytes 20 times (0 errors)
+PASS  mass erase
+PASS  restore
+0 step(s) failed, please attach hw_check.log

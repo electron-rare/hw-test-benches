@@ -1,0 +1,11 @@
+FLASH_OPTR (--area=option read): 0xf7fffeaa
+option area, raw bytes:
+0x1fff7800: aa fe ff f7 55 01 00 08 7f 00 00 00 80 ff ff ff
+0x1fff7810: 00 00 00 00 ff ff ff ff 1f 00 00 00 e0 ff ff ff
+0x1fff7820: 1f 00 00 00 e0 ff ff ff 7f 00 00 00 80 ff ff ff
+0x1fff7830: 00 00 00 00 ff ff ff ff ff ff ff ff ff ff ff ff
+0x1fff7840: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+0x1fff7850: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+0x1fff7860: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+0x1fff7870: 00 00 00 00 ff ff ff ff ff ff ff ff ff ff ff ff
+NRST_MODE: bit field not decoded: reference manual needed
