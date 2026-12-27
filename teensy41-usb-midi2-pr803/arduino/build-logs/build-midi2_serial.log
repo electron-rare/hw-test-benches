@@ -1,0 +1,5 @@
+Memory Usage on Teensy 4.1:
+  FLASH: code:42912, data:6312, headers:9140   free for files:8068100
+   RAM1: variables:8352, code:40360, padding:25176   free for local variables:450400
+   RAM2: variables:17600  free for malloc/new:506688
+

@@ -240,3 +240,8 @@ Teensy 4.1.
 
 MIT, see `LICENSE` at the root of this repository. The Teensy core is not
 included: clone it at the commit given above.
+
+## Arduino build
+
+The same five variants built with `arduino-cli` and the Teensy package 1.62.0 give the
+same descriptors and the same results: see [arduino/README.md](arduino/README.md).
