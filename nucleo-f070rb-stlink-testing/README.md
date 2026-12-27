@@ -17,6 +17,9 @@ for in issue 1519 before the v1.9.1 release candidate.
 | `repro_sigint.py` | loop that stops st-util with SIGINT after a gdb session |
 | `fw/` | the bare-metal test image the bench loads (228 bytes, touches no pin) |
 | `logs/exec-*/` | one directory per run of `bench.py`: `RESULTS.tsv`, `VERDICT.txt`, `steps/*.log` |
+| `repro_stflash_sigint.py` | loop that sends a signal to `st-flash write` and then checks the probe and the flash; it overwrites the flash of the target |
+| `logs/stflash-*/` | one directory per run of `repro_stflash_sigint.py`: `SUMMARY.txt` and the st-flash and st-info output of each cycle |
+| `logs/ci-replay-*/` | the Linux jobs of stlink's CI run in containers: scripts and result lines |
 | `logs/sigint-*/` | one directory per run of `repro_sigint.py`: `SUMMARY.txt` and the st-util, gdb and st-info output of each cycle |
 
 In the logs the serial number of the probe is replaced by `<serial>`, the
@@ -107,6 +110,26 @@ st-util `--remote` through st-server on the same machine.
 | `sigint-pr2-20261227-032452` | PR 2 | `detach` then SIGINT, 10 cycles, probe fine 10 times |
 
 The probe answered after every cycle.
+
+### After the maintainer's answer (2026-12-27)
+
+`testing` moved to 45a28a7, where `st-flash` no longer accesses the ST-LINK in
+its signal handler (f06c461). The PR was rebased on it, with SIGPIPE ignored
+(commit 73300ca).
+
+| Run | Tool | Result |
+|---|---|---|
+| `stflash-testing-20261227-130637` | st-flash of `testing` 45a28a7 | SIGINT during `write` of 120 KiB: 9 cycles stopped with exit code 255 after the write was completed, 1 cycle ended before the signal; probe fine 10 times |
+| `stflash-testing-20261227-130925` | st-flash of `testing` 45a28a7 | SIGTERM during `write`: 6 of 6 cycles stopped the same way, probe fine 6 times |
+| `sigint-pr1v3-20261227-131131` | st-util 73300ca | `detach` (10 cycles) or `disconnect` (10 cycles), then SIGINT at once, exit code 1, probe fine 20 times |
+| `sigint-pr1v3-20261227-131206` | st-util 73300ca | `detach`, then SIGTERM at once: 5 cycles, exit code 0, probe fine 5 times |
+| `ci-replay-pr1v3-73300ca` | 73300ca | Ubuntu 22.04 (CMake 4.2.3 from Kitware), 24.04, 26.04; gcc 11 to 15, clang 14 to 18 and 20 to 22: builds without warnings, 27 of 27 tests. The SIGPIPE test fails 30 of 30 times without the new line and passes 30 of 30 times with it |
+
+In the st-flash runs the signal is sent with `kill()` once st-flash has logged
+"Attempting to write". Two files alternate, so the read back shows whether the
+write was done. The script was checked against fake tools before the run (each
+simulated failure gives a non-zero exit status); that check is not in this
+repository.
 
 The first version was rebuilt from a copy of the source tree without git metadata:
 its logs show `v1.9.0` as the st-util version, the second version shows

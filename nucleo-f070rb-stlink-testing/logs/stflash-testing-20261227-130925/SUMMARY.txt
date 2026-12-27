@@ -1,0 +1,11 @@
+reference write 1 (image B) without a signal: rc=0, 8.2 s after "Attempting to write", PROBE_OK, flash NEW
+reference write 2 (image A) without a signal: rc=0, 8.1 s after "Attempting to write", PROBE_OK, flash NEW
+signal SIGTERM sent with kill() at 0.1,0.5,0.8 of T = 8.1 s after "Attempting to write", 2 time(s) each; st-flash gets 120 s to end
+01 at 0.10 attempt 1, image B: PROBE_OK STOPPED rc=255, ended 7.3 s after the signal, signal 0.8 s after the write began, last line before it: -> Flash page at 0x800e800 erased (size: 0x800); flash NEW
+02 at 0.10 attempt 2, image A: PROBE_OK STOPPED rc=255, ended 7.2 s after the signal, signal 0.8 s after the write began, last line before it: -> Flash page at 0x800e800 erased (size: 0x800); flash NEW
+03 at 0.50 attempt 1, image B: PROBE_OK STOPPED rc=255, ended 4.4 s after the signal, signal 4.0 s after the write began, last line before it:  27/60  pages written; flash NEW
+04 at 0.50 attempt 2, image A: PROBE_OK STOPPED rc=255, ended 4.0 s after the signal, signal 4.0 s after the write began, last line before it:  27/60  pages written; flash NEW
+05 at 0.80 attempt 1, image B: PROBE_OK STOPPED rc=255, ended 1.6 s after the signal, signal 6.5 s after the write began, last line before it:  55/60  pages written; flash NEW
+06 at 0.80 attempt 2, image A: PROBE_OK STOPPED rc=255, ended 1.6 s after the signal, signal 6.5 s after the write began, last line before it:  54/60  pages written; flash NEW
+the probe answered and the flash was read back after every cycle
+6 of 6 cycles STOPPED with the new image in the flash, 0 not as expected

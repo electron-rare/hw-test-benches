@@ -1,0 +1,134 @@
+st-flash 1.9.0-94-g45a28a7
+2026-12-27T13:09:54 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+file <bench>/runs/stflash-testing/stflash-20261227-130925/image-A.bin md5 checksum: 147a54fd45fbc27461d6eea243461fb, stlink checksum: 0x00ef4b7e
+2026-12-27T13:09:54 INFO common_flash.c: Attempting to write 122880 (0x1e000) bytes to stm32 address: 134217728 (0x8000000)
+-> Flash page at 0x8000000 erased (size: 0x800)
+-> Flash page at 0x8000800 erased (size: 0x800)
+-> Flash page at 0x8001000 erased (size: 0x800)
+-> Flash page at 0x8001800 erased (size: 0x800)
+-> Flash page at 0x8002000 erased (size: 0x800)
+-> Flash page at 0x8002800 erased (size: 0x800)
+-> Flash page at 0x8003000 erased (size: 0x800)
+-> Flash page at 0x8003800 erased (size: 0x800)
+-> Flash page at 0x8004000 erased (size: 0x800)
+-> Flash page at 0x8004800 erased (size: 0x800)
+-> Flash page at 0x8005000 erased (size: 0x800)
+-> Flash page at 0x8005800 erased (size: 0x800)
+-> Flash page at 0x8006000 erased (size: 0x800)
+-> Flash page at 0x8006800 erased (size: 0x800)
+-> Flash page at 0x8007000 erased (size: 0x800)
+-> Flash page at 0x8007800 erased (size: 0x800)
+-> Flash page at 0x8008000 erased (size: 0x800)
+-> Flash page at 0x8008800 erased (size: 0x800)
+-> Flash page at 0x8009000 erased (size: 0x800)
+-> Flash page at 0x8009800 erased (size: 0x800)
+-> Flash page at 0x800a000 erased (size: 0x800)
+-> Flash page at 0x800a800 erased (size: 0x800)
+-> Flash page at 0x800b000 erased (size: 0x800)
+-> Flash page at 0x800b800 erased (size: 0x800)
+-> Flash page at 0x800c000 erased (size: 0x800)
+-> Flash page at 0x800c800 erased (size: 0x800)
+-> Flash page at 0x800d000 erased (size: 0x800)
+-> Flash page at 0x800d800 erased (size: 0x800)
+-> Flash page at 0x800e000 erased (size: 0x800)
+-> Flash page at 0x800e800 erased (size: 0x800)
+
+Stopping after the current operation, the same signal (Ctrl+C) again ends at once
+-> Flash page at 0x800f000 erased (size: 0x800)
+-> Flash page at 0x800f800 erased (size: 0x800)
+-> Flash page at 0x8010000 erased (size: 0x800)
+-> Flash page at 0x8010800 erased (size: 0x800)
+-> Flash page at 0x8011000 erased (size: 0x800)
+-> Flash page at 0x8011800 erased (size: 0x800)
+-> Flash page at 0x8012000 erased (size: 0x800)
+-> Flash page at 0x8012800 erased (size: 0x800)
+-> Flash page at 0x8013000 erased (size: 0x800)
+-> Flash page at 0x8013800 erased (size: 0x800)
+-> Flash page at 0x8014000 erased (size: 0x800)
+-> Flash page at 0x8014800 erased (size: 0x800)
+-> Flash page at 0x8015000 erased (size: 0x800)
+-> Flash page at 0x8015800 erased (size: 0x800)
+-> Flash page at 0x8016000 erased (size: 0x800)
+-> Flash page at 0x8016800 erased (size: 0x800)
+-> Flash page at 0x8017000 erased (size: 0x800)
+-> Flash page at 0x8017800 erased (size: 0x800)
+-> Flash page at 0x8018000 erased (size: 0x800)
+-> Flash page at 0x8018800 erased (size: 0x800)
+-> Flash page at 0x8019000 erased (size: 0x800)
+-> Flash page at 0x8019800 erased (size: 0x800)
+-> Flash page at 0x801a000 erased (size: 0x800)
+-> Flash page at 0x801a800 erased (size: 0x800)
+-> Flash page at 0x801b000 erased (size: 0x800)
+-> Flash page at 0x801b800 erased (size: 0x800)
+-> Flash page at 0x801c000 erased (size: 0x800)
+-> Flash page at 0x801c800 erased (size: 0x800)
+-> Flash page at 0x801d000 erased (size: 0x800)
+-> Flash page at 0x801d800 erased (size: 0x800)
+
+2026-12-27T13:09:56 INFO flash_loader.c: Starting Flash write for VL/F0/F3/F1_XL
+2026-12-27T13:09:56 INFO flash_loader.c: Successfully loaded flash loader in sram
+2026-12-27T13:09:56 INFO flash_loader.c: Clear DFSR
+  1/60  pages written
+  2/60  pages written
+  3/60  pages written
+  4/60  pages written
+  5/60  pages written
+  6/60  pages written
+  7/60  pages written
+  8/60  pages written
+  9/60  pages written
+ 10/60  pages written
+ 11/60  pages written
+ 12/60  pages written
+ 13/60  pages written
+ 14/60  pages written
+ 15/60  pages written
+ 16/60  pages written
+ 17/60  pages written
+ 18/60  pages written
+ 19/60  pages written
+ 20/60  pages written
+ 21/60  pages written
+ 22/60  pages written
+ 23/60  pages written
+ 24/60  pages written
+ 25/60  pages written
+ 26/60  pages written
+ 27/60  pages written
+ 28/60  pages written
+ 29/60  pages written
+ 30/60  pages written
+ 31/60  pages written
+ 32/60  pages written
+ 33/60  pages written
+ 34/60  pages written
+ 35/60  pages written
+ 36/60  pages written
+ 37/60  pages written
+ 38/60  pages written
+ 39/60  pages written
+ 40/60  pages written
+ 41/60  pages written
+ 42/60  pages written
+ 43/60  pages written
+ 44/60  pages written
+ 45/60  pages written
+ 46/60  pages written
+ 47/60  pages written
+ 48/60  pages written
+ 49/60  pages written
+ 50/60  pages written
+ 51/60  pages written
+ 52/60  pages written
+ 53/60  pages written
+ 54/60  pages written
+ 55/60  pages written
+ 56/60  pages written
+ 57/60  pages written
+ 58/60  pages written
+ 59/60  pages written
+ 60/60  pages written
+
+2026-12-27T13:10:01 INFO common_flash.c: Starting verification of write complete
+2026-12-27T13:10:02 INFO common_flash.c: Flash written and verified! jolly good!
+Stopped by signal 15

@@ -1,0 +1,27 @@
+IMAGE Ubuntu 26.04.1 LTS, cmake version 4.2.3
+VERSION gcc-15: gcc-15 (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+RESULT gcc-15 debug configure rc=0
+RESULT gcc-15 debug build rc=0 warnings=0
+RESULT gcc-15 debug ctest rc=0 100% tests passed, 0 tests failed out of 27
+RESULT gcc-15 release configure rc=0
+RESULT gcc-15 release build rc=0 warnings=0
+VERSION clang-20: Ubuntu clang version 20.1.8 (2ubuntu8)
+RESULT clang-20 debug configure rc=0
+RESULT clang-20 debug build rc=0 warnings=0
+RESULT clang-20 debug ctest rc=0 100% tests passed, 0 tests failed out of 27
+RESULT clang-20 release configure rc=0
+RESULT clang-20 release build rc=0 warnings=0
+VERSION clang-21: Ubuntu clang version 21.1.8 (6ubuntu1)
+RESULT clang-21 debug configure rc=0
+RESULT clang-21 debug build rc=0 warnings=0
+RESULT clang-21 debug ctest rc=0 100% tests passed, 0 tests failed out of 27
+RESULT clang-21 release configure rc=0
+RESULT clang-21 release build rc=0 warnings=0
+VERSION clang-22: Ubuntu clang version 22.1.2 (1ubuntu1)
+RESULT clang-22 debug configure rc=0
+RESULT clang-22 debug build rc=0 warnings=0
+RESULT clang-22 debug ctest rc=0 100% tests passed, 0 tests failed out of 27
+RESULT clang-22 release configure rc=0
+RESULT clang-22 release build rc=0 warnings=0
+DONE fail=0
+rc=0

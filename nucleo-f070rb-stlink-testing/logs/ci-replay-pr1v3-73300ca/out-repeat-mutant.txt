@@ -1,0 +1,9 @@
+SHELL SigIgn:	0000000000000000
+FIRST_FAILURE 1/1 Test #18: test-gdb-server ..................***Failed    5.10 sec
+FIRST_FAILURE FAILED line 1461: st-util ended with status 0xd, opened 1, closed 0
+FIRST_FAILURE FAILED line 792: dev->running
+FIRST_FAILURE 0% tests passed, 1 tests failed out of 1
+FIRST_FAILURE The following tests FAILED:
+FIRST_FAILURE 	 18 - test-gdb-server (Failed)
+REPEAT_RESULT runs=30 pass=0 fail=30
+rc=0

@@ -1,0 +1,10 @@
+st-util 1.9.0-95-g73300ca
+2026-12-27T13:11:55 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-27T13:11:55 INFO gdb-server.c: Listening at *:4242 (address 127.0.0.1)...
+2026-12-27T13:11:55 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-27T13:11:55 INFO gdb-server.c: Found 4 hw breakpoint registers
+2026-12-27T13:11:55 INFO gdb-server.c: GDB connected.
+2026-12-27T13:11:55 ERROR gdb-server.c: cannot recv: -2
+Receive signal 2. Exiting...
+
+# SIGINT sent at 13:11:55, 0.0 s after gdb returned; st-util exit: 1
