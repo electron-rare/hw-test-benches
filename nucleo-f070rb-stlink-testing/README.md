@@ -115,7 +115,8 @@ The probe answered after every cycle.
 
 `testing` moved to 45a28a7, where `st-flash` no longer accesses the ST-LINK in
 its signal handler (f06c461). The PR was rebased on it, with SIGPIPE ignored
-(commit 73300ca).
+(commit 73300ca). The commit of the PR is 29846b8: the same code, with two
+comments in another style and one space less in the commit message.
 
 | Run | Tool | Result |
 |---|---|---|
@@ -125,6 +126,9 @@ its signal handler (f06c461). The PR was rebased on it, with SIGPIPE ignored
 | `sigint-pr1v3-20261227-131206` | st-util 73300ca | `detach`, then SIGTERM at once: 5 cycles, exit code 0, probe fine 5 times |
 | `ci-replay-pr1v3-73300ca` | 73300ca | Ubuntu 22.04 (CMake 4.2.3 from Kitware), 24.04, 26.04; gcc 11 to 15, clang 14 to 18 and 20 to 22: builds without warnings, 27 of 27 tests. The SIGPIPE test fails 30 of 30 times without the new line and passes 30 of 30 times with it |
 
+| `sigint-pr1v4-20261227-143450` | st-util 29846b8 | `detach` (10 cycles) or `disconnect` (10 cycles), then SIGINT at once: exit code 1, probe fine 20 times |
+| `sigint-pr1v4-20261227-143518` | st-util 29846b8 | `detach`, then SIGTERM at once: 5 cycles, exit code 0, probe fine 5 times |
+| `ci-replay-pr1v4-29846b8` | 29846b8 | Ubuntu 24.04, gcc 13 and clang 18: builds without warnings, 27 of 27 tests |
 | `stflash-second-20261227-140422` | st-flash of `testing` 45a28a7 | SIGINT twice, 0.5 s apart, during erase: st-flash is killed, the probe fails three checks in 30 s and one more 2 minutes later; it answers again after a replug |
 | `stflash-second-20261227-140946` | st-flash of `testing` 45a28a7 | SIGINT twice during the page writes: killed, the probe answers, flash partly written |
 | `stflash-second-20261227-141030` | st-flash of `testing` 45a28a7 | SIGTERM twice during erase: killed, the probe answers, flash partly written |
