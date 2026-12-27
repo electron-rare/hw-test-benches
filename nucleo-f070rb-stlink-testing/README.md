@@ -66,6 +66,17 @@ Unpatched st-util again, other settings:
 | `sigint-20261227-000716` | without `-v`, `detach` then SIGINT | st-util aborted and probe dead on cycle 3 |
 | `sigint-20261227-000854` | SIGTERM after `detach` | st-util still running after 15 s, probe dead on cycle 1 |
 
+All runs above were made with ST-LINK firmware V2J33S25. The probe was then
+updated to V2J49S36 with ST's STSW-LINK007:
+
+| Run | What | Result |
+|---|---|---|
+| `sigint-20261227-005532` | unpatched st-util, `detach` then SIGINT | st-util aborted and probe dead on cycle 1 |
+| `sigint-20261227-010629` | patched st-util, `detach` then SIGINT, 20 cycles | probe fine 20 times, st-util exit 1 |
+| `sigint-20261227-010655` | patched st-util, SIGTERM, 10 cycles | probe fine 10 times, st-util exit 0 |
+| `exec-20261227-010716` | `bench.py probe`, `testing` a3b7dac | PASS |
+| `exec-20261227-010732` | `bench.py flash gdb restore`, `testing` a3b7dac | PASS, no failed step |
+
 `bench.py` was changed after `exec-20261226-215217`: it now waits before
 stopping st-util. The version here is the later one.
 

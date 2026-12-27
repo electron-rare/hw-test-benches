@@ -1,0 +1,13 @@
+$ <work>/stlink-build/bin/st-info --chipid --freq=1x
+# rc=255 seconds=0.0 verdict=PASS
+Incorrect argument: --freq=1x
+
+st-info --version
+st-info --probe [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --serial [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --flash  [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --pagesize  [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --sram  [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --chipid  [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --descr  [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]
+st-info --voltage  [--connect-under-reset] [--hot-plug] [--freq=<kHz>] [--remote=<host[:port]>]

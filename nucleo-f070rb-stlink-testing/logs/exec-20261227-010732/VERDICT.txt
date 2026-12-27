@@ -1,0 +1,5 @@
+VERDICT PASS
+phases requested: flash gdb restore
+all phases ran to their end: True
+failed steps: 0
+logs: <bench>/runs/exec-20261227-010732

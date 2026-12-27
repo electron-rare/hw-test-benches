@@ -1,0 +1,7 @@
+$ <toolchain>/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261227-010732/gdb-under-reset.gdb <bench>/runs/exec-20261227-010732/fw/fw.elf
+# rc=0 seconds=0.2 verdict=PASS
+Reset_Handler () at <bench>/fw/main.c:24
+24	void Reset_Handler(void) {
+VEC0=0x20004000
+pc             0x8000070           0x8000070 <Reset_Handler>
+END=1

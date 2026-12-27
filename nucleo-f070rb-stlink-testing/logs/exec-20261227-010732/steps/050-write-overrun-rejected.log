@@ -1,0 +1,83 @@
+$ <work>/stlink-build/bin/st-flash --debug --serial <serial> write <bench>/runs/exec-20261227-010732/payload-overrun.bin 0x0801f800
+# rc=255 seconds=0.0 verdict=PASS
+st-flash 1.9.0-91-ga3b7dac
+2026-12-27T01:07:36 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-src/config/chips
+2026-12-27T01:07:36 DEBUG adapter.c: *** looking up stlink version ***
+2026-12-27T01:07:36 DEBUG stlink_hw.c: stlink variant  = ST-LINK/V2-1
+2026-12-27T01:07:36 DEBUG stlink_hw.c: stlink features = 0x0dbf
+2026-12-27T01:07:36 DEBUG adapter.c: st vid         = 0x0483 (expect 0x0483)
+2026-12-27T01:07:36 DEBUG adapter.c: stlink pid     = 0x374b
+2026-12-27T01:07:36 DEBUG adapter.c: stlink version = 0x2
+2026-12-27T01:07:36 DEBUG adapter.c: jtag version   = 0x31
+2026-12-27T01:07:36 DEBUG adapter.c: swim version   = 0x24
+2026-12-27T01:07:36 DEBUG adapter.c: stlink current mode: mass
+2026-12-27T01:07:36 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-27T01:07:36 DEBUG adapter.c: stlink current mode: mass
+2026-12-27T01:07:36 DEBUG adapter.c: *** stlink_enter_swd_mode ***
+2026-12-27T01:07:36 DEBUG device.c: Loading device parameters....
+2026-12-27T01:07:36 DEBUG device.c: *** stlink_core_id ***
+2026-12-27T01:07:36 DEBUG device.c: core_id = 0x0bb11477
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-27T01:07:36 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-27T01:07:36 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-27T01:07:36 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-27T01:07:36 DEBUG chipid.c: #
+2026-12-27T01:07:36 DEBUG chipid.c: chip_id 0x448
+2026-12-27T01:07:36 DEBUG chipid.c: flash_type 2
+2026-12-27T01:07:36 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-27T01:07:36 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-27T01:07:36 DEBUG chipid.c: sram_size 0x4000
+2026-12-27T01:07:36 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-27T01:07:36 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-27T01:07:36 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-27T01:07:36 DEBUG chipid.c: option_size 0x10
+2026-12-27T01:07:36 DEBUG chipid.c: flags 0
+
+2026-12-27T01:07:36 DEBUG chipid.c: otp_base 0
+
+2026-12-27T01:07:36 DEBUG chipid.c: otp_size 0
+
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-27T01:07:36 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-27T01:07:36 DEBUG target.c: *** stlink_force_debug_mode ***
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40015808
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x00001800 to 0x40015808
+2026-12-27T01:07:36 DEBUG target.c: *** stlink_reset ***
+2026-12-27T01:07:36 DEBUG target.c: *** stlink_soft_reset (halt) ***
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0003 to 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x01000501 to 0xe000edfc
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x00000008 to 0xe000ed30
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x01030003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x05fa0004 to 0xe000ed0c
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x02000003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x03030003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x00030003 at 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x0000000b at 0xe000ed30
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x0000001f to 0xe000ed30
+2026-12-27T01:07:36 DEBUG target.c: *** stlink_status ***
+2026-12-27T01:07:36 DEBUG usb.c: core status: 00030003
+2026-12-27T01:07:36 DEBUG target.c:   core status: halted
+file <bench>/runs/exec-20261227-010732/payload-overrun.bin md5 checksum: 70f4b356d5c98dab7279f9fdf4db123, stlink checksum: 0x0008020f
+2026-12-27T01:07:36 INFO common_flash.c: Attempting to write 4097 (0x1001) bytes to stm32 address: 134346752 (0x801f800)
+2026-12-27T01:07:36 ERROR common_flash.c: The size exceeds the size of the flash (0x00000800 bytes available)
+stlink_fwrite_flash() == -1
+2026-12-27T01:07:36 DEBUG adapter.c: *** stlink_exit_debug_mode ***
+2026-12-27T01:07:36 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0000 to 0xe000edf0
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_read_debug32  0x01000401 at 0xe000edfc
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x01000000 to 0xe000edfc
+2026-12-27T01:07:36 DEBUG read_write.c: *** stlink_write_debug32 0x00000008 to 0xe000ed30
+2026-12-27T01:07:36 DEBUG adapter.c: *** stlink_close ***

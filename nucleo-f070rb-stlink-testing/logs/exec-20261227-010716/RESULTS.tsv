@@ -1,0 +1,64 @@
+step	name	rc	verdict	seconds	command
+001	selftest-markers	-	PASS	0.0	marker lines: exact value passes; longer number, duplicate and missing marker fail
+002	selftest-payload	-	PASS	0.0	payload carries a reset vector that points at its own `b .`
+003	selftest-set-freq-pattern	-	PASS	0.0	frequency command: a retried WAIT is accepted, a final wait error and a transfer error are not
+004	selftest-pages	-	PASS	0.0	page rounding
+005	selftest-image-check	-	PASS	0.0	image check: accepts the image itself, rejects an image at the option base and an empty one
+006	selftest-ihex-in-main-flash	-	PASS	0.0	fw.hex holds exactly the 228 bytes of fw.bin from 0x08000000
+007	selftest-elf-in-main-flash	-	PASS	0.0	the loadable segments of fw.elf are exactly fw.bin from 0x08000000
+008	selftest-image-vectors	-	PASS	0.0	test image: initial SP at the top of SRAM, Thumb reset vector inside the image
+009	version-st-info	0	PASS	0.0	<work>/stlink-build/bin/st-info --version
+010	version-st-flash	0	PASS	0.0	<work>/stlink-build/bin/st-flash --version
+011	version-st-util	0	PASS	0.0	<work>/stlink-build/bin/st-util --version
+012	identify	0	PASS	0.0	<work>/stlink-build/bin/st-info --probe
+013	identify-serial	-	PASS	0.0	serial and ST-LINK firmware version parsed from st-info --probe
+014	identify-firmware	-	PASS	0.0	ST-LINK firmware V2J49S36; frequency setup needs J22 or later
+015	info-probe-under-reset	0	PASS	0.0	<work>/stlink-build/bin/st-info --probe --connect-under-reset
+016	info-probe-hot-plug	0	PASS	0.0	<work>/stlink-build/bin/st-info --probe --hot-plug
+017	info-chipid	0	PASS	0.0	<work>/stlink-build/bin/st-info --chipid
+018	info-flash	0	PASS	0.0	<work>/stlink-build/bin/st-info --flash
+019	info-pagesize	0	PASS	0.0	<work>/stlink-build/bin/st-info --pagesize
+020	info-sram	0	PASS	0.0	<work>/stlink-build/bin/st-info --sram
+021	info-descr	0	PASS	0.0	<work>/stlink-build/bin/st-info --descr
+022	info-serial	0	PASS	0.0	<work>/stlink-build/bin/st-info --serial
+023	info-voltage	0	INFO	0.0	<work>/stlink-build/bin/st-info --voltage
+024	ref-read-256	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-010716/ref256.bin 0x08000000 0x100
+025	read-under-reset	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --connect-under-reset read <bench>/runs/exec-20261227-010716/read-under-reset.bin 0x08000000 0x100
+026	compare-under-reset	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+027	read-hot-plug	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --hot-plug read <bench>/runs/exec-20261227-010716/read-hot-plug.bin 0x08000000 0x100
+028	compare-hot-plug	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+029	read-freq-5	0	PASS	1.4	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=5 read <bench>/runs/exec-20261227-010716/read-freq-5.bin 0x08000000 0x100
+030	compare-freq-5	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+031	read-freq-15	0	PASS	0.5	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=15 read <bench>/runs/exec-20261227-010716/read-freq-15.bin 0x08000000 0x100
+032	compare-freq-15	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+033	read-freq-25	0	PASS	0.3	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=25 read <bench>/runs/exec-20261227-010716/read-freq-25.bin 0x08000000 0x100
+034	compare-freq-25	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+035	read-freq-50	0	PASS	0.2	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=50 read <bench>/runs/exec-20261227-010716/read-freq-50.bin 0x08000000 0x100
+036	compare-freq-50	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+037	read-freq-100	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=100 read <bench>/runs/exec-20261227-010716/read-freq-100.bin 0x08000000 0x100
+038	compare-freq-100	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+039	read-freq-125	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=125 read <bench>/runs/exec-20261227-010716/read-freq-125.bin 0x08000000 0x100
+040	compare-freq-125	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+041	read-freq-240	0	PASS	0.1	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=240 read <bench>/runs/exec-20261227-010716/read-freq-240.bin 0x08000000 0x100
+042	compare-freq-240	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+043	read-freq-480	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=480 read <bench>/runs/exec-20261227-010716/read-freq-480.bin 0x08000000 0x100
+044	compare-freq-480	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+045	read-freq-950	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=950 read <bench>/runs/exec-20261227-010716/read-freq-950.bin 0x08000000 0x100
+046	compare-freq-950	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+047	read-freq-1200	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=1200 read <bench>/runs/exec-20261227-010716/read-freq-1200.bin 0x08000000 0x100
+048	compare-freq-1200	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+049	read-freq-1800	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=1800 read <bench>/runs/exec-20261227-010716/read-freq-1800.bin 0x08000000 0x100
+050	compare-freq-1800	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+051	read-freq-4000	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=4000 read <bench>/runs/exec-20261227-010716/read-freq-4000.bin 0x08000000 0x100
+052	compare-freq-4000	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+053	read-freq-4M	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=4M read <bench>/runs/exec-20261227-010716/read-freq-4M.bin 0x08000000 0x100
+054	compare-freq-4M	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+055	read-freq-unlisted-777	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --freq=777 read <bench>/runs/exec-20261227-010716/read-freq-unlisted-777.bin 0x08000000 0x100
+056	compare-freq-unlisted-777	-	PASS	0.0	got 256 bytes, want 256 bytes, first difference at offset None
+057	bad-freq-rejected	255	PASS	0.0	<work>/stlink-build/bin/st-info --chipid --freq=1x
+058	bad-serial-rejected	255	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial 00DEADBEEF00DEADBEEF0000 read <bench>/runs/exec-20261227-010716/never.bin 0x08000000 4
+059	option-word-read	0	INFO	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> --area=option read
+060	backup-trusted	-	PASS	0.0	two full read-outs match the recorded sha256, option baseline present
+061	backup-same-probe	-	PASS	0.0	the backup was read through the ST-LINK that is plugged in now
+062	option-read-probe	0	PASS	0.0	<work>/stlink-build/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-010716/option-probe.bin 0x1ffff800 0x10
+063	option-bytes-unchanged-probe	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
