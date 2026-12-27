@@ -118,8 +118,14 @@ The sketch detaches and re-attaches USB without restarting the CPU.
 `usb_midi2_alt_setting` is still 1 when `SET_CONFIGURATION` is handled, 3 times
 out of 3 on each type; in the control passes, where the sketch zeroes it while
 detached, it reads 0. USB 2.0 (9.2.3) says the default is 0. Only
-`SET_INTERFACE` writes the variable (`usb.c` line 669). No effect was seen with
-macOS, which selects alternate 1 again. See the `RESULT reenum` line of each
+`SET_INTERFACE` writes the variable (`usb.c` line 669). With macOS, in 3 of
+the 30 re-attaches where the variable was left at 1, the board still answered
+alternate 1 to `GET_INTERFACE` while `ioreg` showed alternate 0
+(`arduino/reports/run-midi2_serial-reenum.out` line 2006,
+`arduino/reports/run-midi2_x16-reenum.out` lines 4320 and 6651); in the 30
+control passes, never. The checks that followed those 3 passed. The `ioreg`
+field was not checked against a USB capture. See the `RESULT reenum` line of
+each
 `run-*-reenum.out`. The values themselves are in the second `30067d07` line
 received from source `rx@1` after each `listen 1 rz` (control, `00000000`) and
 `listen 1 rc` (run, `00000001`).
