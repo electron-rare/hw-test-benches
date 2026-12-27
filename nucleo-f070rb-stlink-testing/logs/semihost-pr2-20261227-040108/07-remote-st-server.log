@@ -1,0 +1,5 @@
+2026-12-27T04:01:43 INFO server.c: Serving ST-LINK (chip discovery is done by the client)
+2026-12-27T04:01:43 INFO server.c: Listening on 127.0.0.1:4500
+2026-12-27T04:01:43 INFO server.c: Client connected from 127.0.0.1
+2026-12-27T04:01:45 INFO server.c: Client disconnected
+2026-12-27T04:01:45 INFO server.c: Shutting down

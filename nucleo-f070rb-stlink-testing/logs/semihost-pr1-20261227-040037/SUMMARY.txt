@@ -1,0 +1,9 @@
+signal SIGINT, expected: local EXITED, remote EXITED_AFTER_INPUT
+01 local  attempt 1: PROBE_OK EXITED rc=1 after 0.12 s
+02 local  attempt 2: PROBE_OK EXITED rc=1 after 0.11 s
+03 local  attempt 3: PROBE_OK EXITED rc=1 after 0.12 s
+04 remote attempt 1: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.12 s after the byte, 3.12 s after the signal
+05 remote attempt 2: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.11 s after the byte, 3.11 s after the signal
+06 remote attempt 3: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.20 s after the byte, 3.24 s after the signal
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result

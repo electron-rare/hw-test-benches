@@ -1,0 +1,4 @@
+signal SIGINT, expected: local EXITED
+01 local  attempt 1: PROBE_OK EXITED rc=1 after 0.12 s
+the probe answered after every cycle
+0 of 1 cycles did not give the expected result

@@ -1,0 +1,9 @@
+signal SIGTERM, expected: local EXITED, remote EXITED
+01 local  attempt 1: PROBE_OK EXITED rc=0 after 0.11 s
+02 local  attempt 2: PROBE_OK EXITED rc=0 after 0.11 s
+03 local  attempt 3: PROBE_OK EXITED rc=0 after 0.13 s
+04 remote attempt 1: PROBE_OK EXITED rc=0 after 0.11 s
+05 remote attempt 2: PROBE_OK EXITED rc=0 after 0.11 s
+06 remote attempt 3: PROBE_OK EXITED rc=0 after 0.11 s
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result

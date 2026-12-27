@@ -1,0 +1,3 @@
+st-util: ended
+gdb: rc=1
+st-server: terminated

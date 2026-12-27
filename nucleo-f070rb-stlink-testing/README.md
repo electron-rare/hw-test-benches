@@ -91,6 +91,23 @@ before the ST-LINK is opened), firmware V2J49:
 | `alt-20261227/pass1` | same with the first version, runs alternated with the line above | probe fine 40 times |
 | `sigint-20261227-020013` | first version again, 20 cycles | probe fine 20 times |
 
+Semihosting read from stdin (`repro_semihost_stdin.py`): gdb resets and halts the
+core, writes three instructions to the SRAM (`movs r0, #7`, `bkpt 0xab`, a branch
+back) and continues, so st-util waits in `SYS_READC` on an empty pipe. Nothing is
+written to the flash. The signal is sent one second later. "PR 1" is the patch
+above, "PR 2" a follow-up that waits for stdin with `poll()`. `remote` means
+st-util `--remote` through st-server on the same machine.
+
+| Run | st-util | Result |
+|---|---|---|
+| `semihost-pr1-20261227-040037` | PR 1 | local: ends on SIGINT 3 of 3; remote: ends only after a byte on stdin, 3 of 3 |
+| `semihost-pr2-20261227-040108` | PR 2 | ends on SIGINT, local 5 of 5, remote 5 of 5 |
+| `semihost-pr2-20261227-040159` | PR 2 | ends on SIGTERM, local 3 of 3, remote 3 of 3 |
+| `semihost-pr2-20261227-040017` | PR 2 | first run of the script, one local cycle |
+| `sigint-pr2-20261227-032452` | PR 2 | `detach` then SIGINT, 10 cycles, probe fine 10 times |
+
+The probe answered after every cycle.
+
 The first version was rebuilt from a copy of the source tree without git metadata:
 its logs show `v1.9.0` as the st-util version, the second version shows
 `v1.9.0-91-ga3b7dac-dirty`.

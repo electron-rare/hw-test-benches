@@ -1,0 +1,8 @@
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x08000196 in ?? ()
+0x20002000:	0x2007	0xbeab	0xe7fc
+pc             0x20002000          0x20002000
+sp             0x20003000          0x20003000
+xpsr           0xc1000000          -1056964608
+Remote connection closed
