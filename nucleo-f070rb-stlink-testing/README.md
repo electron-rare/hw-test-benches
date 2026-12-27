@@ -125,6 +125,16 @@ its signal handler (f06c461). The PR was rebased on it, with SIGPIPE ignored
 | `sigint-pr1v3-20261227-131206` | st-util 73300ca | `detach`, then SIGTERM at once: 5 cycles, exit code 0, probe fine 5 times |
 | `ci-replay-pr1v3-73300ca` | 73300ca | Ubuntu 22.04 (CMake 4.2.3 from Kitware), 24.04, 26.04; gcc 11 to 15, clang 14 to 18 and 20 to 22: builds without warnings, 27 of 27 tests. The SIGPIPE test fails 30 of 30 times without the new line and passes 30 of 30 times with it |
 
+| `stflash-second-20261227-140422` | st-flash of `testing` 45a28a7 | SIGINT twice, 0.5 s apart, during erase: st-flash is killed, the probe fails three checks in 30 s and one more 2 minutes later; it answers again after a replug |
+| `stflash-second-20261227-140946` | st-flash of `testing` 45a28a7 | SIGINT twice during the page writes: killed, the probe answers, flash partly written |
+| `stflash-second-20261227-141030` | st-flash of `testing` 45a28a7 | SIGTERM twice during erase: killed, the probe answers, flash partly written |
+
+The three `stflash-second` runs use `--second-after 0.5`: the same signal is
+sent a second time, as a second Ctrl+C would do. Each run stops at the first
+cycle after which the probe does not answer, so they give no rate. Before
+them, a second Ctrl+C typed on the keyboard in two runs in a row had left the
+probe without an answer; there is no log of those two runs.
+
 In the st-flash runs the signal is sent with `kill()` once st-flash has logged
 "Attempting to write". Two files alternate, so the read back shows whether the
 write was done. The script was checked against fake tools before the run (each

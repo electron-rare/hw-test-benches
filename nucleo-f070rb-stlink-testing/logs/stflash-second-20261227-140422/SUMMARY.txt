@@ -1,0 +1,7 @@
+reference write 1 (image B) without a signal: rc=0, 8.4 s after "Attempting to write", PROBE_OK, flash NEW
+reference write 2 (image A) without a signal: rc=0, 11.6 s after "Attempting to write", PROBE_OK, flash NEW
+signal SIGINT sent with kill() at 0.1,0.3,0.5 of T = 11.6 s after "Attempting to write", 2 time(s) each; st-flash gets 120 s to end
+the same signal is sent again 0.50 s after the first one
+01 at 0.10 attempt 1: PROBE_HUNG KILLED rc=-2, ended 0.5 s after the signal [second signal sent 0.50 s after the first], signal 1.2 s after the write began, last line before it: -> Flash page at 0x8014800 erased (size: 0x800) [st-info try 1: rc=0, found 1, chipid 0x000, 4 timeouts; try 2: rc=0, found 1, chipid 0x000, 4 timeouts; try 3: rc=0, found 1, chipid 0x000, 4 timeouts]; flash not read
+HALTED: the probe failed three checks in 30 s
+1 of 1 cycles KILLED by the second signal, probe failing three checks after 1 of them (the run stops at the first one, so this is not a rate)

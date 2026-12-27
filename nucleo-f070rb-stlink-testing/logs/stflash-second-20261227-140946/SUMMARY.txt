@@ -1,0 +1,7 @@
+reference write 1 (image B) without a signal: rc=0, 8.2 s after "Attempting to write", PROBE_OK, flash NEW
+reference write 2 (image A) without a signal: rc=0, 8.9 s after "Attempting to write", PROBE_OK, flash NEW
+signal SIGINT sent with kill() at 0.5 of T = 8.9 s after "Attempting to write", 1 time(s) each; st-flash gets 120 s to end
+the same signal is sent again 0.50 s after the first one
+01 at 0.50 attempt 1: PROBE_OK KILLED rc=-2, ended 0.5 s after the signal [second signal sent 0.50 s after the first], signal 4.5 s after the write began, last line before it:  28/60  pages written; flash MIXED 122880 bytes read, first difference with the new image at offset 69632 (file kept)
+the probe answered after every cycle and image A was written back
+1 of 1 cycles KILLED by the second signal, probe failing three checks after 0 of them (the run stops at the first one, so this is not a rate)

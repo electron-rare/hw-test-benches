@@ -1,0 +1,9 @@
+st-flash v1.9.0-94-g45a28a7
+sha256 of st-flash: b5c7a9e9aa21d2552af7a86619af9887c74480494188d598dd1838ccd11e49c1
+image A: 122880 bytes, sha256 db706dff8c592a61a5a604a10d2f8f2a2f88cccbfbb6dff57d34d6e5a7a594da
+image B: 122880 bytes, sha256 e97b1204001a76c3608f2b2aab07678cbed04e1dd7bb370a7882d2acef5c31ac
+otool -L:
+<work>/stlink-testing-45a28a7-build/bin/st-flash:
+	@rpath/libstlink.1.dylib (compatibility version 1.0.0, current version 1.9.0)
+	/opt/homebrew/opt/libusb/lib/libusb-1.0.0.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)

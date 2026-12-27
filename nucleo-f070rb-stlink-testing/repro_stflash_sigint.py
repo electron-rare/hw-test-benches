@@ -52,6 +52,16 @@ The exit status is 0 only if both reference writes succeeded without an error
 line, and every cycle is STOPPED, FINISHED or ENDED_EARLY with the probe
 answering at the first try and read back NEW, with at least one STOPPED.
 
+With --second-after S the same signal is sent again S seconds after the first
+one, as a second Ctrl+C would do. st-flash is then expected to die from it at
+once (KILLED), in the middle of what it was doing, and the question is only
+whether the probe still answers. The flash is left partly written, so a write
+without a signal follows each cycle to bring it back to a known image. The
+exit status is then 0 if every cycle was KILLED, whatever the probe did; the
+summary gives the number of such cycles after which the probe failed its
+three checks; whether a replug was needed is not seen by the script. The
+run still stops at the first one: the probe has to be unplugged.
+
 If this script gets SIGINT, SIGTERM or SIGHUP it lets a running st-flash end
 on its own (a second signal would kill st-flash at once) and then exits.
 
@@ -83,6 +93,7 @@ ERROR_RE = re.compile(r"\bERROR\b|\(\) == -1|Failed to")
 GOOD_WITH_NEW = ("STOPPED", "FINISHED", "ENDED_EARLY")
 children: list[subprocess.Popen] = []                  # running tools, stopped if this script is ended
 serials: set[str] = set()
+probe_details: list[str] = []                           # one entry per st-info run of the last probe_ok()
 
 
 def mask(text: str) -> str:
@@ -141,11 +152,16 @@ def run_tool(cmd: list[str], env: dict, log: Path, seconds: float, grace: float 
 
 def probe_ok(bindir: Path, env: dict, log: Path) -> tuple[bool, int]:
     """(the ST-LINK answers and reports chip id 0x448, number of tries)."""
+    probe_details.clear()
     for attempt in (1, 2, 3):
         one = log.with_name(f"{log.stem}-try{attempt}{log.suffix}")
-        rc = run_tool([str(bindir / "st-info"), "--probe"], env, one, 60)
+        rc = run_tool([str(bindir / "st-info"), "--probe"], env, one, 180)   # None: stopped by this script
         text = one.read_text(errors="replace")
         serials.update(SERIAL_RE.findall(text))
+        found = re.search(r"Found (\d+) stlink", text)
+        chip = re.search(r"chipid:\s+(\S+)", text)
+        probe_details.append(f"try {attempt}: rc={rc}, found {found.group(1) if found else '?'}, "
+                             f"chipid {chip.group(1) if chip else '?'}, {text.count('timed out')} timeouts")
         if rc == 0 and "Found 1 stlink programmers" in text and CHIP_RE.search(text):
             return True, attempt
         if attempt < 3:
@@ -194,7 +210,7 @@ def reference(bindir: Path, env: dict, log: Path, image_path: Path) -> tuple[int
 
 
 def cycle(bindir: Path, env: dict, logdir: Path, tag: str, image_path: Path, new: bytes, old: bytes,
-          sig: signal.Signals, delay: float, wait: float) -> tuple[bool, str, str]:
+          sig: signal.Signals, delay: float, wait: float, second: float | None = None) -> tuple[bool, str, str]:
     """One interrupted write. Returns (probe answers, result, state of the flash)."""
     log = logdir / f"{tag}-st-flash-write.log"
     result = "ABORTED"
@@ -216,6 +232,14 @@ def cycle(bindir: Path, env: dict, logdir: Path, tag: str, image_path: Path, new
                     before = log.read_text(errors="replace").strip().splitlines()
                     proc.send_signal(sig)
                     sent = time.monotonic()
+                    twice = ""
+                    if second is not None:
+                        try:
+                            proc.wait(second)
+                            twice = " [second signal not sent: st-flash had ended]"
+                        except subprocess.TimeoutExpired:
+                            proc.send_signal(sig)
+                            twice = f" [second signal sent {time.monotonic() - sent:.2f} s after the first]"
                     try:
                         rc = proc.wait(wait)
                         took = time.monotonic() - sent
@@ -231,6 +255,7 @@ def cycle(bindir: Path, env: dict, logdir: Path, tag: str, image_path: Path, new
                         result += f" rc={rc}, ended {took:.1f} s after the signal"
                     except subprocess.TimeoutExpired:
                         result = f"NOT_EXITED after {wait:.0f} s"
+                    result += twice
                     result += f", signal {delay:.1f} s after the write began, last line before it: " \
                               f"{before[-1][-60:] if before else '(none)'}"
         finally:
@@ -242,6 +267,8 @@ def cycle(bindir: Path, env: dict, logdir: Path, tag: str, image_path: Path, new
     ok, tries = probe_ok(bindir, env, logdir / f"{tag}-st-info.log")
     if ok and tries > 1:
         result += f" [PROBE_SLOW: answered at try {tries} only]"
+    if not ok or tries > 1:
+        result += " [st-info " + "; ".join(probe_details) + "]"
     return ok, result, read_back(bindir, env, logdir, tag, new, old) if ok else "not read"
 
 
@@ -273,6 +300,8 @@ def main() -> int:
                     help="when the signal is sent, as fractions of the duration T of a write")
     ap.add_argument("--repeat", type=int, default=2)
     ap.add_argument("--signal", choices=("INT", "TERM"), default="INT")
+    ap.add_argument("--second-after", type=float, default=None,
+                    help="send the signal a second time, this many seconds after the first one")
     args = ap.parse_args()
     bindir = Path(args.stlink_bin).resolve()
     chips = Path(args.chips_dir).resolve()
@@ -282,6 +311,8 @@ def main() -> int:
         fractions = [float(f) for f in args.fractions.split(",")]
     except ValueError:
         ap.error("--fractions must be numbers separated by commas")
+    if args.second_after is not None and (not 0 < args.second_after <= 5 or max(fractions) > 0.7):
+        ap.error("--second-after must be between 0 and 5 seconds, with fractions up to 0.7")
     if args.repeat < 1 or not fractions or not all(0 < f < 1 for f in fractions):
         ap.error("--repeat must be at least 1 and every fraction between 0 and 1")
     if not 1024 <= args.size <= 128 * 1024 or args.size % 4:
@@ -347,6 +378,8 @@ def run(args: argparse.Namespace, bindir: Path, env: dict, sig: signal.Signals, 
     wait = max(120.0, 3 * duration)
     note(f"signal {sig.name} sent with kill() at {args.fractions} of T = {duration:.1f} s after "
          f"\"{WRITE_LINE}\", {args.repeat} time(s) each; st-flash gets {wait:.0f} s to end")
+    if args.second_after is not None:
+        return run_second(args, bindir, env, sig, fractions, logdir, images, paths, duration, wait, note)
     in_flash = "A"
     index = stopped = bad = 0
     halted = ""
@@ -380,6 +413,48 @@ def run(args: argparse.Namespace, bindir: Path, env: dict, sig: signal.Signals, 
     note(f"HALTED: {halted}" if halted else "the probe answered and the flash was read back after every cycle")
     note(f"{stopped} of {index} cycles STOPPED with the new image in the flash, {bad} not as expected")
     return 1 if halted or bad or not stopped else 0
+
+
+def run_second(args, bindir: Path, env: dict, sig: signal.Signals, fractions: list[float], logdir: Path,
+               images: dict, paths: dict, duration: float, wait: float, note) -> int:
+    """Cycles with the signal sent twice; image A is in the flash at the start and after each cycle."""
+    note(f"the same signal is sent again {args.second_after:.2f} s after the first one")
+    index = killed = hung = 0
+    halted = ""
+    for fraction in fractions:
+        for attempt in range(1, args.repeat + 1):
+            index += 1
+            tag = f"{index:02d}"
+            ok, result, state = cycle(bindir, env, logdir, tag, paths["B"], images["B"], images["A"], sig,
+                                      fraction * duration, wait, args.second_after)
+            handler_ran = HANDLER_TEXT.decode() in (logdir / f"{tag}-st-flash-write.log").read_text(errors="replace")
+            was_killed = result.split()[0] == "KILLED" and "second signal sent" in result \
+                and "had to be" not in result and handler_ran
+            killed += was_killed
+            hung += was_killed and not ok
+            note(f"{tag} at {fraction:.2f} attempt {attempt}: {'PROBE_OK' if ok else 'PROBE_HUNG'} {result}; "
+                 f"flash {state}")
+            if "unkillable" in result:
+                halted = "a st-flash process could not be ended and may still hold the probe"
+            elif not ok:
+                halted = "the probe failed three checks in 30 s" if was_killed else \
+                    "the probe failed three checks, but not after a kill by the second signal: not counted"
+            elif state.startswith("READ_FAILED"):
+                halted = "st-info answered but the flash cannot be read back: possible hang, not counted as one"
+            else:
+                rc, _ = reference(bindir, env, logdir / f"{tag}-restore-st-flash-write.log", paths["A"])
+                ok, _ = probe_ok(bindir, env, logdir / f"{tag}-restore-st-info.log")
+                state = read_back(bindir, env, logdir, f"{tag}-restore", images["A"], None) if ok else "not read"
+                if rc != 0 or not ok or state != "NEW":
+                    halted = f"image A could not be written back (rc={rc}, flash {state})"
+            if halted:
+                break
+        if halted:
+            break
+    note(f"HALTED: {halted}" if halted else "the probe answered after every cycle and image A was written back")
+    note(f"{killed} of {index} cycles KILLED by the second signal, probe failing three checks after {hung} of them "
+         "(the run stops at the first one, so this is not a rate)")
+    return 0 if killed == index and (not halted or halted == "the probe failed three checks in 30 s") else 1
 
 
 if __name__ == "__main__":

@@ -1,0 +1,11 @@
+libusb: warning [darwin_transfer_status] transfer error: timed out
+libusb: warning [darwin_transfer_status] transfer error: timed out
+libusb: warning [darwin_transfer_status] transfer error: timed out
+libusb: warning [darwin_transfer_status] transfer error: timed out
+Found 1 stlink programmers
+  version:    V2
+  flash:      0 (pagesize: 0)
+  sram:       0
+  chipid:     0x000
+  dev-type:   unknown
+  voltage:    n/a
