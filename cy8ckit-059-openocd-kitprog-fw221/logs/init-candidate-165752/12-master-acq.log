@@ -1,0 +1,112 @@
+Open On-Chip Debugger 0.12.0+dev-g34c8b79 (2026-12-27-15:04)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Debug: 3 8 configuration.c:33 add_script_search_dir(): adding <work>/master-util/tcl
+Debug: 4 8 options.c:359 parse_cmdline_args(): ARGV[0] = "<work>/build-master-util/src/openocd"
+Debug: 5 8 options.c:359 parse_cmdline_args(): ARGV[1] = "-d3"
+Debug: 6 8 options.c:359 parse_cmdline_args(): ARGV[2] = "-s"
+Debug: 7 8 options.c:359 parse_cmdline_args(): ARGV[3] = "<work>/master-util/tcl"
+Debug: 8 8 options.c:359 parse_cmdline_args(): ARGV[4] = "-f"
+Debug: 9 8 options.c:359 parse_cmdline_args(): ARGV[5] = "interface/kitprog.cfg"
+Debug: 10 8 options.c:359 parse_cmdline_args(): ARGV[6] = "-c"
+Debug: 11 8 options.c:359 parse_cmdline_args(): ARGV[7] = "kitprog init_acquire_psoc"
+Debug: 12 8 options.c:359 parse_cmdline_args(): ARGV[8] = "-f"
+Debug: 13 8 options.c:359 parse_cmdline_args(): ARGV[9] = "target/infineon/psoc5lp.cfg"
+Debug: 14 8 options.c:359 parse_cmdline_args(): ARGV[10] = "-c"
+Debug: 15 8 options.c:359 parse_cmdline_args(): ARGV[11] = "gdb port disabled; tcl port disabled; telnet port disabled"
+Debug: 16 8 options.c:359 parse_cmdline_args(): ARGV[12] = "-c"
+Debug: 17 8 options.c:359 parse_cmdline_args(): ARGV[13] = "init"
+Debug: 18 8 options.c:359 parse_cmdline_args(): ARGV[14] = "-c"
+Debug: 19 8 options.c:359 parse_cmdline_args(): ARGV[15] = "echo [targets]"
+Debug: 20 8 options.c:359 parse_cmdline_args(): ARGV[16] = "-c"
+Debug: 21 8 options.c:359 parse_cmdline_args(): ARGV[17] = "shutdown"
+Debug: 22 8 options.c:244 add_default_dirs(): bindir=/usr/local/bin
+Debug: 23 8 options.c:245 add_default_dirs(): pkgdatadir=/usr/local/share/openocd
+Debug: 24 8 options.c:246 add_default_dirs(): exepath=<work>/build-master-util/src
+Debug: 25 8 options.c:247 add_default_dirs(): bin2data=../share/openocd
+Debug: 26 8 configuration.c:33 add_script_search_dir(): adding <home>/Library/Preferences/org.openocd
+Debug: 27 8 configuration.c:33 add_script_search_dir(): adding <home>/.config/openocd
+Debug: 28 8 configuration.c:33 add_script_search_dir(): adding <home>/.openocd
+Debug: 29 8 configuration.c:33 add_script_search_dir(): adding <work>/build-master-util/src/../share/openocd/site
+Debug: 30 8 configuration.c:33 add_script_search_dir(): adding <work>/build-master-util/src/../share/openocd/scripts
+Debug: 31 8 command.c:82 script_debug(): command - ocd_find interface/kitprog.cfg
+Debug: 32 8 configuration.c:92 find_file(): found <work>/master-util/tcl/interface/kitprog.cfg
+Debug: 33 8 command.c:82 script_debug(): command - adapter driver kitprog
+Debug: 34 8 transport.c:188 allow_transports(): only one transport option; autoselecting 'swd'
+Debug: 35 8 command.c:82 script_debug(): command - kitprog init_acquire_psoc
+Debug: 36 8 command.c:82 script_debug(): command - ocd_find target/infineon/psoc5lp.cfg
+Debug: 37 8 configuration.c:92 find_file(): found <work>/master-util/tcl/target/infineon/psoc5lp.cfg
+Debug: 38 8 command.c:82 script_debug(): command - ocd_find target/swj-dp.tcl
+Debug: 39 8 configuration.c:92 find_file(): found <work>/master-util/tcl/target/swj-dp.tcl
+Debug: 40 8 command.c:82 script_debug(): command - transport select
+Debug: 41 8 command.c:82 script_debug(): command - transport select
+Debug: 42 8 command.c:82 script_debug(): command - transport select
+Debug: 43 8 command.c:82 script_debug(): command - transport select
+Debug: 44 8 command.c:82 script_debug(): command - swd newdap psoc5lp cpu -irlen 4 -expected-id 0x2ba01477
+Debug: 45 8 tcl.c:405 handle_jtag_newtap_args(): Creating New Tap, Chip: psoc5lp, Tap: cpu, Dotted: psoc5lp.cpu, 4 params
+Debug: 46 8 core.c:1515 jtag_tap_init(): Created Tap: psoc5lp.cpu @ abs position 0, irlen 4, capture: 0x1 mask: 0x3
+Debug: 47 8 command.c:82 script_debug(): command - dap create psoc5lp.dap -tap psoc5lp.cpu
+Debug: 48 9 command.c:82 script_debug(): command - target create psoc5lp.cpu cortex_m -dap psoc5lp.dap
+Debug: 49 9 command.c:187 register_command(): command 'tpiu' is already registered
+Debug: 50 9 command.c:187 register_command(): command 'rtt' is already registered
+Debug: 51 9 command.c:82 script_debug(): command - psoc5lp.cpu configure -work-area-phys 536866816 -work-area-size 0x2000 -work-area-backup 0
+Debug: 52 9 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 53 9 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 54 10 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 55 10 command.c:82 script_debug(): command - ocd_find mem_helper.tcl
+Debug: 56 10 configuration.c:92 find_file(): found <work>/master-util/tcl/mem_helper.tcl
+Debug: 57 10 command.c:82 script_debug(): command - add_usage_text mrw address
+Debug: 58 10 command.c:82 script_debug(): command - add_help_text mrw Returns value of word in memory.
+Debug: 59 10 command.c:82 script_debug(): command - add_usage_text mrh address
+Debug: 60 10 command.c:82 script_debug(): command - add_help_text mrh Returns value of halfword in memory.
+Debug: 61 10 command.c:82 script_debug(): command - add_usage_text mrb address
+Debug: 62 10 command.c:82 script_debug(): command - add_help_text mrb Returns value of byte in memory.
+Debug: 63 10 command.c:82 script_debug(): command - add_usage_text mmw address setbits clearbits
+Debug: 64 10 command.c:82 script_debug(): command - add_help_text mmw Modify word in memory. new_val = (old_val & ~clearbits) | setbits;
+Debug: 65 10 command.c:82 script_debug(): command - psoc5lp.cpu configure -event reset-init 
+	# Configure Target Device (PSoC 5LP Device Programming Specification 5.2)
+
+	set PANTHER_DBG_CFG 0x4008000C
+	set PANTHER_DBG_CFG_BYPASS [expr {1 << 1}]
+	mmw $PANTHER_DBG_CFG $PANTHER_DBG_CFG_BYPASS 0
+
+	set PM_ACT_CFG0 0x400043A0
+	mww $PM_ACT_CFG0 0xBF
+
+	set FASTCLK_IMO_CR 0x40004200
+	set FASTCLK_IMO_CR_F_RANGE_2    [expr {2 << 0}]
+	set FASTCLK_IMO_CR_F_RANGE_MASK [expr {7 << 0}]
+	mmw $FASTCLK_IMO_CR $FASTCLK_IMO_CR_F_RANGE_2 $FASTCLK_IMO_CR_F_RANGE_MASK
+
+Debug: 66 10 command.c:82 script_debug(): command - flash bank psoc5lp.flash psoc5lp 0x00000000 0 0 0 psoc5lp.cpu
+Debug: 67 11 tcl.c:1473 handle_flash_bank_command(): 'psoc5lp' driver usage field missing
+Debug: 68 11 command.c:82 script_debug(): command - flash bank psoc5lp.eeprom psoc5lp_eeprom 0x40008000 0 0 0 psoc5lp.cpu
+Debug: 69 11 tcl.c:1473 handle_flash_bank_command(): 'psoc5lp_eeprom' driver usage field missing
+Debug: 70 11 command.c:82 script_debug(): command - flash bank psoc5lp.nvl psoc5lp_nvl 0 0 0 0 psoc5lp.cpu
+Debug: 71 11 tcl.c:1473 handle_flash_bank_command(): 'psoc5lp_nvl' driver usage field missing
+Debug: 72 11 command.c:82 script_debug(): command - transport select
+Debug: 73 11 command.c:82 script_debug(): command - cortex_m reset_config sysresetreq
+Debug: 74 11 command.c:82 script_debug(): command - gdb port disabled
+Debug: 75 12 command.c:82 script_debug(): command - tcl port disabled
+Debug: 76 12 command.c:82 script_debug(): command - telnet port disabled
+Debug: 77 12 command.c:82 script_debug(): command - init
+Debug: 78 12 command.c:82 script_debug(): command - target init
+Debug: 79 12 command.c:82 script_debug(): command - target names
+Debug: 80 12 command.c:82 script_debug(): command - psoc5lp.cpu cget -event gdb-flash-erase-start
+Debug: 81 12 command.c:82 script_debug(): command - psoc5lp.cpu configure -event gdb-flash-erase-start reset init
+Debug: 82 12 command.c:82 script_debug(): command - psoc5lp.cpu cget -event gdb-flash-write-end
+Debug: 83 12 command.c:82 script_debug(): command - psoc5lp.cpu configure -event gdb-flash-write-end reset halt
+Debug: 84 12 command.c:82 script_debug(): command - psoc5lp.cpu cget -event gdb-attach
+Debug: 85 12 command.c:82 script_debug(): command - psoc5lp.cpu configure -event gdb-attach halt 1000
+Debug: 86 12 target.c:1640 handle_target_init_command(): Initializing targets...
+Debug: 87 12 semihosting_common.c:111 semihosting_common_init():  
+Info : 88 23 kitprog.c:392 kitprog_get_info(): KitProg v2.21
+Info : 89 23 kitprog.c:394 kitprog_get_info(): Hardware version: 17
+Info : 90 25 kitprog.c:403 kitprog_get_info(): VTARG = 4.939 V
+Debug: 91 26 kitprog.c:424 kitprog_set_protocol(): Zero bytes transferred
+Debug: 92 26 command.c:464 jim_exec_command(): Command 'init' failed with error code -4
+User : 93 26 command.c:548 command_run_line(): 
+Debug: 94 26 breakpoints.c:347 breakpoint_remove_all_internal(): [psoc5lp.cpu] Delete all breakpoints
+Debug: 95 26 breakpoints.c:434 watchpoint_remove_all_internal(): [psoc5lp.cpu] Delete all watchpoints
+Debug: 96 26 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas

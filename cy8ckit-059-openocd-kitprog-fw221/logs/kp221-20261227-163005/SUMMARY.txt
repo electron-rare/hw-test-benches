@@ -1,0 +1,55 @@
+builds: diagnostic, 20 ms before each control transfer
+master: sha256 812c6d83bfb0802fe9a37658a9077c32955c7140ad5f83d4acf598ed3005fdaa
+ps2: sha256 a5bd87bc7339755d7eaa8e15539bd6e8535948e2fb32d515e34be67fd55e85fb
+before: exit code 0, KitProg 2.21, hardware 17, target running
+01 ps2     1/59 computed  64 OUT 296 IN: OK dpidr=0x2ba01477, target running
+02 ps2     2/54 computed  64 OUT 272 IN: OK dpidr=0x2ba01477, target running
+03 ps2     3/49 computed  64 OUT 248 IN: OK dpidr=0x2ba01477, target running
+04 ps2     4/44 computed  64 OUT 224 IN: OK dpidr=0x2ba01477, target running
+05 ps2     5/39 computed  64 OUT 200 IN: OK dpidr=0x2ba01477, target running
+06 ps2     6/34 computed  64 OUT 176 IN: OK dpidr=0x2ba01477, target running
+07 ps2     7/29 computed  64 OUT 152 IN: OK dpidr=0x2ba01477, target running
+08 ps2     8/24 computed  64 OUT 128 IN: OK dpidr=0x2ba01477, target running
+09 ps2     9/19 computed  64 OUT 104 IN: OK dpidr=0x2ba01477, target running
+10 ps2    10/14 computed  64 OUT  80 IN: OK dpidr=0x2ba01477, target running
+11 ps2    11/9  computed  64 OUT  56 IN: OK dpidr=0x2ba01477, target running
+12 ps2    12/4  computed  64 OUT  32 IN: OK dpidr=0x2ba01477, target running
+13 ps2    17/43 computed 128 OUT 232 IN: OK dpidr=0x2ba01477, target running
+14 ps2    18/38 computed 128 OUT 208 IN: OK dpidr=0x2ba01477, target running
+15 ps2    19/33 computed 128 OUT 184 IN: OK dpidr=0x2ba01477, target running
+16 ps2    20/28 computed 128 OUT 160 IN: OK dpidr=0x2ba01477, target running
+17 ps2    21/23 computed 128 OUT 136 IN: OK dpidr=0x2ba01477, target running
+18 ps2    22/18 computed 128 OUT 112 IN: OK dpidr=0x2ba01477, target running
+19 ps2    23/13 computed 128 OUT  88 IN: OK dpidr=0x2ba01477, target running
+20 ps2    24/8  computed 128 OUT  64 IN: OK dpidr=0x2ba01477, target running
+21 ps2    25/3  computed 128 OUT  40 IN: OK dpidr=0x2ba01477, target running
+22 ps2    33/27 computed 192 OUT 168 IN: OK dpidr=0x2ba01477, target running
+23 ps2    34/22 computed 192 OUT 144 IN: OK dpidr=0x2ba01477, target running
+24 ps2    35/17 computed 192 OUT 120 IN: OK dpidr=0x2ba01477, target running
+25 ps2    36/12 computed 192 OUT  96 IN: OK dpidr=0x2ba01477, target running
+26 ps2    37/7  computed 192 OUT  72 IN: OK dpidr=0x2ba01477, target running
+27 ps2    38/2  computed 192 OUT  48 IN: OK dpidr=0x2ba01477, target running
+28 ps2    49/11 computed 256 OUT 104 IN: OK dpidr=0x2ba01477, target running
+29 ps2    50/6  computed 256 OUT  80 IN: OK dpidr=0x2ba01477, target running
+30 ps2    51/1  computed 256 OUT  56 IN: OK dpidr=0x2ba01477, target running
+31 ps2     2/53 computed  63 OUT 267 IN: OK dpidr=0x2ba01477, target running
+32 ps2     2/55 computed  65 OUT 277 IN: OK dpidr=0x2ba01477, target running
+33 ps2    20/27 computed 127 OUT 155 IN: OK dpidr=0x2ba01477, target running
+34 ps2    20/29 computed 129 OUT 165 IN: OK dpidr=0x2ba01477, target running
+35 ps2    34/21 computed 191 OUT 139 IN: OK dpidr=0x2ba01477, target running
+36 ps2    34/23 computed 193 OUT 149 IN: OK dpidr=0x2ba01477, target running
+37 ps2    50/5  computed 255 OUT  75 IN: OK dpidr=0x2ba01477, target running
+38 ps2    50/7  computed 257 OUT  85 IN: OK dpidr=0x2ba01477, target running
+39 master  8/24 computed  64 OUT 128 IN: OK dpidr=0x2ba01477, target running
+40 master 24/8  computed 128 OUT  64 IN: OK dpidr=0x2ba01477, target running
+41 master  2/53 computed  63 OUT 267 IN: OK dpidr=0x2ba01477, target running
+42 master  2/55 computed  65 OUT 277 IN: OK dpidr=0x2ba01477, target running
+43 master 20/27 computed 127 OUT 155 IN: OK dpidr=0x2ba01477, target running
+44 master 20/29 computed 129 OUT 165 IN: OK dpidr=0x2ba01477, target running
+45 master 34/21 computed 191 OUT 139 IN: OK dpidr=0x2ba01477, target running
+46 master 34/23 computed 193 OUT 149 IN: OK dpidr=0x2ba01477, target running
+47 master 50/5  computed 255 OUT  75 IN: OK dpidr=0x2ba01477, target running
+48 master 50/7  computed 257 OUT  85 IN: OK dpidr=0x2ba01477, target running
+49 master 59/1  computed 296 OUT  64 IN: FAIL <bench>/logs/kp221-20261227-163005/49-master-59-1.cfg:16: Error: Next DPIDR: expected 
+   recovery after 49-master-59-1: NONE
+HALTED: no plain session ended with the target running; see the recover logs before deciding whether the board has to be unplugged

@@ -1,0 +1,12 @@
+01 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+02 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+03 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+04 fix rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+05 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+06 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+07 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+08 fix rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+09 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+10 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+11 double rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0
+12 fix rc=0 states=halted,running, mdw=20008000 00000011 00000231 00000231  errors=0

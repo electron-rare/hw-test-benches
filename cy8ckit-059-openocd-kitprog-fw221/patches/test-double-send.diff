@@ -1,0 +1,129 @@
+diff --git a/src/jtag/drivers/kitprog.c b/src/jtag/drivers/kitprog.c
+index 30a6283..aae5511 100644
+--- a/src/jtag/drivers/kitprog.c
++++ b/src/jtag/drivers/kitprog.c
+@@ -42,6 +42,7 @@
+ 
+ #define CONTROL_TYPE_READ  0x01
+ #define CONTROL_TYPE_WRITE 0x02
++#define CONTROL_MAX_ATTEMPTS 3
+ 
+ #define CONTROL_COMMAND_PROGRAM 0x07
+ 
+@@ -409,16 +410,42 @@ static int kitprog_get_info(void)
+ 	return ERROR_OK;
+ }
+ 
++/*
++ * Send a CONTROL_TYPE_WRITE request and read back its status byte.
++ * KitProg may complete the transfer without that byte: send the
++ * request again in that case, but not after a USB error.
++ */
++static int kitprog_control_request(char *status, int *transferred,
++		uint16_t value, uint16_t index)
++{
++	int retval;
++
++	for (int attempt = 1; attempt <= CONTROL_MAX_ATTEMPTS; attempt++) {
++		if (attempt > 1) {
++			jtag_sleep(1000);
++			LOG_DEBUG("No status byte for control request 0x%04x 0x%04x, sending attempt %d",
++				value, index, attempt);
++		}
++
++		retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
++			LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
++			CONTROL_TYPE_WRITE, value, index, status, 1, 0, transferred);
++		/* TEST ONLY: always send every request twice */
++		if (retval != ERROR_OK || (*transferred != 0 && attempt >= 2))
++			break;
++	}
++
++	return retval;
++}
++
+ static int kitprog_set_protocol(uint8_t protocol)
+ {
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
+-	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+-		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+-		CONTROL_TYPE_WRITE,
++	int retval = kitprog_control_request(&status, &transferred,
+ 		(CONTROL_MODE_SET_PROGRAMMER_PROTOCOL << 8) | CONTROL_COMMAND_PROGRAM,
+-		protocol, &status, 1, 0, &transferred);
++		protocol);
+ 
+ 	if (retval != ERROR_OK || transferred == 0) {
+ 		LOG_DEBUG("Zero bytes transferred");
+@@ -466,11 +493,9 @@ static int kitprog_set_unknown(void)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
+-	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+-		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+-		CONTROL_TYPE_WRITE,
++	int retval = kitprog_control_request(&status, &transferred,
+ 		(0x03 << 8) | 0x04,
+-		0, &status, 1, 0, &transferred);
++		0);
+ 
+ 	if (retval != ERROR_OK || transferred == 0) {
+ 		LOG_DEBUG("Zero bytes transferred");
+@@ -491,11 +516,9 @@ static int kitprog_acquire_psoc(uint8_t psoc_type, uint8_t acquire_mode,
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
+-	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+-		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+-		CONTROL_TYPE_WRITE,
++	int retval = kitprog_control_request(&status, &transferred,
+ 		(CONTROL_MODE_ACQUIRE_SWD_TARGET << 8) | CONTROL_COMMAND_PROGRAM,
+-		(max_attempts << 8) | (acquire_mode << 4) | psoc_type, &status, 1, 0, &transferred);
++		(max_attempts << 8) | (acquire_mode << 4) | psoc_type);
+ 
+ 	if (retval != ERROR_OK || transferred == 0) {
+ 		LOG_DEBUG("Zero bytes transferred");
+@@ -515,11 +538,9 @@ static int kitprog_reset_target(void)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
+-	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+-		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+-		CONTROL_TYPE_WRITE,
++	int retval = kitprog_control_request(&status, &transferred,
+ 		(CONTROL_MODE_RESET_TARGET << 8) | CONTROL_COMMAND_PROGRAM,
+-		0, &status, 1, 0, &transferred);
++		0);
+ 
+ 	if (retval != ERROR_OK || transferred == 0) {
+ 		LOG_DEBUG("Zero bytes transferred");
+@@ -539,11 +560,9 @@ static int kitprog_swd_sync(void)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
+-	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+-		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+-		CONTROL_TYPE_WRITE,
++	int retval = kitprog_control_request(&status, &transferred,
+ 		(CONTROL_MODE_SYNCHRONIZE_TRANSFER << 8) | CONTROL_COMMAND_PROGRAM,
+-		0, &status, 1, 0, &transferred);
++		0);
+ 
+ 	if (retval != ERROR_OK || transferred == 0) {
+ 		LOG_DEBUG("Zero bytes transferred");
+@@ -563,11 +582,9 @@ static int kitprog_swd_seq(uint8_t seq_type)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
+-	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+-		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+-		CONTROL_TYPE_WRITE,
++	int retval = kitprog_control_request(&status, &transferred,
+ 		(CONTROL_MODE_SEND_SWD_SEQUENCE << 8) | CONTROL_COMMAND_PROGRAM,
+-		seq_type, &status, 1, 0, &transferred);
++		seq_type);
+ 
+ 	if (retval != ERROR_OK || transferred == 0) {
+ 		LOG_DEBUG("Zero bytes transferred");

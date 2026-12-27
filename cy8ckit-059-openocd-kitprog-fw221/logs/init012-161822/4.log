@@ -1,0 +1,104 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+User : 3 0 options.c:52 configuration_output_handler(): debug_level: 3
+User : 4 0 options.c:52 configuration_output_handler(): 
+Debug: 5 0 configuration.c:33 add_script_search_dir(): adding <work-0.12.0>/base/tcl
+Debug: 6 0 options.c:233 add_default_dirs(): bindir=/usr/local/bin
+Debug: 7 0 options.c:234 add_default_dirs(): pkgdatadir=/usr/local/share/openocd
+Debug: 8 0 options.c:235 add_default_dirs(): exepath=<work-0.12.0>/build-base/src
+Debug: 9 0 options.c:236 add_default_dirs(): bin2data=../share/openocd
+Debug: 10 0 configuration.c:33 add_script_search_dir(): adding <home>/Library/Preferences/org.openocd
+Debug: 11 1 configuration.c:33 add_script_search_dir(): adding <home>/.config/openocd
+Debug: 12 1 configuration.c:33 add_script_search_dir(): adding <home>/.openocd
+Debug: 13 1 configuration.c:33 add_script_search_dir(): adding <work-0.12.0>/build-base/src/../share/openocd/site
+Debug: 14 1 configuration.c:33 add_script_search_dir(): adding <work-0.12.0>/build-base/src/../share/openocd/scripts
+Debug: 15 1 command.c:155 script_debug(): command - ocd_find interface/kitprog.cfg
+Debug: 16 1 configuration.c:88 find_file(): found <work-0.12.0>/base/tcl/interface/kitprog.cfg
+Debug: 17 1 command.c:155 script_debug(): command - adapter driver kitprog
+Info : 18 1 transport.c:107 allow_transports(): only one transport option; autoselect 'swd'
+Debug: 19 1 command.c:155 script_debug(): command - ocd_find target/psoc5lp.cfg
+Debug: 20 1 configuration.c:88 find_file(): found <work-0.12.0>/base/tcl/target/psoc5lp.cfg
+Debug: 21 1 command.c:155 script_debug(): command - ocd_find target/swj-dp.tcl
+Debug: 22 1 configuration.c:88 find_file(): found <work-0.12.0>/base/tcl/target/swj-dp.tcl
+Debug: 23 1 command.c:155 script_debug(): command - transport select
+Debug: 24 1 command.c:155 script_debug(): command - transport select
+Debug: 25 1 command.c:155 script_debug(): command - expr  [ string first "jtag" $_TRANSPORT ] != -1 
+Debug: 26 1 command.c:155 script_debug(): command - transport select
+Debug: 27 1 command.c:155 script_debug(): command - expr  [ string first "jtag" $_TRANSPORT ] != -1 
+Debug: 28 1 command.c:155 script_debug(): command - transport select
+Debug: 29 1 command.c:155 script_debug(): command - expr  [ string first "swd" $_TRANSPORT ] != -1 
+Debug: 30 1 command.c:155 script_debug(): command - swd newdap psoc5lp cpu -irlen 4 -expected-id 0x2ba01477
+Debug: 31 1 tcl.c:558 jim_newtap_cmd(): Creating New Tap, Chip: psoc5lp, Tap: cpu, Dotted: psoc5lp.cpu, 4 params
+Debug: 32 1 core.c:1478 jtag_tap_init(): Created Tap: psoc5lp.cpu @ abs position 0, irlen 0, capture: 0x0 mask: 0x0
+Debug: 33 1 command.c:155 script_debug(): command - dap create psoc5lp.dap -chain-position psoc5lp.cpu
+Debug: 34 1 command.c:155 script_debug(): command - target create psoc5lp.cpu cortex_m -dap psoc5lp.dap
+Debug: 35 1 command.c:289 register_command(): command 'tpiu' is already registered
+Debug: 36 1 command.c:289 register_command(): command 'rtt' is already registered
+Debug: 37 1 command.c:155 script_debug(): command - expr 0x20000000 - $_WORKAREASIZE / 2
+Debug: 38 1 command.c:155 script_debug(): command - psoc5lp.cpu configure -work-area-phys 536866816 -work-area-size 0x2000 -work-area-backup 0
+Debug: 39 1 target.c:2199 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 40 1 target.c:2199 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 41 1 target.c:2199 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 42 1 command.c:155 script_debug(): command - ocd_find mem_helper.tcl
+Debug: 43 1 configuration.c:88 find_file(): found <work-0.12.0>/base/tcl/mem_helper.tcl
+Debug: 44 1 command.c:155 script_debug(): command - add_usage_text mrw address
+Debug: 45 1 command.c:155 script_debug(): command - add_help_text mrw Returns value of word in memory.
+Debug: 46 1 command.c:155 script_debug(): command - add_usage_text mrh address
+Debug: 47 1 command.c:155 script_debug(): command - add_help_text mrh Returns value of halfword in memory.
+Debug: 48 1 command.c:155 script_debug(): command - add_usage_text mrb address
+Debug: 49 1 command.c:155 script_debug(): command - add_help_text mrb Returns value of byte in memory.
+Debug: 50 1 command.c:155 script_debug(): command - add_usage_text mmw address setbits clearbits
+Debug: 51 1 command.c:155 script_debug(): command - add_help_text mmw Modify word in memory. new_val = (old_val & ~clearbits) | setbits;
+Debug: 52 1 command.c:155 script_debug(): command - psoc5lp.cpu configure -event reset-init 
+	# Configure Target Device (PSoC 5LP Device Programming Specification 5.2)
+
+	set PANTHER_DBG_CFG 0x4008000C
+	set PANTHER_DBG_CFG_BYPASS [expr {1 << 1}]
+	mmw $PANTHER_DBG_CFG $PANTHER_DBG_CFG_BYPASS 0
+
+	set PM_ACT_CFG0 0x400043A0
+	mww $PM_ACT_CFG0 0xBF
+
+	set FASTCLK_IMO_CR 0x40004200
+	set FASTCLK_IMO_CR_F_RANGE_2    [expr {2 << 0}]
+	set FASTCLK_IMO_CR_F_RANGE_MASK [expr {7 << 0}]
+	mmw $FASTCLK_IMO_CR $FASTCLK_IMO_CR_F_RANGE_2 $FASTCLK_IMO_CR_F_RANGE_MASK
+
+Debug: 53 1 command.c:155 script_debug(): command - flash bank psoc5lp.flash psoc5lp 0x00000000 0 0 0 psoc5lp.cpu
+Debug: 54 1 tcl.c:1305 handle_flash_bank_command(): 'psoc5lp' driver usage field missing
+Debug: 55 1 command.c:155 script_debug(): command - flash bank psoc5lp.eeprom psoc5lp_eeprom 0x40008000 0 0 0 psoc5lp.cpu
+Debug: 56 1 tcl.c:1305 handle_flash_bank_command(): 'psoc5lp_eeprom' driver usage field missing
+Debug: 57 1 command.c:155 script_debug(): command - flash bank psoc5lp.nvl psoc5lp_nvl 0 0 0 0 psoc5lp.cpu
+Debug: 58 1 tcl.c:1305 handle_flash_bank_command(): 'psoc5lp_nvl' driver usage field missing
+Debug: 59 1 command.c:155 script_debug(): command - transport select
+Debug: 60 1 command.c:155 script_debug(): command - expr  [ string first "hla" $_TRANSPORT ] != -1 
+Debug: 61 1 command.c:155 script_debug(): command - cortex_m reset_config sysresetreq
+User : 62 1 options.c:52 configuration_output_handler(): cortex_m reset_config sysresetreq
+User : 63 1 options.c:52 configuration_output_handler(): 
+Debug: 64 1 command.c:155 script_debug(): command - gdb_port disabled
+Debug: 65 1 command.c:155 script_debug(): command - tcl_port disabled
+Debug: 66 1 command.c:155 script_debug(): command - telnet_port disabled
+Debug: 67 1 command.c:155 script_debug(): command - init
+Debug: 68 1 command.c:155 script_debug(): command - target init
+Debug: 69 1 command.c:155 script_debug(): command - target names
+Debug: 70 1 command.c:155 script_debug(): command - psoc5lp.cpu cget -event gdb-flash-erase-start
+Debug: 71 1 command.c:155 script_debug(): command - psoc5lp.cpu configure -event gdb-flash-erase-start reset init
+Debug: 72 1 command.c:155 script_debug(): command - psoc5lp.cpu cget -event gdb-flash-write-end
+Debug: 73 1 command.c:155 script_debug(): command - psoc5lp.cpu configure -event gdb-flash-write-end reset halt
+Debug: 74 1 command.c:155 script_debug(): command - psoc5lp.cpu cget -event gdb-attach
+Debug: 75 1 command.c:155 script_debug(): command - psoc5lp.cpu configure -event gdb-attach halt 1000
+Debug: 76 1 target.c:1657 handle_target_init_command(): Initializing targets...
+Debug: 77 1 semihosting_common.c:109 semihosting_common_init():  
+Warn : 78 1 adapter.c:142 adapter_init(): An adapter speed is not selected in the init scripts. OpenOCD will try to run the adapter at the low speed (100 kHz)
+Warn : 79 1 adapter.c:144 adapter_init(): To remove this warnings and achieve reasonable communication speed with the target, set "adapter speed" or "jtag_rclk" in the init scripts.
+Debug: 80 1 adapter.c:251 adapter_config_khz(): handle adapter khz
+Debug: 81 1 adapter.c:215 adapter_khz_to_speed(): convert khz to adapter specific speed value
+Info : 82 8 kitprog.c:392 kitprog_get_info(): KitProg v2.21
+Info : 83 8 kitprog.c:394 kitprog_get_info(): Hardware version: 17
+Info : 84 10 kitprog.c:403 kitprog_get_info(): VTARG = 4.944 V
+Debug: 85 11 kitprog.c:424 kitprog_set_protocol(): Zero bytes transferred
+Debug: 86 11 command.c:545 run_command(): Command 'init' failed with error code -4
+User : 87 11 command.c:608 command_run_line(): 
+Debug: 88 11 target.c:2199 target_free_all_working_areas_restore(): freeing all working areas

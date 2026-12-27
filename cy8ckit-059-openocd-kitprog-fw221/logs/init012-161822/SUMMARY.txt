@@ -1,0 +1,12 @@
+0.12.0 1 rc=1 zero=1 dpidr=0 where=kitprog_swd_seq
+0.12.0 2 rc=0 zero=0 dpidr=1 where=
+0.12.0 3 rc=1 zero=1 dpidr=0 where=kitprog_swd_seq
+0.12.0 4 rc=1 zero=1 dpidr=0 where=kitprog_set_protocol
+0.12.0 5 rc=1 zero=1 dpidr=0 where=kitprog_swd_seq
+0.12.0 6 rc=1 zero=1 dpidr=0 where=kitprog_set_protocol
+0.12.0 7 rc=1 zero=1 dpidr=0 where=kitprog_set_protocol
+0.12.0 8 rc=0 zero=0 dpidr=1 where=
+0.12.0 9 rc=0 zero=0 dpidr=1 where=
+0.12.0 10 rc=1 zero=1 dpidr=0 where=kitprog_swd_seq
+0.12.0 11 rc=0 zero=0 dpidr=1 where=
+0.12.0 12 rc=1 zero=1 dpidr=0 where=kitprog_swd_seq

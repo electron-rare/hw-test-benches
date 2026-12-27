@@ -1,0 +1,44 @@
+411a412,430
+> /* EXPERIMENT: repeat a control transfer that fails or returns no data */
+> static int kitprog_control_retry(struct libusb_device_handle *dev, uint8_t request_type,
+> 	uint8_t request, uint16_t value, uint16_t index, char *bytes,
+> 	uint16_t size, unsigned int timeout, int *transferred)
+> {
+> 	int retval = ERROR_FAIL;
+> 
+> 	*transferred = 0;
+> 	for (int i = 0; i < 4; i++) {
+> 		retval = jtag_libusb_control_transfer(dev, request_type, request,
+> 			value, index, bytes, size, timeout, transferred);
+> 		if (retval == ERROR_OK && *transferred != 0)
+> 			break;
+> 		LOG_DEBUG("KP_RETRY attempt %d: retval %d, %d bytes", i + 1, retval, *transferred);
+> 		jtag_sleep(1000);
+> 	}
+> 	return retval;
+> }
+> 
+417c436
+< 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+---
+> 	int retval = kitprog_control_retry(kitprog_handle->usb_handle,
+469c488
+< 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+---
+> 	int retval = kitprog_control_retry(kitprog_handle->usb_handle,
+494c513
+< 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+---
+> 	int retval = kitprog_control_retry(kitprog_handle->usb_handle,
+518c537
+< 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+---
+> 	int retval = kitprog_control_retry(kitprog_handle->usb_handle,
+542c561
+< 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+---
+> 	int retval = kitprog_control_retry(kitprog_handle->usb_handle,
+566c585
+< 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+---
+> 	int retval = kitprog_control_retry(kitprog_handle->usb_handle,

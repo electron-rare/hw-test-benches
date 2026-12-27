@@ -1,0 +1,68 @@
+diff --git a/src/jtag/drivers/kitprog.c b/src/jtag/drivers/kitprog.c
+index 30a6283..8af290d 100644
+--- a/src/jtag/drivers/kitprog.c
++++ b/src/jtag/drivers/kitprog.c
+@@ -21,6 +21,7 @@
+  ***************************************************************************/
+ 
+ #ifdef HAVE_CONFIG_H
++#include <unistd.h>
+ #include "config.h"
+ #endif
+ 
+@@ -414,6 +415,7 @@ static int kitprog_set_protocol(uint8_t protocol)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
++	usleep(20000); /* DIAGNOSTIC ONLY */
+ 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 		CONTROL_TYPE_WRITE,
+@@ -440,6 +442,7 @@ static int kitprog_get_status(void)
+ 
+ 	/* Try a maximum of three times */
+ 	for (int i = 0; (i < 3) && (transferred == 0); i++) {
++		usleep(20000); /* DIAGNOSTIC ONLY */
+ 		jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 			LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 			CONTROL_TYPE_READ,
+@@ -466,6 +469,7 @@ static int kitprog_set_unknown(void)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
++	usleep(20000); /* DIAGNOSTIC ONLY */
+ 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 		CONTROL_TYPE_WRITE,
+@@ -491,6 +495,7 @@ static int kitprog_acquire_psoc(uint8_t psoc_type, uint8_t acquire_mode,
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
++	usleep(20000); /* DIAGNOSTIC ONLY */
+ 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 		CONTROL_TYPE_WRITE,
+@@ -515,6 +520,7 @@ static int kitprog_reset_target(void)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
++	usleep(20000); /* DIAGNOSTIC ONLY */
+ 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 		CONTROL_TYPE_WRITE,
+@@ -539,6 +545,7 @@ static int kitprog_swd_sync(void)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
++	usleep(20000); /* DIAGNOSTIC ONLY */
+ 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 		CONTROL_TYPE_WRITE,
+@@ -563,6 +570,7 @@ static int kitprog_swd_seq(uint8_t seq_type)
+ 	int transferred;
+ 	char status = PROGRAMMER_NOK_NACK;
+ 
++	usleep(20000); /* DIAGNOSTIC ONLY */
+ 	int retval = jtag_libusb_control_transfer(kitprog_handle->usb_handle,
+ 		LIBUSB_ENDPOINT_IN | LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_RECIPIENT_DEVICE,
+ 		CONTROL_TYPE_WRITE,

@@ -1,0 +1,187 @@
+Open On-Chip Debugger 0.12.0+dev-g34c8b79 (2026-12-27-15:19)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Debug: 3 1 configuration.c:33 add_script_search_dir(): adding <work>/master-util/tcl
+Debug: 4 1 options.c:359 parse_cmdline_args(): ARGV[0] = "<work>/build-diag-util/src/openocd"
+Debug: 5 1 options.c:359 parse_cmdline_args(): ARGV[1] = "-d3"
+Debug: 6 1 options.c:359 parse_cmdline_args(): ARGV[2] = "-s"
+Debug: 7 1 options.c:359 parse_cmdline_args(): ARGV[3] = "<work>/master-util/tcl"
+Debug: 8 1 options.c:359 parse_cmdline_args(): ARGV[4] = "-f"
+Debug: 9 1 options.c:359 parse_cmdline_args(): ARGV[5] = "interface/kitprog.cfg"
+Debug: 10 1 options.c:359 parse_cmdline_args(): ARGV[6] = "-c"
+Debug: 11 1 options.c:359 parse_cmdline_args(): ARGV[7] = "kitprog init_acquire_psoc"
+Debug: 12 1 options.c:359 parse_cmdline_args(): ARGV[8] = "-f"
+Debug: 13 1 options.c:359 parse_cmdline_args(): ARGV[9] = "target/infineon/psoc5lp.cfg"
+Debug: 14 1 options.c:359 parse_cmdline_args(): ARGV[10] = "-c"
+Debug: 15 1 options.c:359 parse_cmdline_args(): ARGV[11] = "gdb port disabled; tcl port disabled; telnet port disabled"
+Debug: 16 1 options.c:359 parse_cmdline_args(): ARGV[12] = "-c"
+Debug: 17 1 options.c:359 parse_cmdline_args(): ARGV[13] = "init"
+Debug: 18 1 options.c:359 parse_cmdline_args(): ARGV[14] = "-c"
+Debug: 19 1 options.c:359 parse_cmdline_args(): ARGV[15] = "shutdown"
+Debug: 20 1 options.c:244 add_default_dirs(): bindir=/usr/local/bin
+Debug: 21 1 options.c:245 add_default_dirs(): pkgdatadir=/usr/local/share/openocd
+Debug: 22 1 options.c:246 add_default_dirs(): exepath=<work>/build-diag-util/src
+Debug: 23 1 options.c:247 add_default_dirs(): bin2data=../share/openocd
+Debug: 24 1 configuration.c:33 add_script_search_dir(): adding <home>/Library/Preferences/org.openocd
+Debug: 25 1 configuration.c:33 add_script_search_dir(): adding <home>/.config/openocd
+Debug: 26 1 configuration.c:33 add_script_search_dir(): adding <home>/.openocd
+Debug: 27 1 configuration.c:33 add_script_search_dir(): adding <work>/build-diag-util/src/../share/openocd/site
+Debug: 28 1 configuration.c:33 add_script_search_dir(): adding <work>/build-diag-util/src/../share/openocd/scripts
+Debug: 29 1 command.c:82 script_debug(): command - ocd_find interface/kitprog.cfg
+Debug: 30 1 configuration.c:92 find_file(): found <work>/master-util/tcl/interface/kitprog.cfg
+Debug: 31 1 command.c:82 script_debug(): command - adapter driver kitprog
+Debug: 32 1 transport.c:188 allow_transports(): only one transport option; autoselecting 'swd'
+Debug: 33 1 command.c:82 script_debug(): command - kitprog init_acquire_psoc
+Debug: 34 1 command.c:82 script_debug(): command - ocd_find target/infineon/psoc5lp.cfg
+Debug: 35 1 configuration.c:92 find_file(): found <work>/master-util/tcl/target/infineon/psoc5lp.cfg
+Debug: 36 1 command.c:82 script_debug(): command - ocd_find target/swj-dp.tcl
+Debug: 37 1 configuration.c:92 find_file(): found <work>/master-util/tcl/target/swj-dp.tcl
+Debug: 38 1 command.c:82 script_debug(): command - transport select
+Debug: 39 1 command.c:82 script_debug(): command - transport select
+Debug: 40 1 command.c:82 script_debug(): command - transport select
+Debug: 41 1 command.c:82 script_debug(): command - transport select
+Debug: 42 1 command.c:82 script_debug(): command - swd newdap psoc5lp cpu -irlen 4 -expected-id 0x2ba01477
+Debug: 43 1 tcl.c:405 handle_jtag_newtap_args(): Creating New Tap, Chip: psoc5lp, Tap: cpu, Dotted: psoc5lp.cpu, 4 params
+Debug: 44 1 core.c:1515 jtag_tap_init(): Created Tap: psoc5lp.cpu @ abs position 0, irlen 4, capture: 0x1 mask: 0x3
+Debug: 45 1 command.c:82 script_debug(): command - dap create psoc5lp.dap -tap psoc5lp.cpu
+Debug: 46 1 command.c:82 script_debug(): command - target create psoc5lp.cpu cortex_m -dap psoc5lp.dap
+Debug: 47 1 command.c:187 register_command(): command 'tpiu' is already registered
+Debug: 48 1 command.c:187 register_command(): command 'rtt' is already registered
+Debug: 49 1 command.c:82 script_debug(): command - psoc5lp.cpu configure -work-area-phys 536866816 -work-area-size 0x2000 -work-area-backup 0
+Debug: 50 1 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 51 1 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 52 1 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Debug: 53 1 command.c:82 script_debug(): command - ocd_find mem_helper.tcl
+Debug: 54 2 configuration.c:92 find_file(): found <work>/master-util/tcl/mem_helper.tcl
+Debug: 55 2 command.c:82 script_debug(): command - add_usage_text mrw address
+Debug: 56 2 command.c:82 script_debug(): command - add_help_text mrw Returns value of word in memory.
+Debug: 57 2 command.c:82 script_debug(): command - add_usage_text mrh address
+Debug: 58 2 command.c:82 script_debug(): command - add_help_text mrh Returns value of halfword in memory.
+Debug: 59 2 command.c:82 script_debug(): command - add_usage_text mrb address
+Debug: 60 2 command.c:82 script_debug(): command - add_help_text mrb Returns value of byte in memory.
+Debug: 61 2 command.c:82 script_debug(): command - add_usage_text mmw address setbits clearbits
+Debug: 62 2 command.c:82 script_debug(): command - add_help_text mmw Modify word in memory. new_val = (old_val & ~clearbits) | setbits;
+Debug: 63 2 command.c:82 script_debug(): command - psoc5lp.cpu configure -event reset-init 
+	# Configure Target Device (PSoC 5LP Device Programming Specification 5.2)
+
+	set PANTHER_DBG_CFG 0x4008000C
+	set PANTHER_DBG_CFG_BYPASS [expr {1 << 1}]
+	mmw $PANTHER_DBG_CFG $PANTHER_DBG_CFG_BYPASS 0
+
+	set PM_ACT_CFG0 0x400043A0
+	mww $PM_ACT_CFG0 0xBF
+
+	set FASTCLK_IMO_CR 0x40004200
+	set FASTCLK_IMO_CR_F_RANGE_2    [expr {2 << 0}]
+	set FASTCLK_IMO_CR_F_RANGE_MASK [expr {7 << 0}]
+	mmw $FASTCLK_IMO_CR $FASTCLK_IMO_CR_F_RANGE_2 $FASTCLK_IMO_CR_F_RANGE_MASK
+
+Debug: 64 2 command.c:82 script_debug(): command - flash bank psoc5lp.flash psoc5lp 0x00000000 0 0 0 psoc5lp.cpu
+Debug: 65 2 tcl.c:1473 handle_flash_bank_command(): 'psoc5lp' driver usage field missing
+Debug: 66 2 command.c:82 script_debug(): command - flash bank psoc5lp.eeprom psoc5lp_eeprom 0x40008000 0 0 0 psoc5lp.cpu
+Debug: 67 2 tcl.c:1473 handle_flash_bank_command(): 'psoc5lp_eeprom' driver usage field missing
+Debug: 68 2 command.c:82 script_debug(): command - flash bank psoc5lp.nvl psoc5lp_nvl 0 0 0 0 psoc5lp.cpu
+Debug: 69 2 tcl.c:1473 handle_flash_bank_command(): 'psoc5lp_nvl' driver usage field missing
+Debug: 70 2 command.c:82 script_debug(): command - transport select
+Debug: 71 2 command.c:82 script_debug(): command - cortex_m reset_config sysresetreq
+Debug: 72 2 command.c:82 script_debug(): command - gdb port disabled
+Debug: 73 2 command.c:82 script_debug(): command - tcl port disabled
+Debug: 74 2 command.c:82 script_debug(): command - telnet port disabled
+Debug: 75 2 command.c:82 script_debug(): command - init
+Debug: 76 2 command.c:82 script_debug(): command - target init
+Debug: 77 3 command.c:82 script_debug(): command - target names
+Debug: 78 3 command.c:82 script_debug(): command - psoc5lp.cpu cget -event gdb-flash-erase-start
+Debug: 79 3 command.c:82 script_debug(): command - psoc5lp.cpu configure -event gdb-flash-erase-start reset init
+Debug: 80 3 command.c:82 script_debug(): command - psoc5lp.cpu cget -event gdb-flash-write-end
+Debug: 81 3 command.c:82 script_debug(): command - psoc5lp.cpu configure -event gdb-flash-write-end reset halt
+Debug: 82 3 command.c:82 script_debug(): command - psoc5lp.cpu cget -event gdb-attach
+Debug: 83 3 command.c:82 script_debug(): command - psoc5lp.cpu configure -event gdb-attach halt 1000
+Debug: 84 3 target.c:1640 handle_target_init_command(): Initializing targets...
+Debug: 85 3 semihosting_common.c:111 semihosting_common_init():  
+Info : 86 13 kitprog.c:393 kitprog_get_info(): KitProg v2.21
+Info : 87 13 kitprog.c:395 kitprog_get_info(): Hardware version: 17
+Info : 88 15 kitprog.c:404 kitprog_get_info(): VTARG = 4.945 V
+Info : 89 202 adapter.c:170 adapter_init(): Note: The adapter "kitprog" doesn't support configurable speed
+Debug: 90 202 openocd.c:134 handle_init_command(): Debug Adapter init complete
+Debug: 91 202 command.c:82 script_debug(): command - transport init
+Debug: 92 202 transport.c:274 handle_transport_init(): handle_transport_init
+Warn : 93 202 transport.c:290 handle_transport_init(): DEPRECATED: auto-selecting transport "swd". Use 'transport select swd' to suppress this message.
+Debug: 94 202 command.c:82 script_debug(): command - dap init
+Debug: 95 202 arm_dap.c:97 dap_init_all(): Initializing all DAPs ...
+Debug: 96 202 arm_dap.c:123 dap_init_all(): DAP psoc5lp.cpu configured by default to use ADIv5 protocol
+Debug: 97 202 kitprog.c:663 kitprog_swd_switch_seq(): JTAG to SWD
+Debug: 98 227 adi_v5_swd.c:491 swd_connect_single(): DP IDR 0x2ba01477
+Info : 99 228 adi_v5_swd.c:221 swd_check_dpidr_final(): SWD DPIDR 0x2ba01477 DPv1
+Debug: 100 228 arm_adi_v5.c:792 dap_dp_init(): psoc5lp.dap
+Debug: 101 228 arm_adi_v5.c:824 dap_dp_init(): DAP: wait CDBGPWRUPACK
+Debug: 102 228 arm_adi_v5.h:690 dap_dp_poll_register(): DAP: poll 4, mask 0x20000000, value 0x20000000
+Debug: 103 228 arm_adi_v5.c:832 dap_dp_init(): DAP: wait CSYSPWRUPACK
+Debug: 104 228 arm_adi_v5.h:690 dap_dp_poll_register(): DAP: poll 4, mask 0x80000000, value 0x80000000
+Debug: 105 229 kitprog.c:741 kitprog_swd_run_queue(): refusing to enable sticky overrun detection
+Debug: 106 229 openocd.c:151 handle_init_command(): Examining targets...
+Debug: 107 229 target.c:688 target_examine_one(): [psoc5lp.cpu] Examination started
+Debug: 108 229 target.c:1849 target_call_event_callbacks(): target event 19 (examine-start) for core psoc5lp.cpu
+Debug: 109 229 arm_adi_v5.c:1257 dap_get_ap(): refcount AP#0x0 get 1
+Debug: 110 229 arm_adi_v5.c:1183 dap_find_by_types_get_ap(): Found MEM-AP AHB3 at AP index: 0 (IDR=0x24770011)
+Debug: 111 229 arm_adi_v5.c:974 mem_ap_init(): MEM_AP CFG: large data 0, long address 0, big-endian 0
+Debug: 112 230 target.c:2633 target_read_u32(): address: 0xe000ed00, value: 0x412fc231
+Info : 113 230 cortex_m.c:2849 cortex_m_examine(): [psoc5lp.cpu] Cortex-M3 r2p1 processor detected
+Debug: 114 230 cortex_m.c:2869 cortex_m_examine(): [psoc5lp.cpu] cpuid: 0x412fc231
+Debug: 115 230 target.c:2633 target_read_u32(): address: 0xe000edf0, value: 0x03010001
+Debug: 116 231 armv7m_cache.c:93 armv7m_identify_cache_internal(): [psoc5lp.cpu] No cache detected
+Debug: 117 231 cortex_m.c:3004 cortex_m_examine(): [psoc5lp.cpu] reset happened some time ago, ignore
+Debug: 118 231 target.c:2704 target_write_u32(): address: 0xe000edfc, value: 0x01000000
+Debug: 119 231 target.c:2704 target_write_u32(): address: 0xe0000fb0, value: 0xc5acce55
+Debug: 120 232 target.c:2633 target_read_u32(): address: 0xe0000e80, value: 0x00010009
+Debug: 121 232 target.c:2704 target_write_u32(): address: 0xe0000e80, value: 0x00010008
+Debug: 122 232 target.c:2633 target_read_u32(): address: 0xe0000e80, value: 0x00010008
+Debug: 123 232 target.c:2704 target_write_u32(): address: 0xe0000e80, value: 0x00010009
+Debug: 124 233 target.c:2704 target_write_u32(): address: 0xe0000e00, value: 0x00000001
+Debug: 125 233 target.c:2704 target_write_u32(): address: 0xe0000e04, value: 0x00000000
+Debug: 126 233 target.c:2704 target_write_u32(): address: 0xe0000e08, value: 0x00000000
+Debug: 127 233 target.c:2704 target_write_u32(): address: 0xe0000e0c, value: 0x00000000
+Debug: 128 234 target.c:2704 target_write_u32(): address: 0xe0000e10, value: 0x00000000
+Debug: 129 234 target.c:2704 target_write_u32(): address: 0xe0000e14, value: 0x00000000
+Debug: 130 234 target.c:2704 target_write_u32(): address: 0xe0000e18, value: 0x00000000
+Debug: 131 234 target.c:2704 target_write_u32(): address: 0xe0000e1c, value: 0x00000000
+Debug: 132 235 target.c:2633 target_read_u32(): address: 0xe0002000, value: 0x00000260
+Debug: 133 235 target.c:2704 target_write_u32(): address: 0xe0002008, value: 0x00000000
+Debug: 134 235 target.c:2704 target_write_u32(): address: 0xe000200c, value: 0x00000000
+Debug: 135 236 target.c:2704 target_write_u32(): address: 0xe0002010, value: 0x00000000
+Debug: 136 236 target.c:2704 target_write_u32(): address: 0xe0002014, value: 0x00000000
+Debug: 137 236 target.c:2704 target_write_u32(): address: 0xe0002018, value: 0x00000000
+Debug: 138 236 target.c:2704 target_write_u32(): address: 0xe000201c, value: 0x00000000
+Debug: 139 236 target.c:2704 target_write_u32(): address: 0xe0002020, value: 0x00000000
+Debug: 140 237 target.c:2704 target_write_u32(): address: 0xe0002024, value: 0x00000000
+Debug: 141 237 cortex_m.c:3054 cortex_m_examine(): [psoc5lp.cpu] FPB fpcr 0x260, numcode 6, numlit 2
+Debug: 142 237 target.c:2633 target_read_u32(): address: 0xe0001000, value: 0x40000000
+Debug: 143 237 cortex_m.c:2542 cortex_m_dwt_setup(): [psoc5lp.cpu] DWT_CTRL: 0x40000000
+Debug: 144 238 target.c:2633 target_read_u32(): address: 0xe0001fbc, value: 0x00000000
+Debug: 145 238 cortex_m.c:2549 cortex_m_dwt_setup(): [psoc5lp.cpu] DWT_DEVARCH: 0x0
+Debug: 146 238 target.c:2704 target_write_u32(): address: 0xe0001028, value: 0x00000000
+Debug: 147 238 target.c:2704 target_write_u32(): address: 0xe0001038, value: 0x00000000
+Debug: 148 238 target.c:2704 target_write_u32(): address: 0xe0001048, value: 0x00000000
+Debug: 149 239 target.c:2704 target_write_u32(): address: 0xe0001058, value: 0x00000000
+Debug: 150 239 cortex_m.c:2598 cortex_m_dwt_setup(): [psoc5lp.cpu] DWT dwtcr 0x40000000, comp 4, watch/trigger
+Info : 151 239 cortex_m.c:3063 cortex_m_examine(): [psoc5lp.cpu] target has 6 breakpoints, 4 watchpoints
+Debug: 152 239 target.c:1849 target_call_event_callbacks(): target event 21 (examine-end) for core psoc5lp.cpu
+Info : 153 239 target.c:704 target_examine_one(): [psoc5lp.cpu] Examination succeed
+Debug: 154 239 command.c:82 script_debug(): command - flash init
+Debug: 155 239 tcl.c:1529 handle_flash_init_command(): Initializing flash devices...
+Debug: 156 239 command.c:82 script_debug(): command - nand init
+Debug: 157 239 tcl.c:485 handle_nand_init_command(): Initializing NAND devices...
+Debug: 158 239 command.c:82 script_debug(): command - pld init
+Debug: 159 239 pld.c:335 handle_pld_init_command(): Initializing PLDs...
+Debug: 160 239 command.c:82 script_debug(): command - tpiu init
+Info : 161 239 gdb_server.c:4415 gdb_target_add_one(): [psoc5lp.cpu] gdb port disabled
+Debug: 162 239 command.c:82 script_debug(): command - target names
+Debug: 163 239 command.c:82 script_debug(): command - target names
+Debug: 164 239 command.c:82 script_debug(): command - psoc5lp.cpu cget -type
+Debug: 165 239 command.c:82 script_debug(): command - shutdown
+User : 166 239 server.c:803 handle_shutdown_command(): shutdown command invoked
+Debug: 167 239 breakpoints.c:347 breakpoint_remove_all_internal(): [psoc5lp.cpu] Delete all breakpoints
+Debug: 168 239 breakpoints.c:434 watchpoint_remove_all_internal(): [psoc5lp.cpu] Delete all watchpoints
+Debug: 169 239 arm_adi_v5.c:1282 dap_put_ap(): refcount AP#0x0 put 0
+Debug: 170 239 target.c:2207 target_free_all_working_areas_restore(): freeing all working areas
+Warn : 171 240 kitprog.c:692 kitprog_swd_switch_seq(): KitProg does not support SWD-to-JTAG switching sequence

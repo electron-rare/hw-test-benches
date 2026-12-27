@@ -1,0 +1,12 @@
+round1 master noacq 1 rc=1 fw=KitProg v2.21 dpidr=0 where=kitprog_set_protocol err=
+round1 master noacq 2 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 master noacq 3 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 master acq 1 rc=1 fw=KitProg v2.21 dpidr=0 where=kitprog_swd_seq err=
+round1 master acq 2 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 master acq 3 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 diag noacq 1 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 diag noacq 2 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 diag noacq 3 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 diag acq 1 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 diag acq 2 rc=0 fw=KitProg v2.21 dpidr=1 where= err=
+round1 diag acq 3 rc=0 fw=KitProg v2.21 dpidr=1 where= err=

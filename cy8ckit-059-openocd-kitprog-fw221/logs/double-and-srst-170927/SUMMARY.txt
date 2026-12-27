@@ -1,0 +1,12 @@
+01 double rc=0 reset_requests=3 repeats=10 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+02 double rc=0 reset_requests=2 repeats=9 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+03 fix rc=0 reset_requests=0 repeats=3 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+04 double rc=0 reset_requests=2 repeats=9 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+05 double rc=0 reset_requests=3 repeats=12 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+06 fix rc=0 reset_requests=0 repeats=3 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+07 double rc=0 reset_requests=3 repeats=10 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+08 double rc=0 reset_requests=2 repeats=10 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+09 fix rc=0 reset_requests=0 repeats=2 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+10 double rc=0 reset_requests=4 repeats=11 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+11 double rc=0 reset_requests=2 repeats=9 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1
+12 fix rc=0 reset_requests=0 repeats=2 states=halted,halted,running,running, mdw=20008000 00000011 00000231 00000231 errors=1

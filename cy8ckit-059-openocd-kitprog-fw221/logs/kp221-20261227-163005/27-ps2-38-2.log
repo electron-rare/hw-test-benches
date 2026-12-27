@@ -1,0 +1,31 @@
+[bench] exit code: 0
+Open On-Chip Debugger 0.12.0+dev-g34c8b79-dirty (2026-12-27-15:27)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+DEPRECATED! use 'gdb port', not 'gdb_port'
+DEPRECATED! use 'tcl port' not 'tcl_port'
+DEPRECATED! use 'telnet port', not 'telnet_port'
+Info : KitProg v2.21
+Info : Hardware version: 17
+Info : VTARG = 4.944 V
+Info : Note: The adapter "kitprog" doesn't support configurable speed
+Warn : DEPRECATED: auto-selecting transport "swd". Use 'transport select swd' to suppress this message.
+Info : SWD DPIDR 0x2ba01477 DPv1
+Info : [psoc5lp.cpu] Cortex-M3 r2p1 processor detected
+Info : [psoc5lp.cpu] target has 6 breakpoints, 4 watchpoints
+Info : [psoc5lp.cpu] Examination succeed
+Info : [psoc5lp.cpu] gdb port disabled
+Info : KitProg v2.21
+Info : Hardware version: 17
+Info : VTARG = 4.950 V
+[psoc5lp.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x01000000 pc: 0x00000010 msp: 0x20008000
+KP_BATCH 38 2
+38 writes, 2 reads and next DPIDR OK (0x2ba01477)
+KP_AFTER
+    TargetName         Type       Endian TapName            State       
+--  ------------------ ---------- ------ ------------------ ------------
+ 0* psoc5lp.cpu        cortex_m   little psoc5lp.cpu        running
+shutdown command invoked
+Warn : KitProg does not support SWD-to-JTAG switching sequence

@@ -1,0 +1,6 @@
+master: sha256 5c4023f7c4b0743fbd3702793fad583dff8507ffd0a1f53414156abe5afcfa73
+ps2: sha256 a23f2f64734c000d200f6af03b9b4d471359a9d9313360f77f1e68ab86805763
+before: exit code 0, KitProg 2.21, hardware 17, target running
+01 master  1/1  computed   6 OUT   6 IN: FAIL before the batch: Error: No PSoC devices found
+   recovery after 01-master-1-1: NONE
+HALTED: no plain session ended with the target running; see the recover logs before deciding whether the board has to be unplugged

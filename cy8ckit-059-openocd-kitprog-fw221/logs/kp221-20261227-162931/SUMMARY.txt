@@ -1,0 +1,20 @@
+builds: diagnostic, 20 ms before each control transfer
+master: sha256 812c6d83bfb0802fe9a37658a9077c32955c7140ad5f83d4acf598ed3005fdaa
+ps2: sha256 a5bd87bc7339755d7eaa8e15539bd6e8535948e2fb32d515e34be67fd55e85fb
+before: exit code 0, KitProg 2.21, hardware 17, target running
+01 master  1/1  computed   6 OUT   6 IN: OK dpidr=0x2ba01477, target running
+02 ps2     1/1  computed   6 OUT   6 IN: OK dpidr=0x2ba01477, target running
+03 master 20/28 computed 128 OUT 160 IN: FAIL Error: libusb_bulk_read error: LIBUSB_ERROR_TIMEOUT
+   recovery after 03-master-20-28: probe and target answered at plain session 1
+04 ps2    20/28 computed 128 OUT 160 IN: OK dpidr=0x2ba01477, target running
+05 master 20/28 computed 128 OUT 160 IN: FAIL Error: libusb_bulk_read error: LIBUSB_ERROR_TIMEOUT
+   recovery after 05-master-20-28: probe and target answered at plain session 1
+06 ps2    20/28 computed 128 OUT 160 IN: OK dpidr=0x2ba01477, target running
+07 master 20/28 computed 128 OUT 160 IN: FAIL Error: libusb_bulk_read error: LIBUSB_ERROR_TIMEOUT
+   recovery after 07-master-20-28: probe and target answered at plain session 1
+08 ps2    20/28 computed 128 OUT 160 IN: OK dpidr=0x2ba01477, target running
+09 master 24/8  computed 128 OUT  64 IN: OK dpidr=0x2ba01477, target running
+10 ps2    24/8  computed 128 OUT  64 IN: OK dpidr=0x2ba01477, target running
+11 master  8/24 computed  64 OUT 128 IN: OK dpidr=0x2ba01477, target running
+12 ps2     8/24 computed  64 OUT 128 IN: OK dpidr=0x2ba01477, target running
+9 of 12 batches OK, 3 failed (lengths are computed, not captured)
