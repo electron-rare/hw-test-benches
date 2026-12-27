@@ -14,6 +14,9 @@ for in issue 1519 before the v1.9.1 release candidate.
 | Path | Content |
 |---|---|
 | `bench.py` | the bench: phases `probe` (read only), `flash`, `gdb`, `restore` |
+| [repro_sys_read.py](repro_sys_read.py) | interrupt a semihosting SYS_READ on stdin (fd 0) |
+| [repro_semihost_stdin.py](repro_semihost_stdin.py) | interrupt a semihosting SYS_READC on stdin |
+| [PR #1540 runs](logs/pr1540-de22c6b/) | 46 cycles on V2J49S36, comparing 29846b8 and de22c6b, with commands and [CSV](logs/pr1540-de22c6b/cycles.csv) |
 | `repro_sigint.py` | loop that stops st-util with SIGINT after a gdb session |
 | `fw/` | the bare-metal test image the bench loads (228 bytes, touches no pin) |
 | `logs/exec-*/` | one directory per run of `bench.py`: `RESULTS.tsv`, `VERDICT.txt`, `steps/*.log` |

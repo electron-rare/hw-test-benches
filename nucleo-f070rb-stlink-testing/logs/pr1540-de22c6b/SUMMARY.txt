@@ -1,0 +1,78 @@
+29846b8 · SYS_READ · SIGINT · semihost-20261227-153245
+signal SIGINT, expected: local EXITED, remote EXITED_AFTER_INPUT
+01 local  attempt 1: PROBE_OK EXITED rc=1 after 0.13 s
+02 local  attempt 2: PROBE_OK EXITED rc=1 after 0.13 s
+03 local  attempt 3: PROBE_OK EXITED rc=1 after 0.13 s
+04 remote attempt 1: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.12 s after the byte, 3.13 s after the signal
+05 remote attempt 2: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.13 s after the byte, 3.13 s after the signal
+06 remote attempt 3: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.12 s after the byte, 3.13 s after the signal
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result
+
+29846b8 · SYS_READC · SIGINT · semihost-20261227-153220
+signal SIGINT, expected: local EXITED, remote EXITED_AFTER_INPUT
+01 local  attempt 1: PROBE_OK EXITED rc=1 after 0.13 s
+02 local  attempt 2: PROBE_OK EXITED rc=1 after 0.13 s
+03 local  attempt 3: PROBE_OK EXITED rc=1 after 0.12 s
+04 remote attempt 1: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.12 s after the byte, 3.12 s after the signal
+05 remote attempt 2: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.13 s after the byte, 3.13 s after the signal
+06 remote attempt 3: PROBE_OK EXITED_AFTER_INPUT rc=1, 0.13 s after the byte, 3.13 s after the signal
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result
+
+de22c6b · SYS_READ · SIGINT · semihost-20261227-153348
+signal SIGINT, expected: local EXITED, remote EXITED
+01 local  attempt 1: PROBE_OK EXITED rc=1 after 0.13 s
+02 local  attempt 2: PROBE_OK EXITED rc=1 after 0.13 s
+03 local  attempt 3: PROBE_OK EXITED rc=1 after 0.13 s
+04 remote attempt 1: PROBE_OK EXITED rc=1 after 0.30 s
+05 remote attempt 2: PROBE_OK EXITED rc=1 after 0.13 s
+06 remote attempt 3: PROBE_OK EXITED rc=1 after 0.13 s
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result
+
+de22c6b · SYS_READ · SIGTERM · semihost-20261227-153414
+signal SIGTERM, expected: local EXITED, remote EXITED
+01 local  attempt 1: PROBE_OK EXITED rc=0 after 0.12 s
+02 local  attempt 2: PROBE_OK EXITED rc=0 after 0.18 s
+03 local  attempt 3: PROBE_OK EXITED rc=0 after 0.12 s
+04 remote attempt 1: PROBE_OK EXITED rc=0 after 0.18 s
+05 remote attempt 2: PROBE_OK EXITED rc=0 after 0.18 s
+06 remote attempt 3: PROBE_OK EXITED rc=0 after 0.13 s
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result
+
+de22c6b · SYS_READC · SIGINT · semihost-20261227-153310
+signal SIGINT, expected: local EXITED, remote EXITED
+01 local  attempt 1: PROBE_OK EXITED rc=1 after 0.12 s
+02 local  attempt 2: PROBE_OK EXITED rc=1 after 0.13 s
+03 local  attempt 3: PROBE_OK EXITED rc=1 after 0.13 s
+04 remote attempt 1: PROBE_OK EXITED rc=1 after 0.13 s
+05 remote attempt 2: PROBE_OK EXITED rc=1 after 0.12 s
+06 remote attempt 3: PROBE_OK EXITED rc=1 after 0.13 s
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result
+
+de22c6b · SYS_READC · SIGTERM · semihost-20261227-153326
+signal SIGTERM, expected: local EXITED, remote EXITED
+01 local  attempt 1: PROBE_OK EXITED rc=0 after 0.13 s
+02 local  attempt 2: PROBE_OK EXITED rc=0 after 0.13 s
+03 local  attempt 3: PROBE_OK EXITED rc=0 after 0.13 s
+04 remote attempt 1: PROBE_OK EXITED rc=0 after 0.21 s
+05 remote attempt 2: PROBE_OK EXITED rc=0 after 0.20 s
+06 remote attempt 3: PROBE_OK EXITED rc=0 after 0.13 s
+the probe answered after every cycle
+0 of 6 cycles did not give the expected result
+
+de22c6b · detach · SIGINT · sigint-20261227-153432
+01 detach-early  attempt 1: PROBE_OK st-util-exit=1
+02 detach-early  attempt 2: PROBE_OK st-util-exit=1
+03 detach-early  attempt 3: PROBE_OK st-util-exit=1
+04 detach-early  attempt 4: PROBE_OK st-util-exit=1
+05 detach-early  attempt 5: PROBE_OK st-util-exit=1
+06 detach-early  attempt 6: PROBE_OK st-util-exit=1
+07 detach-early  attempt 7: PROBE_OK st-util-exit=1
+08 detach-early  attempt 8: PROBE_OK st-util-exit=1
+09 detach-early  attempt 9: PROBE_OK st-util-exit=1
+10 detach-early  attempt 10: PROBE_OK st-util-exit=1
+no variant left the probe unusable
