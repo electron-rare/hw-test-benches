@@ -1,0 +1,6 @@
+$ <toolchain>/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261227-012530/gdb-reconnect-multi.gdb <bench>/runs/exec-20261227-012530/fw/fw.elf
+# rc=0 seconds=0.2 verdict=PASS
+Reset_Handler () at <bench>/fw/main.c:24
+24	void Reset_Handler(void) {
+RECONNECT_PC_IN_IMAGE=1
+END=1

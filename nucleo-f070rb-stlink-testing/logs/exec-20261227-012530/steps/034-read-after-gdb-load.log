@@ -1,0 +1,72 @@
+$ <work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-012530/readback-after-gdb-load.bin 0x08000000 0x800
+# rc=0 seconds=0.0 verdict=PASS
+st-flash 1.9.0-91-ga3b7dac-dirty
+2026-12-27T01:25:35 DEBUG stlink_fs_posix.c: Looking for chip description files in <work>/stlink-fix/config/chips
+2026-12-27T01:25:35 DEBUG adapter.c: *** looking up stlink version ***
+2026-12-27T01:25:35 DEBUG stlink_hw.c: stlink variant  = ST-LINK/V2-1
+2026-12-27T01:25:35 DEBUG stlink_hw.c: stlink features = 0x0dbf
+2026-12-27T01:25:35 DEBUG adapter.c: st vid         = 0x0483 (expect 0x0483)
+2026-12-27T01:25:35 DEBUG adapter.c: stlink pid     = 0x374b
+2026-12-27T01:25:35 DEBUG adapter.c: stlink version = 0x2
+2026-12-27T01:25:35 DEBUG adapter.c: jtag version   = 0x31
+2026-12-27T01:25:35 DEBUG adapter.c: swim version   = 0x24
+2026-12-27T01:25:35 DEBUG adapter.c: stlink current mode: mass
+2026-12-27T01:25:35 DEBUG usb.c: JTAG/SWD freq set to 0
+2026-12-27T01:25:35 DEBUG adapter.c: stlink current mode: mass
+2026-12-27T01:25:35 DEBUG adapter.c: *** stlink_enter_swd_mode ***
+2026-12-27T01:25:35 DEBUG device.c: Loading device parameters....
+2026-12-27T01:25:35 DEBUG device.c: *** stlink_core_id ***
+2026-12-27T01:25:35 DEBUG device.c: core_id = 0x0bb11477
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_debug32  0x410cc200 at 0xe000ed00
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_debug32  0x20016448 at 0x40015800
+2026-12-27T01:25:35 DEBUG chipid.c: detected chip_id parameters
+
+2026-12-27T01:25:35 DEBUG chipid.c: # Device Type: STM32F07x
+2026-12-27T01:25:35 DEBUG chipid.c: # Reference Manual: RM0091
+2026-12-27T01:25:35 DEBUG chipid.c: #
+2026-12-27T01:25:35 DEBUG chipid.c: chip_id 0x448
+2026-12-27T01:25:35 DEBUG chipid.c: flash_type 2
+2026-12-27T01:25:35 DEBUG chipid.c: flash_size_reg 0x1ffff7cc
+2026-12-27T01:25:35 DEBUG chipid.c: flash_pagesize 0x800
+2026-12-27T01:25:35 DEBUG chipid.c: sram_size 0x4000
+2026-12-27T01:25:35 DEBUG chipid.c: bootrom_base 0x1fffc800
+2026-12-27T01:25:35 DEBUG chipid.c: bootrom_size 0x3000
+2026-12-27T01:25:35 DEBUG chipid.c: option_base 0x1ffff800
+2026-12-27T01:25:35 DEBUG chipid.c: option_size 0x10
+2026-12-27T01:25:35 DEBUG chipid.c: flags 0
+
+2026-12-27T01:25:35 DEBUG chipid.c: otp_base 0
+
+2026-12-27T01:25:35 DEBUG chipid.c: otp_size 0
+
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_debug32  0xffff0080 at 0x1ffff7cc
+2026-12-27T01:25:35 INFO device.c: STM32F07x: 16 KiB SRAM, 128 KiB flash in at least 2 KiB pages.
+2026-12-27T01:25:35 DEBUG target.c: *** stlink_force_debug_mode ***
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_debug32  0000000000 at 0x40015808
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_write_debug32 0x00001800 to 0x40015808
+2026-12-27T01:25:35 DEBUG target.c: *** stlink_status ***
+2026-12-27T01:25:35 DEBUG usb.c: core status: 01030003
+2026-12-27T01:25:35 DEBUG target.c:   core status: halted
+2026-12-27T01:25:35 INFO file_io.c: read from address 0x08000000 size 2048
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_mem 2048 bytes from 0x08000000 ***
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-27T01:25:35 DEBUG adapter.c: data_len = 1024 0x400
+2026-12-27T01:25:35 DEBUG adapter.c:  00 40 00 20 71 00 00 08 cd 00 00 08 cd 00 00 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 cd 00 00 08 00 00 00 00 00 00 00 00 cd 00 00 08 cd 00 00 08 80 b5 00 af 08 4b 1b 68 5a 1c 07 4b 1a 60 06 4b 1b 68 9b 05 9b 0d 03 d1 03 4b 1a 68 03 4b 1a 60 c0 46 bd 46 80 bd c0 46 04 00 00 20 08 00 00 20 80 b5 84 b0 00 af 10 4b fb 60 10 4b bb 60 07 e0 fa 68 13 1d fb 60 bb 68 19 1d b9 60 12 68 1a 60 ba 68 0b 4b 9a 42 f3 d3 0a 4b 7b 60 04 e0 7b 68 1a 1d 7a 60 00 22 1a 60 7a 68 07 4b 9a 42 f6 d3 00 f0 10 f8 c0 46 fd e7 e0 00 00 08 00 00 00 20 04 00 00 20 04 00 00 20 0c 00 00 20 80 b5 00 af c0 46 fd e7 80 b5 00 af ff f7 b2 ff fc e7 c0 46 e5 0d ac 57 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_mem32 ***
+2026-12-27T01:25:35 DEBUG adapter.c: data_len = 1024 0x400
+2026-12-27T01:25:35 DEBUG adapter.c:  ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+2026-12-27T01:25:35 DEBUG target.c: *** stlink_status ***
+2026-12-27T01:25:35 DEBUG usb.c: core status: 00030003
+2026-12-27T01:25:35 DEBUG target.c:   core status: halted
+2026-12-27T01:25:35 DEBUG target.c: *** stlink_run ***
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_reg
+2026-12-27T01:25:35 DEBUG read_write.c:  (16) ***
+2026-12-27T01:25:35 DEBUG adapter.c: data_len = 8 0x8
+2026-12-27T01:25:35 DEBUG adapter.c:  80 00 ff ff 00 00 00 01
+2026-12-27T01:25:35 DEBUG usb.c: r_idx (16) = 0x01000000
+2026-12-27T01:25:35 DEBUG adapter.c: *** stlink_exit_debug_mode ***
+2026-12-27T01:25:35 DEBUG adapter.c: stlink current mode: debug (jtag or swd)
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_write_debug32 0xa05f0000 to 0xe000edf0
+2026-12-27T01:25:35 DEBUG read_write.c: *** stlink_read_debug32  0x01000000 at 0xe000edfc
+2026-12-27T01:25:35 DEBUG adapter.c: *** stlink_close ***

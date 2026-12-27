@@ -76,6 +76,30 @@ updated to V2J49S36 with ST's STSW-LINK007:
 | `sigint-20261227-010655` | patched st-util, SIGTERM, 10 cycles | probe fine 10 times, st-util exit 0 |
 | `exec-20261227-010716` | `bench.py probe`, `testing` a3b7dac | PASS |
 | `exec-20261227-010732` | `bench.py flash gdb restore`, `testing` a3b7dac | PASS, no failed step |
+| `exec-20261227-012530` | `bench.py gdb restore` with the patched st-util (first version) | PASS |
+
+Second version of the patch (`sigaction()` without `SA_RESTART` unless `--remote` is given, handlers installed
+before the ST-LINK is opened), firmware V2J49:
+
+| Run | What | Result |
+|---|---|---|
+| `sigint-20261227-015638` | `detach` then SIGINT, 20 cycles | probe fine 20 times, st-util exit 1 |
+| `sigint-20261227-015706` | `detach` then SIGTERM, 10 cycles | probe fine 10 times, st-util exit 0 |
+| `sigint-20261227-015720` | the three other variants, 3 cycles each | probe fine 9 times |
+| `exec-20261227-015801` | `bench.py gdb restore` | PASS |
+| `alt-20261227/fix` | `detach` then SIGINT, 10 runs of 4 cycles | probe fine 40 times |
+| `alt-20261227/pass1` | same with the first version, runs alternated with the line above | probe fine 40 times |
+| `sigint-20261227-020013` | first version again, 20 cycles | probe fine 20 times |
+
+The first version was rebuilt from a copy of the source tree without git metadata:
+its logs show `v1.9.0` as the st-util version, the second version shows
+`v1.9.0-91-ga3b7dac-dirty`.
+
+In about half of these cycles the signal arrives just after st-util is listening
+again. Its last `stlink_run()` then reads xPSR from a core that already runs and
+logs "READREG needs JTAG mode" (V2J49). The unpatched st-util logs the same in
+`exec-20261227-010732/steps/st-util-multi.log`. The alternated runs show the same
+share for both versions of the patch (19 and 20 of 40).
 
 `bench.py` was changed after `exec-20261226-215217`: it now waits before
 stopping st-util. The version here is the later one.

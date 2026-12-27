@@ -1,0 +1,54 @@
+step	name	rc	verdict	seconds	command
+001	selftest-markers	-	PASS	0.0	marker lines: exact value passes; longer number, duplicate and missing marker fail
+002	selftest-payload	-	PASS	0.0	payload carries a reset vector that points at its own `b .`
+003	selftest-set-freq-pattern	-	PASS	0.0	frequency command: a retried WAIT is accepted, a final wait error and a transfer error are not
+004	selftest-pages	-	PASS	0.0	page rounding
+005	selftest-image-check	-	PASS	0.0	image check: accepts the image itself, rejects an image at the option base and an empty one
+006	selftest-ihex-in-main-flash	-	PASS	0.0	fw.hex holds exactly the 228 bytes of fw.bin from 0x08000000
+007	selftest-elf-in-main-flash	-	PASS	0.0	the loadable segments of fw.elf are exactly fw.bin from 0x08000000
+008	selftest-image-vectors	-	PASS	0.0	test image: initial SP at the top of SRAM, Thumb reset vector inside the image
+009	identify	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-info --probe
+010	identify-serial	-	PASS	0.0	serial and ST-LINK firmware version parsed from st-info --probe
+011	identify-firmware	-	PASS	0.0	ST-LINK firmware V2J49S36; frequency setup needs J22 or later
+012	backup-trusted	-	PASS	0.0	two full read-outs match the recorded sha256, option baseline present
+013	backup-same-probe	-	PASS	0.0	the backup was read through the ST-LINK that is plugged in now
+014	option-read-before-gdb	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/option-before-gdb.bin 0x1ffff800 0x10
+015	option-bytes-unchanged-before-gdb	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
+016	read-before-erase-page0-before-gdb-load	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/before-erase-page0-before-gdb-load.bin 0x08000000 0x800
+017	not-blank-before-erase-page0-before-gdb-load	-	PASS	0.0	the range holds data, so the erase has something to prove
+018	erase-page0-before-gdb-load	0	PASS	0.1	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> erase 0x08000000 0x800
+019	read-erase-page0-before-gdb-load	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/readback-erase-page0-before-gdb-load.bin 0x08000000 0x800
+020	compare-erase-page0-before-gdb-load	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+021	st-util-multi-port-free	-	PASS	0.0	nothing else listens on 127.0.0.1:4242
+022	st-util-multi-listening	-	PASS	0.0	st-util pid 99417: 'Listening at' logged 1 time(s), want 1; exit code None
+023	gdb-load-break-step-watch	0	PASS	0.8	<toolchain>/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261227-015801/gdb-load-break-step-watch.gdb <bench>/runs/exec-20261227-015801/fw/fw.elf
+024	gdb-load-break-step-watch-markers	-	PASS	0.0	all markers have the expected value
+025	gdb-sections-match	-	PASS	0.0	compare-sections: 3 section(s) matched, want 3, none mismatched
+026	st-util-no-reset-warning	-	PASS	0.0	no failed-reset warning in the st-util log
+027	st-util-saw-watchpoint	-	PASS	0.0	the st-util log shows the Z2 packet for the watchpoint
+028	st-util-multi-listening-again	-	PASS	0.0	st-util pid 99417: 'Listening at' logged 2 time(s), want 2; exit code None
+029	gdb-reconnect-multi	0	PASS	0.2	<toolchain>/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261227-015801/gdb-reconnect-multi.gdb <bench>/runs/exec-20261227-015801/fw/fw.elf
+030	gdb-reconnect-multi-markers	-	PASS	0.0	all markers have the expected value
+031	st-util-multi-listening-third	-	PASS	0.0	st-util pid 99417: 'Listening at' logged 3 time(s), want 3; exit code None
+032	gdb-detach-info	1	INFO	0.2	<toolchain>/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261227-015801/gdb-detach-info.gdb <bench>/runs/exec-20261227-015801/fw/fw.elf
+033	st-util-multi-listening-before-stop	-	PASS	0.0	st-util pid 99417: 'Listening at' logged 4 time(s), want 4; exit code None
+034	read-after-gdb-load	0	PASS	0.1	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/readback-after-gdb-load.bin 0x08000000 0x800
+035	compare-after-gdb-load	-	PASS	0.0	got 2048 bytes, want 2048 bytes, first difference at offset None
+036	st-util-under-reset-port-free	-	PASS	0.0	nothing else listens on 127.0.0.1:4242
+037	st-util-under-reset-listening	-	PASS	0.0	st-util pid 417: 'Listening at' logged 1 time(s), want 1; exit code None
+038	gdb-under-reset	0	PASS	0.5	<toolchain>/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb -nx -batch -x <bench>/runs/exec-20261227-015801/gdb-under-reset.gdb <bench>/runs/exec-20261227-015801/fw/fw.elf
+039	gdb-under-reset-markers	-	PASS	0.0	all markers have the expected value
+040	st-util-ends-after-disconnect	-	PASS	0.0	st-util without --multi: exit code 0 after the connection closed
+041	st-util-under-reset-nrst	-	PASS	0.0	no NRST warning in the st-util log
+042	identify	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-info --probe
+043	identify-serial	-	PASS	0.0	serial and ST-LINK firmware version parsed from st-info --probe
+044	identify-firmware	-	PASS	0.0	ST-LINK firmware V2J49S36; frequency setup needs J22 or later
+045	backup-trusted	-	PASS	0.0	two full read-outs match the recorded sha256, option baseline present
+046	backup-same-probe	-	PASS	0.0	the backup was read through the ST-LINK that is plugged in now
+047	option-read-before-restore	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/option-before-restore.bin 0x1ffff800 0x10
+048	option-bytes-unchanged-before-restore	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
+049	restore-write	0	PASS	8.9	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> --reset write <bench>/runs/backup/flash-a.bin 0x08000000
+050	restore-read	0	PASS	1.4	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/readback-restore.bin 0x08000000 0x20000
+051	restore-compare	-	PASS	0.0	got 131072 bytes, want 131072 bytes, first difference at offset None
+052	option-read-at-end	0	PASS	0.0	<work>/stlink-fix-build-Release/bin/st-flash --debug --serial <serial> read <bench>/runs/exec-20261227-015801/option-at-end.bin 0x1ffff800 0x10
+053	option-bytes-unchanged-at-end	-	PASS	0.0	got 16 bytes, want 16 bytes, first difference at offset None
