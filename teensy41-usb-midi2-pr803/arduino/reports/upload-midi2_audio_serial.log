@@ -1,7 +1,7 @@
 Rebooting...
 teensy_reboot rc=0
 Teensy Loader, Command Line, Version 2.2
-Read "/Users/<user>/code/_workspaces/contrib-2026-12-26/teensy-midi2-803/arduino-ref/build/midi2_audio_serial/bench_midi2.ino.hex": 61440 bytes, 0.8% usage
+Read "<work>/arduino-ref/build/midi2_audio_serial/bench_midi2.ino.hex": 61440 bytes, 0.8% usage
 Found HalfKay Bootloader
 Programming.........................................................
 Booting

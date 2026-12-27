@@ -1,0 +1,63 @@
+pass used: source @2, pass 4, 536 records, because it is the latest complete pass with the most records (8 complete, 0 incomplete; totals of the complete ones: [536])
+PROBE_GET_MIN_MS = 10000
+attachment 13 (rz)
+  bus resets: 1
+  #378 SET_INTERFACE interface 0 alternate 1 at +221.812 ms
+  #381 SET_INTERFACE interface 0 alternate 1 at +228.122 ms
+  #384 SET_INTERFACE interface 0 alternate 0 at +1066.497 ms
+  #385 probe GET_INTERFACE interface 0 at +13950.467 ms: the board returns alternate 0
+  #387 SET_INTERFACE interface 0 alternate 1 at +14023.802 ms
+  #390 SET_INTERFACE interface 0 alternate 1 at +14024.240 ms
+  #391 later GET_INTERFACE interface 0 at +17619.685 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 14 (rc)
+  bus resets: 1
+  #407 SET_INTERFACE interface 0 alternate 1 at +177.095 ms
+  #410 SET_INTERFACE interface 0 alternate 1 at +185.610 ms
+  #413 SET_INTERFACE interface 0 alternate 0 at +1028.032 ms
+  #414 probe GET_INTERFACE interface 0 at +13956.528 ms: the board returns alternate 0
+  #416 SET_INTERFACE interface 0 alternate 1 at +14044.360 ms
+  #419 SET_INTERFACE interface 0 alternate 1 at +14044.929 ms
+  #420 later GET_INTERFACE interface 0 at +17636.180 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 15 (rz)
+  bus resets: 1
+  #436 SET_INTERFACE interface 0 alternate 1 at +374.788 ms
+  #440 SET_INTERFACE interface 0 alternate 1 at +375.160 ms
+  #442 SET_INTERFACE interface 0 alternate 0 at +1076.269 ms
+  #443 probe GET_INTERFACE interface 0 at +13945.791 ms: the board returns alternate 0
+  #445 SET_INTERFACE interface 0 alternate 1 at +14013.156 ms
+  #448 SET_INTERFACE interface 0 alternate 1 at +14013.623 ms
+  #449 later GET_INTERFACE interface 0 at +17602.230 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 16 (rc)
+  bus resets: 1
+  #465 SET_INTERFACE interface 0 alternate 1 at +350.301 ms
+  #468 SET_INTERFACE interface 0 alternate 1 at +357.952 ms
+  #471 SET_INTERFACE interface 0 alternate 0 at +1230.567 ms
+  #472 probe GET_INTERFACE interface 0 at +13965.894 ms: the board returns alternate 0
+  #474 SET_INTERFACE interface 0 alternate 1 at +14044.196 ms
+  #477 SET_INTERFACE interface 0 alternate 1 at +14044.743 ms
+  #478 later GET_INTERFACE interface 0 at +17635.448 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 17 (rz)
+  bus resets: 1
+  #494 SET_INTERFACE interface 0 alternate 1 at +307.126 ms
+  #497 SET_INTERFACE interface 0 alternate 1 at +314.298 ms
+  #500 SET_INTERFACE interface 0 alternate 0 at +1238.014 ms
+  #501 probe GET_INTERFACE interface 0 at +13929.681 ms: the board returns alternate 0
+  #503 SET_INTERFACE interface 0 alternate 1 at +13999.245 ms
+  #506 SET_INTERFACE interface 0 alternate 1 at +13999.601 ms
+  #507 later GET_INTERFACE interface 0 at +17573.847 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 18 (rc)
+  bus resets: 1
+  #523 SET_INTERFACE interface 0 alternate 1 at +319.437 ms
+  #526 SET_INTERFACE interface 0 alternate 1 at +327.642 ms
+  #529 SET_INTERFACE interface 0 alternate 0 at +1244.249 ms
+  #530 probe GET_INTERFACE interface 0 at +13959.468 ms: the board returns alternate 0
+  #532 SET_INTERFACE interface 0 alternate 1 at +14028.411 ms
+  #535 SET_INTERFACE interface 0 alternate 1 at +14028.798 ms
+  alternate on the board when the dump started: 1
+attachments since boot: 18
+536 records, t0 = 401600 us

@@ -1,0 +1,79 @@
+attachment 49 of the trace; board times from its attach record, pcap times from the first packet; last pcap packet at +19491.659 ms
+clock offset (board - pcap), median of 8 paired forwarded requests: -1687.291 ms; from -2403.091 to -1206.079
+
+== requests of the capture, with their class
+pcap  #0     +     0.000 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18 status=0 data=12010002ef020140c0168904300201020301
+    [forwarded] no counterpart
+pcap  #1     +     0.125 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9 status=0 data=0902bd00030100c032
+    [forwarded] no counterpart
+pcap  #2     +     0.192 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189 status=0 data=0902bd00030100c032080b000202020100090400000102020100052400100105240101010424020605240600010705820310000509040100020a000000070503
+    [forwarded] no counterpart
+pcap  #3     +  2551.599 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=64 status=0 data=12010002ef020140c0168904300201020301
+    [forwarded] no counterpart
+pcap  #4     +  2683.667 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18 status=0 data=12010002ef020140c0168904300201020301
+    [forwarded] board #1301  +   280.576 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18 alt=1
+pcap  #5     +  2683.828 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9 status=0 data=0902bd00030100c032
+    [forwarded] board #1308  +   281.469 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9 alt=1
+pcap  #6     +  2683.892 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189 status=0 data=0902bd00030100c032080b000202020100090400000102020100052400100105240101010424020605240600010705820310000509040100020a000000070503
+    [forwarded] board #1309  +   281.538 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189 alt=1
+pcap  #7     +  2683.948 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255 status=0 data=04030904
+    [forwarded] board #1311  +   515.496 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255 alt=1
+pcap  #8     +  2684.119 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+    [forwarded] no counterpart
+pcap  #9     +  2684.169 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=255 status=0 data=18035400650065006e00730079006400750069006e006f00
+    [forwarded] no counterpart
+pcap  #10    +  2684.216 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=255 status=0 data=1203<serial-utf16le>
+    [forwarded] no counterpart
+pcap  #11    +  2685.074 ms SET_CONFIGURATION bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0 status=0 data=-
+    [emulated by QEMU, never reaches the board] no counterpart
+pcap  #12    +  2687.989 ms CLASS_0x20 bm=0x21 bReq=0x20 wValue=0x0000 wIndex=0x0000 wLength=7 status=0 data=-
+    [forwarded] board #1314  +  1481.869 ms CLASS_0x20 bm=0x21 bReq=0x20 wValue=0x0000 wIndex=0x0000 wLength=7 alt=1
+pcap  #13    +  2688.400 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+    [forwarded] no counterpart
+pcap  #14    +  2688.532 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=255 status=0 data=18035400650065006e00730079006400750069006e006f00
+    [forwarded] no counterpart
+pcap  #15    +  2688.608 ms SET_INTERFACE bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0 status=0 data=-
+    [replayed through libusb on the Mac] board #1315  +  1482.826 ms SET_INTERFACE bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0 alt=1
+pcap  #16    +  2689.347 ms GET_DESCRIPTOR bm=0x81 bReq=0x06 wValue=0x2601 wIndex=0x0002 wLength=5 status=0 data=0526011200
+    [forwarded] board #1316  +  1483.224 ms GET_DESCRIPTOR bm=0x81 bReq=0x06 wValue=0x2601 wIndex=0x0002 wLength=5 alt=1
+pcap  #17    +  2689.471 ms GET_DESCRIPTOR bm=0x81 bReq=0x06 wValue=0x2601 wIndex=0x0002 wLength=18 status=0 data=05260112000d260201000001051100000000
+    [forwarded] board #1317  +  1483.340 ms GET_DESCRIPTOR bm=0x81 bReq=0x06 wValue=0x2601 wIndex=0x0002 wLength=18 alt=1
+pcap  #18    +  3199.527 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0305 wIndex=0x0409 wLength=255 status=0 data=0a034d00610069006e00
+    [forwarded] board #1318  +  1993.448 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0305 wIndex=0x0409 wLength=255 alt=1
+pcap  #19    +  3199.741 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+    [forwarded] no counterpart
+pcap  #20    +  3199.790 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=255 status=0 data=1203<serial-utf16le>
+    [forwarded] no counterpart
+
+== forwarded class: pcap requests without counterpart
+pcap  #0     +     0.000 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18 status=0 data=12010002ef020140c0168904300201020301
+pcap  #1     +     0.125 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9 status=0 data=0902bd00030100c032
+pcap  #2     +     0.192 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189 status=0 data=0902bd00030100c032080b000202020100090400000102020100052400100105240101010424020605240600010705820310000509040100020a000000070503
+pcap  #3     +  2551.599 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=64 status=0 data=12010002ef020140c0168904300201020301
+pcap  #8     +  2684.119 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+pcap  #9     +  2684.169 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=255 status=0 data=18035400650065006e00730079006400750069006e006f00
+pcap  #10    +  2684.216 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=255 status=0 data=1203<serial-utf16le>
+pcap  #13    +  2688.400 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+pcap  #14    +  2688.532 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=255 status=0 data=18035400650065006e00730079006400750069006e006f00
+pcap  #19    +  3199.741 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+pcap  #20    +  3199.790 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=255 status=0 data=1203<serial-utf16le>
+
+== board requests without counterpart, within the capture
+board #1300  +   277.755 ms SET_ADDRESS bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0 alt=1
+board #1302  +   280.793 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2 alt=1
+board #1303  +   280.902 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32 alt=1
+board #1304  +   281.052 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2 alt=1
+board #1305  +   281.139 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24 alt=1
+board #1306  +   281.268 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2 alt=1
+board #1307  +   281.343 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18 alt=1
+board #1310  +   285.592 ms SET_CONFIGURATION bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0 alt=1
+board #1312  +  1120.775 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4 alt=1
+board #1313  +  1477.842 ms GET_DESCRIPTOR bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255 alt=1
+
+== SET_INTERFACE and GET_INTERFACE seen on one side only
+none
+
+== bus resets the board recorded in this attachment
+board #1299  +   236.416 ms
+
+report only: no verdict

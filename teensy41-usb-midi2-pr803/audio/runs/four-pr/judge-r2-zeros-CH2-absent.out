@@ -1,0 +1,23 @@
+capture scope-r2-zeros.csv channel CH2 rate 1000000 Hz, 1048576 samples
+skipped 1000; 2 segment(s) of 0.5 s; 47576 samples ignored at the end; averaged by 10 to 100000 Hz
+mode: absent
+carrier alias lines in the band: 3144 Hz (harmonic 17), 6288 Hz (harmonic 34), 9432 Hz (harmonic 51), 12576 Hz (harmonic 68), 15720 Hz (harmonic 85)
+amplitudes corrected for the 10-sample average: x 1.0002 at 1000 Hz
+segment 1
+  low=0.1471 high=0.5196 swing=0.3725 duty=0.488 (indicative) min=-0.0490 max=0.6961
+  carrier 352756 Hz amplitude 0.23392 (0.63 of swing)
+  strongest line 3146 Hz amplitude 0.01313; share at 1000 Hz 0.000
+  at 1000 Hz: amplitude 0.00040 depth 0.0011
+  at 1100 Hz: amplitude 0.00004 depth 0.0001
+  at 1500 Hz: amplitude 0.00004 depth 0.0001
+  at 1650 Hz: amplitude 0.00005 depth 0.0001
+segment 2
+  low=0.1471 high=0.5196 swing=0.3725 duty=0.486 (indicative) min=-0.0294 max=0.6961
+  carrier 352756 Hz amplitude 0.23356 (0.63 of swing)
+  strongest line 3146 Hz amplitude 0.01312; share at 1000 Hz 0.000
+  at 1000 Hz: amplitude 0.00039 depth 0.0010
+  at 1100 Hz: amplitude 0.00004 depth 0.0001
+  at 1500 Hz: amplitude 0.00005 depth 0.0001
+  at 1650 Hz: amplitude 0.00006 depth 0.0001
+tone absent: PASS
+status 0

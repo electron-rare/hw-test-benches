@@ -1,0 +1,24 @@
+# link type 220; 8070 packets; first packet at 1798399336.572470 s; last packet at 1798399356.064129 s (+19491.659 ms)
+# Teensy addresses: 1:0 1:2 1:3
+# other address 1:1: 22 control requests (not listed)
+#0    +       0.000 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                dev=1:2 status=0 data=12010002ef020140c0168904300201020301
+#1    +       0.125 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 dev=1:2 status=0 data=0902bd00030100c032
+#2    +       0.192 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               dev=1:2 status=0 data=0902bd00030100c032080b000202020100090400000102020100052400100105240101010424020605240600010705820310000509040100020a000000070503
+#3    +    2551.599 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=64                dev=1:0 status=0 data=12010002ef020140c0168904300201020301
+#4    +    2683.667 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                dev=1:3 status=0 data=12010002ef020140c0168904300201020301
+#5    +    2683.828 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 dev=1:3 status=0 data=0902bd00030100c032
+#6    +    2683.892 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               dev=1:3 status=0 data=0902bd00030100c032080b000202020100090400000102020100052400100105240101010424020605240600010705820310000509040100020a000000070503
+#7    +    2683.948 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               dev=1:3 status=0 data=04030904
+#8    +    2684.119 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+#9    +    2684.169 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=18035400650065006e00730079006400750069006e006f00
+#10   +    2684.216 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=1203<serial-utf16le>
+#11   +    2685.074 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 dev=1:3 status=0 data=-
+#12   +    2687.989 ms  CLASS_0x20         bm=0x21 bReq=0x20 wValue=0x0000 wIndex=0x0000 wLength=7                 dev=1:3 status=0 data=-
+#13   +    2688.400 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+#14   +    2688.532 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=18035400650065006e00730079006400750069006e006f00
+#15   +    2688.608 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 dev=1:3 status=0 data=-
+#16   +    2689.347 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2601 wIndex=0x0002 wLength=5                 dev=1:3 status=0 data=0526011200
+#17   +    2689.471 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2601 wIndex=0x0002 wLength=18                dev=1:3 status=0 data=05260112000d260201000001051100000000
+#18   +    3199.527 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0305 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=0a034d00610069006e00
+#19   +    3199.741 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=20035400650065006e007300790020004d00490044004900200032002e003000
+#20   +    3199.790 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=255               dev=1:3 status=0 data=1203<serial-utf16le>

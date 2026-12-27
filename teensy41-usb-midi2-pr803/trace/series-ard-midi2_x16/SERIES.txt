@@ -1,0 +1,3 @@
+2026-12-27 19:01:00 series: type=midi2_x16 hex_sha256=92b08077b508f60abc75e01e3161b2ce5d98d2b76dc767a06f61ef589defcb5c runs=8 expect_start=0
+2026-12-27 19:04:15 run midi2_x16-01: report=usb-midi2_x16-after-20261227-190314.txt (exit 0); trace=trace-midi2_x16-01.txt (exit 0); decoder=exit 0; ok, attachments 1..6 = passes 1..6; probe read 1(rz)=0 2(rc)=0 3(rz)=0 4(rc)=0 5(rz)=0 6(rc)=0
+2026-12-27 19:05:23 run midi2_x16-02: report=usb-midi2_x16-after-20261227-190523.txt (exit 1); trace=not run; decoder=not run; STOPPED: usb_report exit 1

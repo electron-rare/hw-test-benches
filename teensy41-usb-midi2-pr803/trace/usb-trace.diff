@@ -1,0 +1,28 @@
+--- a/usb.c
++++ b/usb.c
+@@ -139,6 +139,9 @@
+ 
+ 
+ static void run_callbacks(endpoint_t *ep);
++// bench trace hooks, RAM writes only (src/trace.c)
++void bench_trace_setup(uint32_t word1, uint32_t word2);
++void bench_trace_bus_reset(void);
+ 
+ 
+ FLASHMEM void usb_init(void)
+@@ -287,6 +290,7 @@
+ 			USB1_ENDPTFLUSH = (1<<16) | (1<<0); // page 3174
+ 			while (USB1_ENDPTFLUSH & ((1<<16) | (1<<0))) ;
+ 			endpoint0_notify_mask = 0;
++			bench_trace_setup(s.word1, s.word2);
+ 			endpoint0_setup(s.bothwords);
+ 			setupstatus = USB1_ENDPTSETUPSTAT; // page 3175
+ 		}
+@@ -335,6 +339,7 @@
+ 		}
+ 	}
+ 	if (status & USB_USBSTS_URI) { // page 3164
++		bench_trace_bus_reset();
+ 		USB1_ENDPTSETUPSTAT = USB1_ENDPTSETUPSTAT; // Clear all setup token semaphores
+ 		USB1_ENDPTCOMPLETE = USB1_ENDPTCOMPLETE; // Clear all the endpoint complete status
+ 		while (USB1_ENDPTPRIME != 0) ; // Wait for any endpoint priming

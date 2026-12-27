@@ -1,0 +1,5 @@
+file duration=12.000 s channels=2 rate=44100 mtime=1798399810 (2026-12-27 20:30:09) freshness NOT checked
+tx left  windows=107 rms=0.3532..0.3539 hz=439.9..440.1 purity_min=0.99984
+tx right windows=107 rms=0.3535..0.3536 hz=880.0..880.2 purity_min=0.99939
+board -> host transport: PASS
+board -> host continuity: OK, no window below 0.999

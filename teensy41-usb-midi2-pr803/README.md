@@ -5,11 +5,15 @@ findings: type 0xD is read as 2 words, MIDI 1.0 packets reach the host after
 the switch to alternate 1, the alternate setting survives `SET_CONFIGURATION`,
 and `usbMIDI2` is not linkable as an object.
 
+Added on 2026-12-27: audio streamed both ways on the audio type, the MQS pins
+measured with an oscilloscope, a trace of the control requests on the board,
+and a Linux guest under QEMU.
+
 ## What is tested
 
 [PR 803](https://github.com/PaulStoffregen/cores/pull/803) adds USB MIDI 2.0
 device descriptors for Teensy 4.x. This bench runs the PR on one Teensy 4.1
-connected to a Mac, once for each of its five USB types. No pin is driven.
+connected to a Mac, once for each of its five USB types. The MIDI sketches drive no pin; the audio sketch drives the two MQS pins (12 and 10).
 
 | Name | Commit |
 |---|---|
@@ -126,7 +130,9 @@ alternate 1 to `GET_INTERFACE` while `ioreg` showed alternate 0
 control passes, never. The checks that followed those 3 passed. The `ioreg`
 field was not checked against a USB capture. See the `RESULT reenum` line of
 each
-`run-*-reenum.out`. The values themselves are in the second `30067d07` line
+`run-*-reenum.out`. A board-side trace of 96 more re-attaches is described in
+[Control requests traced on the board](#control-requests-traced-on-the-board).
+The values themselves are in the second `30067d07` line
 received from source `rx@1` after each `listen 1 rz` (control, `00000000`) and
 `listen 1 rc` (run, `00000001`).
 
@@ -142,6 +148,91 @@ line 81). `usbMIDI2.read()` and `write()` link because they are inlined
 `wTotalLength` of the MS header of alternate 1 is 31, 37 or 61; USB MIDI 2.0
 Table 5-2 says 7, and also says the field is not used. macOS enumerates the
 board all the same.
+
+## Audio streamed both ways
+
+Sketch and scripts in [audio/](audio/README.md). `USB_MIDI2_AUDIO_SERIAL` (the
+PR type) and `USB_MIDI_AUDIO_SERIAL` (stock type, control), PlatformIO builds,
+playback and recording with `ffmpeg` on macOS 27.3.
+
+| | PR type | stock type |
+|---|---|---|
+| Mac to board, `AUD` lines with 1000 / 1500 Hz, RMS 0.354, no underrun or overrun | 14 | 14 |
+| Board to Mac, level and 440 / 880 Hz | pass | pass |
+| Board to Mac, windows with purity below 0.999 (of 172) | 60 | 83 |
+| Scope series, conditions with 10 or 11 buffer overruns and 1 underrun (of 20) | 3 | 8 |
+
+The `AUD` counts are those of `audio/runs/serial-*.log`, the continuity counts
+those of `audio/runs/rejudge-*.out`. One recording per type. Both types show the
+flagged windows and the overruns. The counts differ between the types; with one
+recording and one series each, this is no comparison of the two. The cause of
+the overruns is not established. This says nothing about audio quality,
+latency or long-run drift.
+
+## MQS output on the oscilloscope
+
+Mac to board to MQS, Hantek 6022BL on pins 12 and 10, `sigrok-cli`. For each
+type, four conditions (no playback, zeros, 1000 / 1500 Hz, 1100 / 1650 Hz)
+three times, and a sweep from 100 / 150 to 10000 / 15000 Hz.
+
+| | PR type | stock type |
+|---|---|---|
+| Rows of the two `RESULTS.tsv` of the type with status 0 | 84 of 84 | 84 of 84 |
+| of which judgments on a pin | 64 | 64 |
+| of which serial rows | 20 | 20 |
+
+An expected tone read a depth of 0.208 to 0.238 of the pin swing (threshold
+0.1), an absent one at most 0.0016 (limit 0.02). The serial rows check that a
+stream is present or not; the frequencies they list come from the sketch's
+detector and are not judged (they are wrong from 3 kHz up). Not measured:
+distortion, level, crosstalk, cuts. Data: `audio/runs/four-*`,
+`audio/runs/sweep-*`.
+
+## Control requests traced on the board
+
+Sources in [trace/](trace/README.md). A copy of the core with two hooks in
+`usb.c` (`trace/usb-trace.diff`) records every SETUP packet in RAM. 48 software
+re-attaches per type, half `rc` (the alternate setting is kept while detached)
+and half `rz` (zeroed, control). arduino-cli builds.
+
+| | `midi2_x16` `rc` | `midi2_x16` `rz` | `midi2_serial` `rc` | `midi2_serial` `rz` |
+|---|---|---|---|---|
+| Re-attaches | 24 | 24 | 24 | 24 |
+| No `SET_INTERFACE` before the probe's `GET_INTERFACE` | 3 | 5 | 7 | 11 |
+| Board answered alternate 1 | 3 | 0 | 7 | 0 |
+
+In both types, the `rc` re-attaches answered with alternate 1 are exactly those
+with no `SET_INTERFACE`. The reports show `ioreg` at alternate 0 for the same
+re-attaches (3 and 7). A `SET_INTERFACE` does arrive later in all 96, when a
+program opens the port; it is missing only between the attach and the first
+`GET_INTERFACE`. In `rz` it was missing too, 5 and 11 times, and the board
+then answered 0. Counted in
+`trace/series-ard2-*/trace-*-08.decoded.txt` and `report-*.log`.
+
+Reading of the code, not tried: zeroing `usb_midi2_alt_setting` in the
+`SET_CONFIGURATION` case of `usb.c` would make these answer 0, as `rz` does.
+
+Not established: what macOS believes or why it skips the request. The board
+records only what it accepts, and the added hooks change the timing slightly.
+
+## Linux guest (QEMU, not a native test)
+
+Fedora Cloud 43 arm64, kernel 6.17.1, under QEMU on the same Mac, the Teensy
+handed over with `usb-host`. Everything still goes through the macOS USB stack.
+Details in [guest/](guest/README.md).
+
+- Two 12 s `arecord` recordings of the PR type: level and 440 / 880 Hz pass, no
+  window below 0.999 (`guest/audio/judge-audio*.out`). The stock type was not
+  recorded in the guest. That the windows flagged on macOS come from the macOS
+  capture path is a likely reading, not a proof.
+- One playback to the board in the guest (`guest/audio/serial-play.log`): no
+  overrun, but the left frequency read by the sketch was off by more than 1 %
+  in 3 of the 14 seconds with a stream (1066, 1094 and 1100 Hz for 1000 Hz).
+  Cause not established.
+- usbmon next to the board trace for one `rc` and one `rz` re-attach of
+  `midi2_serial`: the one `SET_INTERFACE` of each capture is in the board trace; the guest sent
+  no `GET_INTERFACE`
+  (`guest/runs-serial-1/pair-*.txt`).
 
 ## Two first attempts failed
 
@@ -229,12 +320,12 @@ manufacturer ID 0x7D, described at the top of `bench/src/main.cpp`.
 
 ## Limits
 
-- One board, one Mac, one macOS version, CoreMIDI only. Nothing is said about
-  Windows or Linux.
-- No USB analyzer. CoreMIDI may translate between protocols, so words seen on
+- One board, one Mac, one macOS version. Nothing is said about Windows or
+  native Linux; the Linux guest above runs under QEMU.
+- No USB analyzer. The board trace holds control requests only. CoreMIDI may translate between protocols, so words seen on
   the host are not proof of the wire format.
-- Not a conformance test. No audio stream is exercised for
-  `midi2_audio_serial`. No throughput or loss measurement.
+- Not a conformance test. Audio is checked for presence, tones and gross cuts
+  only. No MIDI throughput or loss measurement.
 - The detach is done by the sketch, not by unplugging the cable.
 
 ## How this was made

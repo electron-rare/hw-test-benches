@@ -1,0 +1,47 @@
+2026-12-27T18:47:02Z series plan=four repeat=3 env=midi2_audio_serial_audio
+2026-12-27T18:47:13Z preflight serial exit status 1
+2026-12-27T18:47:13Z start r1-noplay (none)
+2026-12-27T18:47:21Z captured r1-noplay
+2026-12-27T18:47:25Z serial r1-noplay exit status 1
+2026-12-27T18:47:27Z start r1-zeros (zeros.wav)
+2026-12-27T18:47:35Z captured r1-zeros
+2026-12-27T18:47:39Z serial r1-zeros exit status 1
+2026-12-27T18:47:40Z stopped ffmpeg for r1-zeros, exit status 255
+2026-12-27T18:47:42Z start r1-tone1000 (tone-1000-1500.wav)
+2026-12-27T18:47:50Z captured r1-tone1000
+2026-12-27T18:47:54Z serial r1-tone1000 exit status 0
+2026-12-27T18:47:54Z stopped ffmpeg for r1-tone1000, exit status 255
+2026-12-27T18:47:56Z start r1-tone1100 (tone-1100-1650.wav)
+2026-12-27T18:48:05Z captured r1-tone1100
+2026-12-27T18:48:08Z serial r1-tone1100 exit status 1
+2026-12-27T18:48:09Z stopped ffmpeg for r1-tone1100, exit status 255
+2026-12-27T18:48:11Z start r2-noplay (none)
+2026-12-27T18:48:19Z captured r2-noplay
+2026-12-27T18:48:23Z serial r2-noplay exit status 1
+2026-12-27T18:48:25Z start r2-zeros (zeros.wav)
+2026-12-27T18:48:34Z captured r2-zeros
+2026-12-27T18:48:37Z serial r2-zeros exit status 1
+2026-12-27T18:48:38Z stopped ffmpeg for r2-zeros, exit status 255
+2026-12-27T18:48:40Z start r2-tone1000 (tone-1000-1500.wav)
+2026-12-27T18:48:48Z captured r2-tone1000
+2026-12-27T18:48:52Z serial r2-tone1000 exit status 0
+2026-12-27T18:48:52Z stopped ffmpeg for r2-tone1000, exit status 255
+2026-12-27T18:48:54Z start r2-tone1100 (tone-1100-1650.wav)
+2026-12-27T18:49:03Z captured r2-tone1100
+2026-12-27T18:49:06Z serial r2-tone1100 exit status 1
+2026-12-27T18:49:07Z stopped ffmpeg for r2-tone1100, exit status 255
+2026-12-27T18:49:09Z start r3-noplay (none)
+2026-12-27T18:49:17Z captured r3-noplay
+2026-12-27T18:49:21Z serial r3-noplay exit status 1
+2026-12-27T18:49:23Z start r3-zeros (zeros.wav)
+2026-12-27T18:49:32Z captured r3-zeros
+2026-12-27T18:49:35Z serial r3-zeros exit status 1
+2026-12-27T18:49:36Z stopped ffmpeg for r3-zeros, exit status 255
+2026-12-27T18:49:38Z start r3-tone1000 (tone-1000-1500.wav)
+2026-12-27T18:49:46Z captured r3-tone1000
+2026-12-27T18:49:50Z serial r3-tone1000 exit status 0
+2026-12-27T18:49:50Z stopped ffmpeg for r3-tone1000, exit status 255
+2026-12-27T18:49:52Z start r3-tone1100 (tone-1100-1650.wav)
+2026-12-27T18:50:01Z captured r3-tone1100
+2026-12-27T18:50:04Z serial r3-tone1100 exit status 1
+2026-12-27T18:50:05Z stopped ffmpeg for r3-tone1100, exit status 255

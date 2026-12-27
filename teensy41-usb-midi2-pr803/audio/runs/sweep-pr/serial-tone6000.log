@@ -1,0 +1,8 @@
+AUD t=334301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=343 rxR_blocks=343 rxL_peak=0.5000 rxL_rms=0.3530 rxL_hz=6049.0 rxR_peak=0.4997 rxR_rms=0.3530 rxR_hz=1501.6 underruns=1 overruns=10 usb_vol=0.498 mem_max=54
+AUD t=335301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3535 rxL_hz=6048.9 rxR_peak=0.4997 rxR_rms=0.3536 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.498 mem_max=54
+AUD t=336301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3536 rxL_hz=6048.5 rxR_peak=0.4997 rxR_rms=0.3535 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.498 mem_max=54
+AUD t=337301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3535 rxL_hz=6048.4 rxR_peak=0.4997 rxR_rms=0.3536 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.498 mem_max=54
+AUDID env=midi2_audio_serial_audio core=de46013b built="Dec 27 2026 18:47:31" fs=44100 txL_hz=440 txR_hz=880 tx_amp=0.50
+AUD t=338301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3536 rxL_hz=6048.6 rxR_peak=0.4997 rxR_rms=0.3536 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.498 mem_max=54
+AUD t=339301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3536 rxL_hz=6049.0 rxR_peak=0.4997 rxR_rms=0.3535 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.498 mem_max=54
+AUD t=340301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3535 rxL_hz=6049.0 rxR_peak=0.4997 rxR_rms=0.3536 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.498 mem_max=54

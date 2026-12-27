@@ -1,0 +1,39 @@
+capture scope-zeros.csv channel CH2 rate 1000000 Hz, 1048576 samples
+skipped 1000; 2 segment(s) of 0.5 s; 47576 samples ignored at the end; averaged by 10 to 100000 Hz
+mode: absent
+carrier alias lines in the band: 3144 Hz (harmonic 17), 6288 Hz (harmonic 34), 9432 Hz (harmonic 51), 12576 Hz (harmonic 68), 15720 Hz (harmonic 85)
+amplitudes corrected for the 10-sample average: x 1.0000 at 100 Hz
+segment 1
+  low=0.1471 high=0.5196 swing=0.3725 duty=0.487 (indicative) min=-0.0294 max=0.6961
+  carrier 352756 Hz amplitude 0.23203 (0.62 of swing)
+  strongest line 3146 Hz amplitude 0.00660; share at 100 Hz 0.000
+  at 100 Hz: amplitude 0.00008 depth 0.0002
+  at 150 Hz: amplitude 0.00006 depth 0.0002
+  at 300 Hz: amplitude 0.00009 depth 0.0002
+  at 450 Hz: amplitude 0.00004 depth 0.0001
+  at 1000 Hz: amplitude 0.00003 depth 0.0001
+  at 1500 Hz: amplitude 0.00005 depth 0.0001
+  at 3000 Hz: amplitude 0.00004 depth 0.0001
+  at 4500 Hz: amplitude 0.00001 depth 0.0000
+  at 6000 Hz: amplitude 0.00004 depth 0.0001
+  at 9000 Hz: amplitude 0.00004 depth 0.0001
+  at 10000 Hz: amplitude 0.00003 depth 0.0001
+  at 15000 Hz: amplitude 0.00004 depth 0.0001
+segment 2
+  low=0.1471 high=0.5196 swing=0.3725 duty=0.488 (indicative) min=-0.0294 max=0.6961
+  carrier 352756 Hz amplitude 0.23229 (0.62 of swing)
+  strongest line 3146 Hz amplitude 0.00660; share at 100 Hz 0.000
+  at 100 Hz: amplitude 0.00008 depth 0.0002
+  at 150 Hz: amplitude 0.00006 depth 0.0002
+  at 300 Hz: amplitude 0.00005 depth 0.0001
+  at 450 Hz: amplitude 0.00003 depth 0.0001
+  at 1000 Hz: amplitude 0.00004 depth 0.0001
+  at 1500 Hz: amplitude 0.00004 depth 0.0001
+  at 3000 Hz: amplitude 0.00003 depth 0.0001
+  at 4500 Hz: amplitude 0.00004 depth 0.0001
+  at 6000 Hz: amplitude 0.00004 depth 0.0001
+  at 9000 Hz: amplitude 0.00004 depth 0.0001
+  at 10000 Hz: amplitude 0.00006 depth 0.0002
+  at 15000 Hz: amplitude 0.00005 depth 0.0001
+tone absent: PASS
+status 0

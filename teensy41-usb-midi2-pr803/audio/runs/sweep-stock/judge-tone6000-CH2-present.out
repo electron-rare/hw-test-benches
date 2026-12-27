@@ -1,0 +1,19 @@
+capture scope-tone6000.csv channel CH2 rate 1000000 Hz, 1048576 samples
+skipped 1000; 2 segment(s) of 0.5 s; 47576 samples ignored at the end; averaged by 10 to 100000 Hz
+mode: tone expected
+carrier alias lines in the band: 3144 Hz (harmonic 17), 6288 Hz (harmonic 34), 9432 Hz (harmonic 51), 12576 Hz (harmonic 68), 15720 Hz (harmonic 85)
+amplitudes corrected for the 10-sample average: x 1.0133 at 9000 Hz
+segment 1
+  low=0.1471 high=0.5196 swing=0.3725 duty=0.487 (indicative) min=-0.0490 max=0.6961
+  carrier 352756 Hz amplitude 0.17171 (0.46 of swing)
+  strongest line 8999 Hz amplitude 0.08785; share at 9000 Hz 0.958
+  at 9000 Hz: amplitude 0.08785 depth 0.2358
+  at 6000 Hz: amplitude 0.00009 depth 0.0002
+segment 2
+  low=0.1471 high=0.5196 swing=0.3725 duty=0.487 (indicative) min=-0.0294 max=0.6961
+  carrier 352756 Hz amplitude 0.17161 (0.46 of swing)
+  strongest line 8999 Hz amplitude 0.08812; share at 9000 Hz 0.958
+  at 9000 Hz: amplitude 0.08812 depth 0.2365
+  at 6000 Hz: amplitude 0.00016 depth 0.0004
+tone on the pin: PASS
+status 0

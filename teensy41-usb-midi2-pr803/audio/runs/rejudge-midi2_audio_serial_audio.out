@@ -1,0 +1,66 @@
+file duration=9.582 s channels=2 rate=44100 mtime=1798393942 (2026-12-27 18:52:22) freshness NOT checked
+tx left  windows=86 rms=0.3530..0.3540 hz=439.9..444.0 purity_min=0.96119
+tx right windows=86 rms=0.3529..0.3539 hz=880.0..888.3 purity_min=0.85369
+board -> host transport: PASS
+board -> host continuity: FLAGGED 60 window results of 172 below 0.999
+  left at 0.69 s purity=0.97936 hz=441.7
+  left at 0.78 s purity=0.96119 hz=444.0
+  left at 0.87 s purity=0.99852 hz=440.1
+  left at 1.06 s purity=0.99118 hz=440.7
+  left at 1.15 s purity=0.98914 hz=441.0
+  left at 1.24 s purity=0.99204 hz=440.8
+  left at 1.34 s purity=0.99126 hz=440.9
+  left at 1.43 s purity=0.97162 hz=442.4
+  left at 1.99 s purity=0.98548 hz=441.5
+  left at 2.08 s purity=0.99601 hz=440.3
+  left at 2.17 s purity=0.98655 hz=441.1
+  left at 3.10 s purity=0.98710 hz=441.1
+  left at 3.84 s purity=0.98359 hz=441.5
+  left at 3.94 s purity=0.98258 hz=441.6
+  left at 4.31 s purity=0.99108 hz=440.7
+  left at 4.40 s purity=0.99849 hz=440.1
+  left at 5.70 s purity=0.98655 hz=441.1
+  left at 5.98 s purity=0.99491 hz=440.5
+  left at 6.07 s purity=0.98377 hz=442.0
+  left at 6.17 s purity=0.98373 hz=441.4
+  left at 6.26 s purity=0.98348 hz=441.5
+  left at 7.09 s purity=0.98654 hz=441.1
+  left at 7.37 s purity=0.97732 hz=441.9
+  left at 7.47 s purity=0.99596 hz=440.3
+  left at 8.02 s purity=0.99113 hz=440.7
+  left at 8.12 s purity=0.99851 hz=440.1
+  left at 8.30 s purity=0.98373 hz=441.4
+  left at 8.31 s purity=0.98738 hz=441.1
+  right at 0.69 s purity=0.92674 hz=883.2
+  right at 0.78 s purity=0.85369 hz=888.3
+  right at 0.87 s purity=0.99457 hz=880.3
+  right at 1.06 s purity=0.96770 hz=881.5
+  right at 1.15 s purity=0.95861 hz=881.9
+  right at 1.24 s purity=0.96841 hz=881.4
+  right at 1.34 s purity=0.96594 hz=881.5
+  right at 1.43 s purity=0.89676 hz=884.7
+  right at 1.99 s purity=0.94332 hz=882.8
+  right at 2.08 s purity=0.98491 hz=880.7
+  right at 2.17 s purity=0.95158 hz=882.3
+  right at 2.26 s purity=0.99870 hz=880.1
+  right at 3.01 s purity=0.99835 hz=880.1
+  right at 3.10 s purity=0.95320 hz=882.2
+  right at 3.84 s purity=0.94047 hz=882.9
+  right at 3.94 s purity=0.93698 hz=883.1
+  right at 4.31 s purity=0.96762 hz=881.5
+  right at 4.40 s purity=0.99463 hz=880.3
+  right at 5.70 s purity=0.95159 hz=882.3
+  right at 5.79 s purity=0.99870 hz=880.1
+  right at 5.98 s purity=0.97818 hz=880.6
+  right at 6.07 s purity=0.92138 hz=881.6
+  right at 6.17 s purity=0.94142 hz=882.8
+  right at 6.26 s purity=0.94004 hz=882.9
+  right at 7.09 s purity=0.95117 hz=882.3
+  right at 7.19 s purity=0.99869 hz=880.1
+  right at 7.37 s purity=0.91683 hz=883.6
+  right at 7.47 s purity=0.98499 hz=880.7
+  right at 8.02 s purity=0.96771 hz=881.5
+  right at 8.12 s purity=0.99461 hz=880.3
+  right at 8.30 s purity=0.94167 hz=882.9
+  right at 8.31 s purity=0.95448 hz=882.1
+status 3

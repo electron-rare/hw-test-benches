@@ -1,0 +1,6 @@
+# link type 220; 52 packets; first packet at 1798399311.275789 s; last packet at 1798399330.429933 s (+19154.144 ms)
+# Teensy addresses: 1:2
+# other address 1:1: 3 control requests (not listed)
+#0    +       0.000 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                dev=1:2 status=0 data=12010002ef020140c0168904300201020301
+#1    +       0.075 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 dev=1:2 status=0 data=0902bd00030100c032
+#2    +       0.124 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               dev=1:2 status=0 data=0902bd00030100c032080b000202020100090400000102020100052400100105240101010424020605240600010705820310000509040100020a000000070503

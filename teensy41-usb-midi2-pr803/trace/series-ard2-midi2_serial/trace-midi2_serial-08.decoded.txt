@@ -1,0 +1,1749 @@
+pass used: source @2, pass 3, 1287 records, because it is the latest complete pass with the most records (6 complete, 0 incomplete; totals of the complete ones: [1287])
+#0     +       0.000 ms  -- bus reset                                                                               alt=0 config=0
+#1     +      41.162 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=0
+#2     +      43.880 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=0
+#3     +      43.962 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=0
+#4     +      44.022 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=0
+#5     +      44.119 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=0
+#6     +      44.175 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=0
+#7     +      44.268 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=0
+#8     +      44.344 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=0
+#9     +      44.442 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=0
+#10    +      44.503 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=0
+#11    +      46.589 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=0
+#12    +     288.676 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#13    +   12578.025 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#14    +   12578.089 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#15    +   12657.753 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#16    +   12657.874 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#17    +   12657.925 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#18    +   12658.040 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#19    +   16226.711 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#20    +   16226.808 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#21    +   19383.688 ms  -- software detach                                                                         alt=1 config=1
+#22    +   20383.688 ms  -- software attach                                                                         alt=0 config=1
+#23    +   20735.877 ms  -- bus reset                                                                               alt=0 config=1
+#24    +   20775.497 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#25    +   20778.278 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#26    +   20778.437 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#27    +   20778.517 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#28    +   20778.622 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#29    +   20778.693 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#30    +   20778.799 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#31    +   20778.869 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#32    +   20778.981 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#33    +   20779.045 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#34    +   20783.199 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#35    +   21009.958 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#36    +   35807.077 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#37    +   35807.140 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#38    +   35874.084 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#39    +   35874.221 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#40    +   35874.277 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#41    +   35874.396 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#42    +   39434.217 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#43    +   39434.290 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#44    +   42591.882 ms  -- software detach                                                                         alt=1 config=1
+#45    +   43591.882 ms  -- software attach                                                                         alt=1 config=1
+#46    +   43775.496 ms  -- bus reset                                                                               alt=1 config=1
+#47    +   43816.042 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#48    +   43818.692 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#49    +   43818.766 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#50    +   43818.822 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#51    +   43818.917 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#52    +   43818.984 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#53    +   43819.070 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#54    +   43819.148 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#55    +   43819.237 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#56    +   43819.301 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#57    +   43821.195 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#58    +   43826.203 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#59    +   43826.360 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#60    +   43826.409 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#61    +   43826.561 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#62    +   44061.180 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#63    +   44876.080 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#64    +   57521.842 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#65    +   57521.914 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#66    +   57584.442 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#67    +   57584.620 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#68    +   57584.683 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#69    +   57584.807 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#70    +   61149.315 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#71    +   61149.415 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#72    +   64309.827 ms  -- software detach                                                                         alt=1 config=1
+#73    +   65309.827 ms  -- software attach                                                                         alt=0 config=1
+#74    +   65536.406 ms  -- bus reset                                                                               alt=0 config=1
+#75    +   65576.992 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#76    +   65579.709 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#77    +   65579.865 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#78    +   65579.946 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#79    +   65580.055 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#80    +   65580.137 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#81    +   65580.238 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#82    +   65580.321 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#83    +   65580.420 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#84    +   65580.487 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#85    +   65584.426 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#86    +   65590.027 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#87    +   65590.186 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#88    +   65590.244 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#89    +   65590.361 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#90    +   65806.558 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#91    +   66594.304 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#92    +   79241.921 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#93    +   79242.025 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#94    +   79305.304 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#95    +   79305.449 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#96    +   79305.501 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#97    +   79305.629 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#98    +   82864.838 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#99    +   82864.935 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#100   +   86024.651 ms  -- software detach                                                                         alt=1 config=1
+#101   +   87024.651 ms  -- software attach                                                                         alt=1 config=1
+#102   +   87296.657 ms  -- bus reset                                                                               alt=1 config=1
+#103   +   87337.896 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#104   +   87340.695 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#105   +   87340.847 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#106   +   87340.916 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#107   +   87341.070 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#108   +   87341.137 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#109   +   87341.272 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#110   +   87341.349 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#111   +   87341.471 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#112   +   87341.542 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#113   +   87344.867 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#114   +   87354.562 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#115   +   87355.040 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#116   +   87355.134 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#117   +   87355.315 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#118   +   87569.714 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#119   +   88305.357 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#120   +  100962.603 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#121   +  100962.675 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#122   +  101027.955 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#123   +  101028.069 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#124   +  101028.148 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#125   +  101028.250 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#126   +  104589.713 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#127   +  104589.787 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#128   +  107747.337 ms  -- software detach                                                                         alt=1 config=1
+#129   +  108747.337 ms  -- software attach                                                                         alt=0 config=1
+#130   +  109056.500 ms  -- bus reset                                                                               alt=0 config=1
+#131   +  109096.963 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#132   +  109099.625 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#133   +  109099.711 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#134   +  109099.756 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#135   +  109099.870 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#136   +  109099.914 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#137   +  109100.012 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#138   +  109100.087 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#139   +  109100.172 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#140   +  109100.245 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#141   +  109102.755 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#142   +  109323.485 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#143   +  124120.121 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#144   +  124120.212 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#145   +  124182.114 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#146   +  124182.304 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#147   +  124182.359 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#148   +  124182.495 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#149   +  128102.066 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#150   +  128102.237 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#151   +  131265.090 ms  -- software detach                                                                         alt=1 config=1
+#152   +  132265.090 ms  -- software attach                                                                         alt=1 config=1
+#153   +  132608.815 ms  -- bus reset                                                                               alt=1 config=1
+#154   +  132650.044 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#155   +  132652.796 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#156   +  132652.930 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#157   +  132653.002 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#158   +  132653.115 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#159   +  132653.184 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#160   +  132653.291 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#161   +  132653.360 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#162   +  132653.474 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#163   +  132653.544 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#164   +  132657.455 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#165   +  132666.981 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#166   +  132667.251 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#167   +  132667.325 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#168   +  132667.467 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#169   +  132884.131 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#170   +  133188.793 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#171   +  146193.791 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#172   +  146193.896 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#173   +  146257.924 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#174   +  146258.081 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#175   +  146258.133 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#176   +  146258.267 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#177   +  210095.600 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#178   +  210095.674 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#179   +  213166.203 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#180   +  213166.273 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#181   +  216331.003 ms  -- software detach                                                                         alt=1 config=1
+#182   +  217331.003 ms  -- software attach                                                                         alt=0 config=1
+#183   +  217601.050 ms  -- bus reset                                                                               alt=0 config=1
+#184   +  217641.845 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#185   +  217644.581 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#186   +  217644.659 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#187   +  217644.702 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#188   +  217644.812 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#189   +  217644.878 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#190   +  217644.969 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#191   +  217645.042 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#192   +  217645.130 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#193   +  217645.201 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#194   +  217647.426 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#195   +  217872.081 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#196   +  232690.247 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#197   +  232690.346 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#198   +  232762.342 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#199   +  232762.561 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#200   +  232762.613 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#201   +  232762.763 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#202   +  236341.453 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#203   +  236341.527 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#204   +  239513.449 ms  -- software detach                                                                         alt=1 config=1
+#205   +  240513.449 ms  -- software attach                                                                         alt=1 config=1
+#206   +  240641.142 ms  -- bus reset                                                                               alt=1 config=1
+#207   +  240682.290 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#208   +  240685.007 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#209   +  240685.160 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#210   +  240685.235 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#211   +  240685.344 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#212   +  240685.449 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#213   +  240685.579 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#214   +  240685.705 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#215   +  240685.862 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#216   +  240685.976 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#217   +  240688.236 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#218   +  240695.361 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#219   +  240695.555 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#220   +  240695.643 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#221   +  240695.752 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#222   +  240908.255 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#223   +  241790.922 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#224   +  254464.404 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#225   +  254464.506 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#226   +  254535.377 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#227   +  254535.588 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#228   +  254535.639 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#229   +  254535.774 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#230   +  258108.308 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#231   +  258108.381 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#232   +  261278.255 ms  -- software detach                                                                         alt=1 config=1
+#233   +  262278.255 ms  -- software attach                                                                         alt=0 config=1
+#234   +  262401.227 ms  -- bus reset                                                                               alt=0 config=1
+#235   +  262442.524 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#236   +  262445.300 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#237   +  262445.391 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#238   +  262445.478 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#239   +  262445.590 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#240   +  262445.667 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#241   +  262445.776 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#242   +  262445.843 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#243   +  262445.967 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#244   +  262446.041 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#245   +  262450.000 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#246   +  262460.750 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#247   +  262461.024 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#248   +  262461.498 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#249   +  262461.664 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#250   +  262684.455 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#251   +  263539.560 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#252   +  276219.481 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#253   +  276219.585 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#254   +  276286.170 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#255   +  276286.346 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#256   +  276286.407 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#257   +  276286.540 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#258   +  279852.187 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#259   +  279852.306 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#260   +  283012.461 ms  -- software detach                                                                         alt=1 config=1
+#261   +  284012.461 ms  -- software attach                                                                         alt=1 config=1
+#262   +  284161.501 ms  -- bus reset                                                                               alt=1 config=1
+#263   +  284201.365 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#264   +  284204.335 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#265   +  284204.499 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#266   +  284204.575 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#267   +  284204.717 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#268   +  284204.797 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#269   +  284204.927 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#270   +  284205.012 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#271   +  284205.157 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#272   +  284205.236 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#273   +  284210.001 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#274   +  284441.312 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#275   +  299254.401 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#276   +  299254.525 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#277   +  299323.616 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#278   +  299323.829 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#279   +  299323.900 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#280   +  299324.049 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#281   +  302889.286 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#282   +  302889.403 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#283   +  306049.325 ms  -- software detach                                                                         alt=1 config=1
+#284   +  307049.325 ms  -- software attach                                                                         alt=0 config=1
+#285   +  307201.626 ms  -- bus reset                                                                               alt=0 config=1
+#286   +  307243.008 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#287   +  307245.951 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#288   +  307246.142 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#289   +  307246.221 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#290   +  307246.346 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#291   +  307246.423 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#292   +  307246.539 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#293   +  307246.622 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#294   +  307246.741 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#295   +  307246.819 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#296   +  307251.658 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#297   +  307264.314 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#298   +  307264.661 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#299   +  307264.774 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#300   +  307264.971 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#301   +  307489.536 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#302   +  308323.601 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#303   +  320984.312 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#304   +  320984.406 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#305   +  321053.271 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#306   +  321053.405 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#307   +  321053.509 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#308   +  321053.618 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#309   +  324640.545 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#310   +  324640.644 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#311   +  327807.993 ms  -- software detach                                                                         alt=1 config=1
+#312   +  328807.993 ms  -- software attach                                                                         alt=1 config=1
+#313   +  328961.440 ms  -- bus reset                                                                               alt=1 config=1
+#314   +  329002.638 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#315   +  329005.394 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#316   +  329005.521 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#317   +  329005.591 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#318   +  329005.701 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#319   +  329005.774 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#320   +  329005.883 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#321   +  329005.953 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#322   +  329006.118 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#323   +  329006.193 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#324   +  329010.190 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#325   +  329018.976 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#326   +  329019.501 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#327   +  329019.563 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#328   +  329019.695 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#329   +  329235.875 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#330   +  329851.498 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#331   +  342764.518 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#332   +  342764.626 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#333   +  342831.774 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#334   +  342831.924 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#335   +  342831.978 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#336   +  342832.091 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#337   +  406722.817 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#338   +  406722.931 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#339   +  409781.034 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#340   +  409781.140 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#341   +  412939.897 ms  -- software detach                                                                         alt=1 config=1
+#342   +  413939.897 ms  -- software attach                                                                         alt=0 config=1
+#343   +  414209.614 ms  -- bus reset                                                                               alt=0 config=1
+#344   +  414250.960 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#345   +  414253.939 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#346   +  414254.104 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#347   +  414254.179 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#348   +  414254.324 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#349   +  414254.398 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#350   +  414254.524 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#351   +  414254.600 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#352   +  414254.748 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#353   +  414254.824 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#354   +  414258.598 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#355   +  414485.360 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#356   +  429283.213 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#357   +  429283.320 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#358   +  429349.385 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#359   +  429349.595 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#360   +  429349.657 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#361   +  429349.794 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#362   +  432908.511 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#363   +  432908.604 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#364   +  436066.904 ms  -- software detach                                                                         alt=1 config=1
+#365   +  437066.904 ms  -- software attach                                                                         alt=1 config=1
+#366   +  437250.059 ms  -- bus reset                                                                               alt=1 config=1
+#367   +  437290.754 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#368   +  437293.504 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#369   +  437293.630 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#370   +  437293.710 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#371   +  437293.812 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#372   +  437293.882 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#373   +  437293.995 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#374   +  437294.070 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#375   +  437294.181 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#376   +  437294.254 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#377   +  437298.134 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#378   +  437308.310 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#379   +  437308.659 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#380   +  437308.741 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#381   +  437308.895 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#382   +  437530.992 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#383   +  438356.970 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#384   +  451000.884 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#385   +  451000.986 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#386   +  451060.944 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#387   +  451061.137 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#388   +  451061.191 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#389   +  451061.316 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#390   +  454630.131 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#391   +  454630.248 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#392   +  457791.059 ms  -- software detach                                                                         alt=1 config=1
+#393   +  458791.059 ms  -- software attach                                                                         alt=0 config=1
+#394   +  459008.983 ms  -- bus reset                                                                               alt=0 config=1
+#395   +  459050.166 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#396   +  459052.936 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#397   +  459053.076 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#398   +  459053.149 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#399   +  459053.258 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#400   +  459053.326 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#401   +  459053.435 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#402   +  459053.504 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#403   +  459053.619 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#404   +  459053.686 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#405   +  459056.461 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#406   +  459281.132 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#407   +  474087.510 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#408   +  474087.567 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#409   +  474152.932 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#410   +  474153.112 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#411   +  474153.160 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#412   +  474153.308 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#413   +  477731.561 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#414   +  477731.626 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#415   +  480897.230 ms  -- software detach                                                                         alt=1 config=1
+#416   +  481897.230 ms  -- software attach                                                                         alt=1 config=1
+#417   +  482049.009 ms  -- bus reset                                                                               alt=1 config=1
+#418   +  482089.387 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#419   +  482092.024 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#420   +  482092.115 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#421   +  482092.170 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#422   +  482092.272 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#423   +  482092.329 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#424   +  482092.428 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#425   +  482092.500 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#426   +  482092.653 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#427   +  482092.711 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#428   +  482094.929 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#429   +  482103.509 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#430   +  482103.646 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#431   +  482103.695 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#432   +  482103.822 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#433   +  482319.100 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#434   +  483147.196 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#435   +  495848.769 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#436   +  495848.839 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#437   +  495927.331 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#438   +  495927.532 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#439   +  495927.599 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#440   +  495928.205 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#441   +  499515.139 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#442   +  499515.247 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#443   +  502689.002 ms  -- software detach                                                                         alt=1 config=1
+#444   +  503689.002 ms  -- software attach                                                                         alt=0 config=1
+#445   +  503810.195 ms  -- bus reset                                                                               alt=0 config=1
+#446   +  503851.325 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#447   +  503853.957 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#448   +  503854.023 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#449   +  503854.078 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#450   +  503854.206 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#451   +  503854.240 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#452   +  503854.352 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#453   +  503854.428 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#454   +  503854.533 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#455   +  503854.571 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#456   +  503855.659 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#457   +  503863.101 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#458   +  503863.249 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#459   +  503863.302 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#460   +  503863.424 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#461   +  504078.235 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#462   +  504918.383 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#463   +  517634.640 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#464   +  517634.693 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#465   +  517706.866 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#466   +  517707.006 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#467   +  517707.052 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#468   +  517707.321 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#469   +  521283.081 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#470   +  521283.124 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#471   +  524448.843 ms  -- software detach                                                                         alt=1 config=1
+#472   +  525448.843 ms  -- software attach                                                                         alt=1 config=1
+#473   +  525570.489 ms  -- bus reset                                                                               alt=1 config=1
+#474   +  525611.695 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#475   +  525614.283 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#476   +  525614.342 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#477   +  525614.427 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#478   +  525614.502 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#479   +  525614.593 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#480   +  525614.660 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#481   +  525614.737 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#482   +  525614.830 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#483   +  525614.906 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#484   +  525616.128 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#485   +  525623.088 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#486   +  525623.244 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#487   +  525623.309 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#488   +  525623.430 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#489   +  525838.631 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#490   +  526712.792 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#491   +  539390.369 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#492   +  539390.458 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#493   +  539463.013 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#494   +  539463.215 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#495   +  539463.265 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#496   +  539463.546 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#497   +  603391.246 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#498   +  603391.355 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#499   +  606456.593 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#500   +  606456.697 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#501   +  609621.735 ms  -- software detach                                                                         alt=1 config=1
+#502   +  610621.735 ms  -- software attach                                                                         alt=0 config=1
+#503   +  610818.253 ms  -- bus reset                                                                               alt=0 config=1
+#504   +  610859.424 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#505   +  610862.208 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#506   +  610862.352 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#507   +  610862.424 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#508   +  610862.533 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#509   +  610862.602 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#510   +  610862.713 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#511   +  610862.787 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#512   +  610862.906 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#513   +  610862.976 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#514   +  610866.050 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#515   +  610875.759 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#516   +  610875.920 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#517   +  610876.009 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#518   +  610876.170 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#519   +  611088.726 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#520   +  611713.993 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#521   +  624569.986 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#522   +  624570.042 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#523   +  624633.974 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#524   +  624634.155 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#525   +  624634.216 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#526   +  624634.495 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#527   +  628200.890 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#528   +  628200.947 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#529   +  631391.714 ms  -- software detach                                                                         alt=1 config=1
+#530   +  632391.714 ms  -- software attach                                                                         alt=1 config=1
+#531   +  632578.371 ms  -- bus reset                                                                               alt=1 config=1
+#532   +  632619.484 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#533   +  632622.265 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#534   +  632622.379 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#535   +  632622.450 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#536   +  632622.553 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#537   +  632622.603 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#538   +  632622.702 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#539   +  632622.758 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#540   +  632622.855 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#541   +  632622.920 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#542   +  632624.897 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#543   +  632632.519 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#544   +  632632.754 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#545   +  632632.821 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#546   +  632633.014 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#547   +  632850.766 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#548   +  633636.109 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#549   +  646324.738 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#550   +  646324.797 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#551   +  646399.381 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#552   +  646399.511 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#553   +  646399.576 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#554   +  646399.686 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#555   +  649966.101 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#556   +  649966.177 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#557   +  653128.583 ms  -- software detach                                                                         alt=1 config=1
+#558   +  654128.583 ms  -- software attach                                                                         alt=0 config=1
+#559   +  654338.646 ms  -- bus reset                                                                               alt=0 config=1
+#560   +  654379.787 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#561   +  654382.557 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#562   +  654382.693 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#563   +  654382.762 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#564   +  654382.881 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#565   +  654382.950 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#566   +  654383.062 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#567   +  654383.140 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#568   +  654383.290 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#569   +  654383.358 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#570   +  654387.256 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#571   +  654612.918 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#572   +  669423.294 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#573   +  669423.362 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#574   +  669524.949 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#575   +  669525.171 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#576   +  669525.265 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#577   +  669525.519 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#578   +  673101.950 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#579   +  673102.028 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#580   +  676264.662 ms  -- software detach                                                                         alt=1 config=1
+#581   +  677264.662 ms  -- software attach                                                                         alt=1 config=1
+#582   +  677378.528 ms  -- bus reset                                                                               alt=1 config=1
+#583   +  677419.685 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#584   +  677422.306 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#585   +  677422.402 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#586   +  677422.454 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#587   +  677422.556 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#588   +  677422.624 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#589   +  677422.723 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#590   +  677422.794 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#591   +  677422.931 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#592   +  677422.999 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#593   +  677426.354 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#594   +  677677.520 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#595   +  692705.334 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#596   +  692705.438 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#597   +  692774.883 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#598   +  692775.063 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#599   +  692775.118 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#600   +  692775.259 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#601   +  696338.472 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#602   +  696338.585 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#603   +  699494.311 ms  -- software detach                                                                         alt=1 config=1
+#604   +  700494.311 ms  -- software attach                                                                         alt=0 config=1
+#605   +  700673.879 ms  -- bus reset                                                                               alt=0 config=1
+#606   +  700715.127 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#607   +  700717.853 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#608   +  700718.038 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#609   +  700718.147 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#610   +  700718.276 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#611   +  700718.354 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#612   +  700718.465 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#613   +  700718.534 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#614   +  700718.671 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#615   +  700718.759 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#616   +  700723.203 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#617   +  700736.409 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#618   +  700736.679 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#619   +  700736.748 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#620   +  700736.900 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#621   +  700952.026 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#622   +  701782.155 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#623   +  714426.020 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#624   +  714426.113 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#625   +  714490.487 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#626   +  714490.621 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#627   +  714490.705 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#628   +  714490.818 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#629   +  718049.591 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#630   +  718049.659 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#631   +  721208.392 ms  -- software detach                                                                         alt=1 config=1
+#632   +  722208.392 ms  -- software attach                                                                         alt=1 config=1
+#633   +  722434.676 ms  -- bus reset                                                                               alt=1 config=1
+#634   +  722475.762 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#635   +  722478.336 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#636   +  722478.409 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#637   +  722478.458 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#638   +  722478.556 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#639   +  722478.619 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#640   +  722478.713 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#641   +  722478.783 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#642   +  722478.878 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#643   +  722478.945 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#644   +  722480.701 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#645   +  722488.213 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#646   +  722488.362 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#647   +  722488.416 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#648   +  722488.545 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#649   +  722703.369 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#650   +  723498.215 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#651   +  736138.884 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#652   +  736138.986 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#653   +  736202.764 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#654   +  736202.903 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#655   +  736202.954 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#656   +  736203.071 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#657   +  800112.368 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#658   +  800112.439 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#659   +  803178.403 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#660   +  803178.500 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#661   +  806340.702 ms  -- software detach                                                                         alt=1 config=1
+#662   +  807340.702 ms  -- software attach                                                                         alt=0 config=1
+#663   +  807683.327 ms  -- bus reset                                                                               alt=0 config=1
+#664   +  807723.795 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#665   +  807726.720 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#666   +  807726.891 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#667   +  807726.946 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#668   +  807727.043 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#669   +  807727.101 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#670   +  807727.218 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#671   +  807727.285 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#672   +  807727.393 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#673   +  807727.456 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#674   +  807729.890 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#675   +  807960.599 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#676   +  822769.362 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#677   +  822769.445 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#678   +  822839.583 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#679   +  822839.708 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#680   +  822839.757 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#681   +  822839.870 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#682   +  826412.806 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#683   +  826412.872 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#684   +  829574.937 ms  -- software detach                                                                         alt=1 config=1
+#685   +  830574.937 ms  -- software attach                                                                         alt=1 config=1
+#686   +  830722.270 ms  -- bus reset                                                                               alt=1 config=1
+#687   +  830762.083 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#688   +  830764.663 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#689   +  830764.819 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#690   +  830764.906 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#691   +  830765.024 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#692   +  830765.096 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#693   +  830765.202 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#694   +  830765.269 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#695   +  830765.386 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#696   +  830765.451 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#697   +  830768.688 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#698   +  831007.613 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#699   +  845817.029 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#700   +  845817.123 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#701   +  845886.299 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#702   +  845886.487 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#703   +  845886.541 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#704   +  845886.700 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#705   +  849449.197 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#706   +  849449.305 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#707   +  852607.910 ms  -- software detach                                                                         alt=1 config=1
+#708   +  853607.910 ms  -- software attach                                                                         alt=0 config=1
+#709   +  853762.652 ms  -- bus reset                                                                               alt=0 config=1
+#710   +  853802.475 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#711   +  853805.073 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#712   +  853805.158 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#713   +  853805.200 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#714   +  853805.297 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#715   +  853805.363 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#716   +  853805.460 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#717   +  853805.526 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#718   +  853805.622 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#719   +  853805.689 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#720   +  853807.872 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#721   +  853818.505 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#722   +  853818.690 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#723   +  853818.744 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#724   +  853818.880 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#725   +  854034.289 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#726   +  854652.786 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#727   +  867540.503 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#728   +  867540.600 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#729   +  867603.341 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#730   +  867603.538 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#731   +  867603.611 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#732   +  867603.766 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#733   +  871193.792 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#734   +  871193.890 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#735   +  874353.635 ms  -- software detach                                                                         alt=1 config=1
+#736   +  875353.635 ms  -- software attach                                                                         alt=1 config=1
+#737   +  875523.640 ms  -- bus reset                                                                               alt=1 config=1
+#738   +  875564.985 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#739   +  875567.902 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#740   +  875568.073 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#741   +  875568.152 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#742   +  875568.283 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#743   +  875568.360 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#744   +  875568.482 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#745   +  875568.592 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#746   +  875568.715 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#747   +  875568.785 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#748   +  875573.733 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#749   +  875809.795 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#750   +  890591.092 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#751   +  890591.156 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#752   +  890650.485 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#753   +  890650.700 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#754   +  890650.752 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#755   +  890650.876 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#756   +  894213.060 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#757   +  894213.159 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#758   +  897373.227 ms  -- software detach                                                                         alt=1 config=1
+#759   +  898373.227 ms  -- software attach                                                                         alt=0 config=1
+#760   +  898562.629 ms  -- bus reset                                                                               alt=0 config=1
+#761   +  898603.807 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#762   +  898606.529 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#763   +  898606.658 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#764   +  898606.727 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#765   +  898606.837 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#766   +  898606.926 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#767   +  898607.038 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#768   +  898607.108 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#769   +  898607.233 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#770   +  898607.302 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#771   +  898610.089 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#772   +  898621.390 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#773   +  898621.785 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#774   +  898621.862 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#775   +  898622.056 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#776   +  898836.588 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#777   +  899660.668 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#778   +  912304.606 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#779   +  912304.707 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#780   +  912366.604 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#781   +  912366.774 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#782   +  912366.827 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#783   +  912366.937 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#784   +  915941.576 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#785   +  915941.682 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#786   +  919116.245 ms  -- software detach                                                                         alt=1 config=1
+#787   +  920116.245 ms  -- software attach                                                                         alt=1 config=1
+#788   +  920323.663 ms  -- bus reset                                                                               alt=1 config=1
+#789   +  920364.778 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#790   +  920367.539 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#791   +  920367.667 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#792   +  920367.738 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#793   +  920367.883 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#794   +  920367.951 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#795   +  920368.067 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#796   +  920368.136 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#797   +  920368.248 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#798   +  920368.319 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#799   +  920370.487 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#800   +  920381.652 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#801   +  920381.964 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#802   +  920382.041 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#803   +  920382.205 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#804   +  920599.289 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#805   +  921376.337 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#806   +  934066.057 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#807   +  934066.170 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#808   +  934132.001 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#809   +  934132.135 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#810   +  934132.209 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#811   +  934132.328 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#812   +  998040.538 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#813   +  998040.635 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#814   + 1001121.288 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#815   + 1001121.397 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#816   + 1004290.528 ms  -- software detach                                                                         alt=1 config=1
+#817   + 1005290.528 ms  -- software attach                                                                         alt=0 config=1
+#818   + 1005570.991 ms  -- bus reset                                                                               alt=0 config=1
+#819   + 1005612.249 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#820   + 1005614.863 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#821   + 1005614.935 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#822   + 1005614.990 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#823   + 1005615.088 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#824   + 1005615.158 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#825   + 1005615.250 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#826   + 1005615.327 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#827   + 1005615.420 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#828   + 1005615.508 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#829   + 1005618.943 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#830   + 1005629.442 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#831   + 1005629.798 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#832   + 1005629.900 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#833   + 1005630.092 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#834   + 1005849.878 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#835   + 1006368.616 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#836   + 1019238.826 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#837   + 1019238.935 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#838   + 1019306.830 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#839   + 1019307.000 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#840   + 1019307.095 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#841   + 1019307.218 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#842   + 1022871.775 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#843   + 1022871.859 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#844   + 1026028.595 ms  -- software detach                                                                         alt=1 config=1
+#845   + 1027028.595 ms  -- software attach                                                                         alt=1 config=1
+#846   + 1027331.980 ms  -- bus reset                                                                               alt=1 config=1
+#847   + 1027373.299 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#848   + 1027376.052 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#849   + 1027376.207 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#850   + 1027376.283 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#851   + 1027376.395 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#852   + 1027376.466 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#853   + 1027376.582 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#854   + 1027376.676 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#855   + 1027376.781 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#856   + 1027376.863 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#857   + 1027379.407 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#858   + 1027390.143 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#859   + 1027390.400 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#860   + 1027390.484 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#861   + 1027390.628 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#862   + 1027604.917 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#863   + 1028315.570 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#864   + 1040967.408 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#865   + 1040967.511 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#866   + 1041036.335 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#867   + 1041036.482 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#868   + 1041036.575 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#869   + 1041036.709 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#870   + 1044600.306 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#871   + 1044600.401 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#872   + 1047758.387 ms  -- software detach                                                                         alt=1 config=1
+#873   + 1048758.387 ms  -- software attach                                                                         alt=0 config=1
+#874   + 1049091.678 ms  -- bus reset                                                                               alt=0 config=1
+#875   + 1049133.029 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#876   + 1049135.984 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#877   + 1049136.158 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#878   + 1049136.239 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#879   + 1049136.379 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#880   + 1049136.487 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#881   + 1049136.619 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#882   + 1049136.694 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#883   + 1049136.824 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#884   + 1049136.903 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#885   + 1049141.838 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#886   + 1049154.724 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#887   + 1049155.048 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#888   + 1049155.144 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#889   + 1049155.329 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#890   + 1049375.360 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#891   + 1050043.941 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#892   + 1062690.534 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#893   + 1062690.637 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#894   + 1062758.058 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#895   + 1062758.204 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#896   + 1062758.255 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#897   + 1062758.388 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#898   + 1066326.897 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#899   + 1066327.002 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#900   + 1069490.567 ms  -- software detach                                                                         alt=1 config=1
+#901   + 1070490.567 ms  -- software attach                                                                         alt=1 config=1
+#902   + 1070595.999 ms  -- bus reset                                                                               alt=1 config=1
+#903   + 1070636.315 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#904   + 1070639.086 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#905   + 1070639.217 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#906   + 1070639.288 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#907   + 1070639.403 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#908   + 1070639.473 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#909   + 1070639.589 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#910   + 1070639.658 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#911   + 1070639.774 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#912   + 1070639.844 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#913   + 1070642.840 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#914   + 1070868.229 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#915   + 1085935.503 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#916   + 1085935.634 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#917   + 1086009.556 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#918   + 1086009.747 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#919   + 1086009.860 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#920   + 1086010.024 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#921   + 1089573.882 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#922   + 1089573.956 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#923   + 1092733.819 ms  -- software detach                                                                         alt=1 config=1
+#924   + 1093733.819 ms  -- software attach                                                                         alt=0 config=1
+#925   + 1093892.039 ms  -- bus reset                                                                               alt=0 config=1
+#926   + 1093933.081 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#927   + 1093936.009 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#928   + 1093936.175 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#929   + 1093936.255 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#930   + 1093936.393 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#931   + 1093936.475 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#932   + 1093936.643 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#933   + 1093936.723 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#934   + 1093936.840 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#935   + 1093936.911 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#936   + 1093941.475 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#937   + 1094169.894 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#938   + 1108960.782 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#939   + 1108960.855 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#940   + 1109018.185 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#941   + 1109018.340 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#942   + 1109018.393 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#943   + 1109018.517 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#944   + 1112941.067 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#945   + 1112941.407 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#946   + 1116111.986 ms  -- software detach                                                                         alt=1 config=1
+#947   + 1117111.986 ms  -- software attach                                                                         alt=1 config=1
+#948   + 1117443.727 ms  -- bus reset                                                                               alt=1 config=1
+#949   + 1117484.895 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#950   + 1117487.707 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#951   + 1117487.855 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#952   + 1117487.931 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#953   + 1117488.045 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#954   + 1117488.115 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#955   + 1117488.226 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#956   + 1117488.294 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#957   + 1117488.410 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#958   + 1117488.477 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#959   + 1117492.529 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#960   + 1117718.803 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#961   + 1132517.862 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#962   + 1132517.971 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#963   + 1132582.503 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#964   + 1132582.659 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#965   + 1132582.712 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#966   + 1132582.835 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#967   + 1196566.234 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#968   + 1196566.329 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#969   + 1199626.251 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#970   + 1199626.350 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#971   + 1202783.491 ms  -- software detach                                                                         alt=1 config=1
+#972   + 1203783.491 ms  -- software attach                                                                         alt=0 config=1
+#973   + 1203972.343 ms  -- bus reset                                                                               alt=0 config=1
+#974   + 1204013.368 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#975   + 1204016.210 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#976   + 1204016.318 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#977   + 1204016.363 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#978   + 1204016.464 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#979   + 1204016.533 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#980   + 1204016.629 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#981   + 1204016.701 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#982   + 1204016.805 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#983   + 1204016.899 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#984   + 1204019.500 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#985   + 1204250.048 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#986   + 1219055.723 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#987   + 1219055.839 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#988   + 1219123.422 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#989   + 1219123.587 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#990   + 1219123.692 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#991   + 1219123.813 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#992   + 1222686.141 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#993   + 1222686.242 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#994   + 1225845.201 ms  -- software detach                                                                         alt=1 config=1
+#995   + 1226845.201 ms  -- software attach                                                                         alt=1 config=1
+#996   + 1227012.413 ms  -- bus reset                                                                               alt=1 config=1
+#997   + 1227053.744 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#998   + 1227056.652 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#999   + 1227056.795 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1000  + 1227056.869 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#1001  + 1227057.022 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1002  + 1227057.103 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#1003  + 1227057.217 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1004  + 1227057.296 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#1005  + 1227057.417 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#1006  + 1227057.494 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#1007  + 1227061.725 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1008  + 1227070.216 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1009  + 1227070.466 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1010  + 1227070.549 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1011  + 1227070.698 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1012  + 1227291.469 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1013  + 1228130.912 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1014  + 1240778.462 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1015  + 1240778.531 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1016  + 1240842.595 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1017  + 1240842.744 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1018  + 1240842.802 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1019  + 1240842.954 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1020  + 1244411.582 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1021  + 1244411.691 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1022  + 1247579.380 ms  -- software detach                                                                         alt=1 config=1
+#1023  + 1248579.380 ms  -- software attach                                                                         alt=0 config=1
+#1024  + 1248772.185 ms  -- bus reset                                                                               alt=0 config=1
+#1025  + 1248813.551 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1026  + 1248816.483 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#1027  + 1248816.659 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1028  + 1248816.740 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#1029  + 1248816.917 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1030  + 1248817.023 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#1031  + 1248817.142 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1032  + 1248817.221 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#1033  + 1248817.345 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#1034  + 1248817.426 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#1035  + 1248821.241 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1036  + 1248834.601 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1037  + 1248834.946 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1038  + 1248835.064 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1039  + 1248835.263 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1040  + 1249059.196 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1041  + 1249851.556 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1042  + 1262519.195 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1043  + 1262519.298 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1044  + 1262577.394 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1045  + 1262577.562 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1046  + 1262577.604 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1047  + 1262577.729 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1048  + 1266145.154 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1049  + 1266145.255 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1050  + 1269311.359 ms  -- software detach                                                                         alt=1 config=1
+#1051  + 1270311.359 ms  -- software attach                                                                         alt=1 config=1
+#1052  + 1270532.039 ms  -- bus reset                                                                               alt=1 config=1
+#1053  + 1270573.297 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1054  + 1270575.926 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#1055  + 1270576.000 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1056  + 1270576.055 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#1057  + 1270576.147 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1058  + 1270576.215 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#1059  + 1270576.311 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1060  + 1270576.378 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#1061  + 1270576.482 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#1062  + 1270576.546 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#1063  + 1270579.838 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1064  + 1270590.714 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1065  + 1270590.979 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1066  + 1270591.054 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1067  + 1270591.212 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1068  + 1270808.873 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1069  + 1271585.307 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1070  + 1284241.418 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1071  + 1284241.477 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1072  + 1284308.418 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1073  + 1284308.583 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1074  + 1284308.641 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1075  + 1284308.765 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1076  + 1287937.448 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1077  + 1287937.532 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1078  + 1291108.238 ms  -- software detach                                                                         alt=1 config=1
+#1079  + 1292108.238 ms  -- software attach                                                                         alt=0 config=1
+#1080  + 1292292.212 ms  -- bus reset                                                                               alt=0 config=1
+#1081  + 1292333.446 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1082  + 1292336.191 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#1083  + 1292336.318 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1084  + 1292336.388 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#1085  + 1292336.501 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1086  + 1292336.569 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#1087  + 1292336.677 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1088  + 1292336.745 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#1089  + 1292336.868 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#1090  + 1292336.935 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#1091  + 1292340.859 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1092  + 1292355.245 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1093  + 1292355.549 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1094  + 1292355.639 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1095  + 1292355.795 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1096  + 1292572.748 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1097  + 1293318.090 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1098  + 1306035.571 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1099  + 1306035.636 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1100  + 1306085.021 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1101  + 1306085.174 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1102  + 1306085.218 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1103  + 1306085.332 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1104  + 1309643.376 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1105  + 1309643.474 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1106  + 1312801.716 ms  -- software detach                                                                         alt=1 config=1
+#1107  + 1313801.716 ms  -- software attach                                                                         alt=1 config=1
+#1108  + 1314052.517 ms  -- bus reset                                                                               alt=1 config=1
+#1109  + 1314093.717 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1110  + 1314096.438 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#1111  + 1314096.571 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1112  + 1314096.645 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#1113  + 1314096.762 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1114  + 1314096.834 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#1115  + 1314096.945 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1116  + 1314097.017 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#1117  + 1314097.131 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#1118  + 1314097.201 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#1119  + 1314099.617 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1120  + 1314110.313 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1121  + 1314110.465 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1122  + 1314110.520 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1123  + 1314110.648 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1124  + 1314318.802 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1125  + 1315097.241 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1126  + 1327737.084 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1127  + 1327737.180 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1128  + 1327798.187 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1129  + 1327798.328 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1130  + 1327798.377 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1131  + 1327798.493 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1132  + 1391748.047 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1133  + 1391748.128 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1134  + 1394810.708 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1135  + 1394810.780 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1136  + 1397970.128 ms  -- software detach                                                                         alt=1 config=1
+#1137  + 1398970.128 ms  -- software attach                                                                         alt=0 config=1
+#1138  + 1399300.997 ms  -- bus reset                                                                               alt=0 config=1
+#1139  + 1399342.181 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1140  + 1399345.248 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#1141  + 1399345.368 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1142  + 1399345.435 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#1143  + 1399345.549 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1144  + 1399345.608 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#1145  + 1399345.717 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1146  + 1399345.774 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#1147  + 1399345.887 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#1148  + 1399345.963 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#1149  + 1399349.154 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1150  + 1399585.565 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#1151  + 1414398.177 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1152  + 1414398.314 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1153  + 1414470.580 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1154  + 1414470.775 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1155  + 1414470.887 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1156  + 1414471.012 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1157  + 1418034.635 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1158  + 1418034.733 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1159  + 1421194.222 ms  -- software detach                                                                         alt=1 config=1
+#1160  + 1422194.222 ms  -- software attach                                                                         alt=1 config=1
+#1161  + 1422340.341 ms  -- bus reset                                                                               alt=1 config=1
+#1162  + 1422381.624 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1163  + 1422384.485 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#1164  + 1422384.639 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1165  + 1422384.701 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#1166  + 1422384.816 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1167  + 1422384.873 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#1168  + 1422385.004 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1169  + 1422385.098 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#1170  + 1422385.207 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#1171  + 1422385.271 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#1172  + 1422388.431 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1173  + 1422622.374 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1174  + 1437435.920 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1175  + 1437436.055 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1176  + 1437507.145 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1177  + 1437507.360 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1178  + 1437507.448 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1179  + 1437507.589 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1180  + 1441075.454 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1181  + 1441075.560 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1182  + 1444233.337 ms  -- software detach                                                                         alt=1 config=1
+#1183  + 1445233.337 ms  -- software attach                                                                         alt=0 config=1
+#1184  + 1445380.474 ms  -- bus reset                                                                               alt=0 config=1
+#1185  + 1445421.740 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1186  + 1445424.423 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#1187  + 1445424.519 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1188  + 1445424.565 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#1189  + 1445424.672 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1190  + 1445424.751 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#1191  + 1445424.857 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1192  + 1445424.981 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#1193  + 1445425.131 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#1194  + 1445425.211 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#1195  + 1445428.658 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1196  + 1445435.630 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1197  + 1445435.811 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1198  + 1445435.870 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1199  + 1445436.018 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1200  + 1445653.528 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1201  + 1446514.124 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1202  + 1459159.837 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1203  + 1459159.942 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1204  + 1459231.546 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1205  + 1459231.765 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1206  + 1459231.866 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1207  + 1459232.014 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1208  + 1462792.093 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1209  + 1462792.208 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1210  + 1465949.348 ms  -- software detach                                                                         alt=1 config=1
+#1211  + 1466949.348 ms  -- software attach                                                                         alt=1 config=1
+#1212  + 1467141.118 ms  -- bus reset                                                                               alt=1 config=1
+#1213  + 1467182.389 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1214  + 1467185.058 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#1215  + 1467185.226 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1216  + 1467185.305 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#1217  + 1467185.476 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1218  + 1467185.575 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#1219  + 1467185.673 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1220  + 1467185.768 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#1221  + 1467185.870 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#1222  + 1467185.936 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#1223  + 1467189.411 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1224  + 1467198.853 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1225  + 1467199.143 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1226  + 1467199.226 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1227  + 1467199.388 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1228  + 1467418.925 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1229  + 1468238.720 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1230  + 1480886.118 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1231  + 1480886.228 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1232  + 1480949.671 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1233  + 1480949.811 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1234  + 1480949.860 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1235  + 1480950.004 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1236  + 1484541.454 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1237  + 1484541.601 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1238  + 1487708.634 ms  -- software detach                                                                         alt=1 config=1
+#1239  + 1488708.634 ms  -- software attach                                                                         alt=0 config=1
+#1240  + 1488901.089 ms  -- bus reset                                                                               alt=0 config=1
+#1241  + 1488942.350 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1242  + 1488945.022 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=0 config=1
+#1243  + 1488945.180 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1244  + 1488945.264 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=0 config=1
+#1245  + 1488945.376 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1246  + 1488945.481 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=0 config=1
+#1247  + 1488945.590 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=0 config=1
+#1248  + 1488945.672 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=0 config=1
+#1249  + 1488945.778 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=0 config=1
+#1250  + 1488945.875 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=0 config=1
+#1251  + 1488950.344 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=0 config=1
+#1252  + 1489176.332 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=0 config=1
+#1253  + 1503971.672 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1254  + 1503971.775 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1255  + 1504035.084 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1256  + 1504035.265 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1257  + 1504035.354 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1258  + 1504035.491 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1259  + 1507619.615 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=1 config=1
+#1260  + 1507619.700 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=1 config=1
+#1261  + 1510787.199 ms  -- software detach                                                                         alt=1 config=1
+#1262  + 1511787.199 ms  -- software attach                                                                         alt=1 config=1
+#1263  + 1511941.098 ms  -- bus reset                                                                               alt=1 config=1
+#1264  + 1511982.356 ms  SET_ADDRESS        bm=0x00 bReq=0x05 wValue=0x0002 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1265  + 1511985.169 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0100 wIndex=0x0000 wLength=18                alt=1 config=1
+#1266  + 1511985.283 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1267  + 1511985.353 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0302 wIndex=0x0409 wLength=32                alt=1 config=1
+#1268  + 1511985.428 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1269  + 1511985.490 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0301 wIndex=0x0409 wLength=24                alt=1 config=1
+#1270  + 1511985.580 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=2                 alt=1 config=1
+#1271  + 1511985.652 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0303 wIndex=0x0409 wLength=18                alt=1 config=1
+#1272  + 1511985.753 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=9                 alt=1 config=1
+#1273  + 1511985.817 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0200 wIndex=0x0000 wLength=189               alt=1 config=1
+#1274  + 1511988.277 ms  SET_CONFIGURATION  bm=0x00 bReq=0x09 wValue=0x0001 wIndex=0x0000 wLength=0                 alt=1 config=1
+#1275  + 1511999.052 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1276  + 1511999.302 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1277  + 1511999.377 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1278  + 1511999.515 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1279  + 1512214.873 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=255               alt=1 config=1
+#1280  + 1513038.281 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0000 wIndex=0x0002 wLength=0                 alt=1 config=1
+#1281  + 1525743.539 ms  GET_INTERFACE      bm=0x81 bReq=0x0a wValue=0x0000 wIndex=0x0002 wLength=1                 alt=0 config=1
+#1282  + 1525743.645 ms  GET_DESCRIPTOR     bm=0x81 bReq=0x06 wValue=0x2600 wIndex=0x0002 wLength=1024              alt=0 config=1
+#1283  + 1525813.117 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=0 config=1
+#1284  + 1525813.331 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=2                 alt=1 config=1
+#1285  + 1525813.389 ms  GET_DESCRIPTOR     bm=0x80 bReq=0x06 wValue=0x0300 wIndex=0x0000 wLength=4                 alt=1 config=1
+#1286  + 1525813.503 ms  SET_INTERFACE      bm=0x01 bReq=0x0b wValue=0x0001 wIndex=0x0002 wLength=0                 alt=1 config=1
+PROBE_GET_MIN_MS = 10000
+attachment 0 (start of trace)
+  bus resets: 1
+  #13 probe GET_INTERFACE interface 2 at +12578.025 ms: the board returns alternate 0
+  #15 SET_INTERFACE interface 2 alternate 1 at +12657.753 ms
+  #18 SET_INTERFACE interface 2 alternate 1 at +12658.040 ms
+  #19 later GET_INTERFACE interface 2 at +16226.711 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 1 (rz)
+  bus resets: 1
+  #36 probe GET_INTERFACE interface 2 at +15423.389 ms: the board returns alternate 0
+  #38 SET_INTERFACE interface 2 alternate 1 at +15490.396 ms
+  #41 SET_INTERFACE interface 2 alternate 1 at +15490.708 ms
+  #42 later GET_INTERFACE interface 2 at +19050.529 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 2 (rc)
+  bus resets: 1
+  #58 SET_INTERFACE interface 2 alternate 1 at +234.321 ms
+  #61 SET_INTERFACE interface 2 alternate 1 at +234.679 ms
+  #63 SET_INTERFACE interface 2 alternate 0 at +1284.198 ms
+  #64 probe GET_INTERFACE interface 2 at +13929.960 ms: the board returns alternate 0
+  #66 SET_INTERFACE interface 2 alternate 1 at +13992.560 ms
+  #69 SET_INTERFACE interface 2 alternate 1 at +13992.925 ms
+  #70 later GET_INTERFACE interface 2 at +17557.433 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 3 (rz)
+  bus resets: 1
+  #86 SET_INTERFACE interface 2 alternate 1 at +280.200 ms
+  #89 SET_INTERFACE interface 2 alternate 1 at +280.534 ms
+  #91 SET_INTERFACE interface 2 alternate 0 at +1284.477 ms
+  #92 probe GET_INTERFACE interface 2 at +13932.094 ms: the board returns alternate 0
+  #94 SET_INTERFACE interface 2 alternate 1 at +13995.477 ms
+  #97 SET_INTERFACE interface 2 alternate 1 at +13995.802 ms
+  #98 later GET_INTERFACE interface 2 at +17555.011 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 4 (rc)
+  bus resets: 1
+  #114 SET_INTERFACE interface 2 alternate 1 at +329.911 ms
+  #117 SET_INTERFACE interface 2 alternate 1 at +330.664 ms
+  #119 SET_INTERFACE interface 2 alternate 0 at +1280.706 ms
+  #120 probe GET_INTERFACE interface 2 at +13937.952 ms: the board returns alternate 0
+  #122 SET_INTERFACE interface 2 alternate 1 at +14003.304 ms
+  #125 SET_INTERFACE interface 2 alternate 1 at +14003.599 ms
+  #126 later GET_INTERFACE interface 2 at +17565.062 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 5 (rz)
+  bus resets: 1
+  #143 probe GET_INTERFACE interface 2 at +15372.784 ms: the board returns alternate 0
+  #145 SET_INTERFACE interface 2 alternate 1 at +15434.777 ms
+  #148 SET_INTERFACE interface 2 alternate 1 at +15435.158 ms
+  #149 later GET_INTERFACE interface 2 at +19354.729 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 6 (rc)
+  bus resets: 1
+  #165 SET_INTERFACE interface 2 alternate 1 at +401.891 ms
+  #168 SET_INTERFACE interface 2 alternate 1 at +402.377 ms
+  #170 SET_INTERFACE interface 2 alternate 0 at +923.703 ms
+  #171 probe GET_INTERFACE interface 2 at +13928.701 ms: the board returns alternate 0
+  #173 SET_INTERFACE interface 2 alternate 1 at +13992.834 ms
+  #176 SET_INTERFACE interface 2 alternate 1 at +13993.177 ms
+  #177 later GET_INTERFACE interface 2 at +77830.510 ms: the board returns alternate 1
+  #179 later GET_INTERFACE interface 2 at +80901.113 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 7 (rz)
+  bus resets: 1
+  #196 probe GET_INTERFACE interface 2 at +15359.244 ms: the board returns alternate 0
+  #198 SET_INTERFACE interface 2 alternate 1 at +15431.339 ms
+  #201 SET_INTERFACE interface 2 alternate 1 at +15431.760 ms
+  #202 later GET_INTERFACE interface 2 at +19010.450 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 8 (rc)
+  bus resets: 1
+  #218 SET_INTERFACE interface 2 alternate 1 at +181.912 ms
+  #221 SET_INTERFACE interface 2 alternate 1 at +182.303 ms
+  #223 SET_INTERFACE interface 2 alternate 0 at +1277.473 ms
+  #224 probe GET_INTERFACE interface 2 at +13950.955 ms: the board returns alternate 0
+  #226 SET_INTERFACE interface 2 alternate 1 at +14021.928 ms
+  #229 SET_INTERFACE interface 2 alternate 1 at +14022.325 ms
+  #230 later GET_INTERFACE interface 2 at +17594.859 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 9 (rz)
+  bus resets: 1
+  #246 SET_INTERFACE interface 2 alternate 1 at +182.495 ms
+  #249 SET_INTERFACE interface 2 alternate 1 at +183.409 ms
+  #251 SET_INTERFACE interface 2 alternate 0 at +1261.305 ms
+  #252 probe GET_INTERFACE interface 2 at +13941.226 ms: the board returns alternate 0
+  #254 SET_INTERFACE interface 2 alternate 1 at +14007.915 ms
+  #257 SET_INTERFACE interface 2 alternate 1 at +14008.285 ms
+  #258 later GET_INTERFACE interface 2 at +17573.932 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 10 (rc)
+  bus resets: 1
+  #275 probe GET_INTERFACE interface 2 at +15241.940 ms: the board returns alternate 1
+  #277 SET_INTERFACE interface 2 alternate 1 at +15311.155 ms
+  #280 SET_INTERFACE interface 2 alternate 1 at +15311.588 ms
+  #281 later GET_INTERFACE interface 2 at +18876.825 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 11 (rz)
+  bus resets: 1
+  #297 SET_INTERFACE interface 2 alternate 1 at +214.989 ms
+  #300 SET_INTERFACE interface 2 alternate 1 at +215.646 ms
+  #302 SET_INTERFACE interface 2 alternate 0 at +1274.276 ms
+  #303 probe GET_INTERFACE interface 2 at +13934.987 ms: the board returns alternate 0
+  #305 SET_INTERFACE interface 2 alternate 1 at +14003.946 ms
+  #308 SET_INTERFACE interface 2 alternate 1 at +14004.293 ms
+  #309 later GET_INTERFACE interface 2 at +17591.220 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 12 (rc)
+  bus resets: 1
+  #325 SET_INTERFACE interface 2 alternate 1 at +210.983 ms
+  #328 SET_INTERFACE interface 2 alternate 1 at +211.702 ms
+  #330 SET_INTERFACE interface 2 alternate 0 at +1043.505 ms
+  #331 probe GET_INTERFACE interface 2 at +13956.525 ms: the board returns alternate 0
+  #333 SET_INTERFACE interface 2 alternate 1 at +14023.781 ms
+  #336 SET_INTERFACE interface 2 alternate 1 at +14024.098 ms
+  #337 later GET_INTERFACE interface 2 at +77914.824 ms: the board returns alternate 1
+  #339 later GET_INTERFACE interface 2 at +80973.041 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 13 (rz)
+  bus resets: 1
+  #356 probe GET_INTERFACE interface 2 at +15343.316 ms: the board returns alternate 0
+  #358 SET_INTERFACE interface 2 alternate 1 at +15409.488 ms
+  #361 SET_INTERFACE interface 2 alternate 1 at +15409.897 ms
+  #362 later GET_INTERFACE interface 2 at +18968.614 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 14 (rc)
+  bus resets: 1
+  #378 SET_INTERFACE interface 2 alternate 1 at +241.406 ms
+  #381 SET_INTERFACE interface 2 alternate 1 at +241.991 ms
+  #383 SET_INTERFACE interface 2 alternate 0 at +1290.066 ms
+  #384 probe GET_INTERFACE interface 2 at +13933.980 ms: the board returns alternate 0
+  #386 SET_INTERFACE interface 2 alternate 1 at +13994.040 ms
+  #389 SET_INTERFACE interface 2 alternate 1 at +13994.412 ms
+  #390 later GET_INTERFACE interface 2 at +17563.227 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 15 (rz)
+  bus resets: 1
+  #407 probe GET_INTERFACE interface 2 at +15296.451 ms: the board returns alternate 0
+  #409 SET_INTERFACE interface 2 alternate 1 at +15361.873 ms
+  #412 SET_INTERFACE interface 2 alternate 1 at +15362.249 ms
+  #413 later GET_INTERFACE interface 2 at +18940.502 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 16 (rc)
+  bus resets: 1
+  #429 SET_INTERFACE interface 2 alternate 1 at +206.279 ms
+  #432 SET_INTERFACE interface 2 alternate 1 at +206.592 ms
+  #434 SET_INTERFACE interface 2 alternate 0 at +1249.966 ms
+  #435 probe GET_INTERFACE interface 2 at +13951.539 ms: the board returns alternate 0
+  #437 SET_INTERFACE interface 2 alternate 1 at +14030.101 ms
+  #440 SET_INTERFACE interface 2 alternate 1 at +14030.975 ms
+  #441 later GET_INTERFACE interface 2 at +17617.909 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 17 (rz)
+  bus resets: 1
+  #457 SET_INTERFACE interface 2 alternate 1 at +174.099 ms
+  #460 SET_INTERFACE interface 2 alternate 1 at +174.422 ms
+  #462 SET_INTERFACE interface 2 alternate 0 at +1229.381 ms
+  #463 probe GET_INTERFACE interface 2 at +13945.638 ms: the board returns alternate 0
+  #465 SET_INTERFACE interface 2 alternate 1 at +14017.864 ms
+  #468 SET_INTERFACE interface 2 alternate 1 at +14018.319 ms
+  #469 later GET_INTERFACE interface 2 at +17594.079 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 18 (rc)
+  bus resets: 1
+  #485 SET_INTERFACE interface 2 alternate 1 at +174.245 ms
+  #488 SET_INTERFACE interface 2 alternate 1 at +174.587 ms
+  #490 SET_INTERFACE interface 2 alternate 0 at +1263.949 ms
+  #491 probe GET_INTERFACE interface 2 at +13941.526 ms: the board returns alternate 0
+  #493 SET_INTERFACE interface 2 alternate 1 at +14014.170 ms
+  #496 SET_INTERFACE interface 2 alternate 1 at +14014.703 ms
+  #497 later GET_INTERFACE interface 2 at +77942.403 ms: the board returns alternate 1
+  #499 later GET_INTERFACE interface 2 at +81007.750 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 19 (rz)
+  bus resets: 1
+  #515 SET_INTERFACE interface 2 alternate 1 at +254.024 ms
+  #518 SET_INTERFACE interface 2 alternate 1 at +254.435 ms
+  #520 SET_INTERFACE interface 2 alternate 0 at +1092.258 ms
+  #521 probe GET_INTERFACE interface 2 at +13948.251 ms: the board returns alternate 0
+  #523 SET_INTERFACE interface 2 alternate 1 at +14012.239 ms
+  #526 SET_INTERFACE interface 2 alternate 1 at +14012.760 ms
+  #527 later GET_INTERFACE interface 2 at +17579.155 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 20 (rc)
+  bus resets: 1
+  #543 SET_INTERFACE interface 2 alternate 1 at +240.805 ms
+  #546 SET_INTERFACE interface 2 alternate 1 at +241.300 ms
+  #548 SET_INTERFACE interface 2 alternate 0 at +1244.395 ms
+  #549 probe GET_INTERFACE interface 2 at +13933.024 ms: the board returns alternate 0
+  #551 SET_INTERFACE interface 2 alternate 1 at +14007.667 ms
+  #554 SET_INTERFACE interface 2 alternate 1 at +14007.972 ms
+  #555 later GET_INTERFACE interface 2 at +17574.387 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 21 (rz)
+  bus resets: 1
+  #572 probe GET_INTERFACE interface 2 at +15294.711 ms: the board returns alternate 0
+  #574 SET_INTERFACE interface 2 alternate 1 at +15396.366 ms
+  #577 SET_INTERFACE interface 2 alternate 1 at +15396.936 ms
+  #578 later GET_INTERFACE interface 2 at +18973.367 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 22 (rc)
+  bus resets: 1
+  #595 probe GET_INTERFACE interface 2 at +15440.672 ms: the board returns alternate 1
+  #597 SET_INTERFACE interface 2 alternate 1 at +15510.221 ms
+  #600 SET_INTERFACE interface 2 alternate 1 at +15510.597 ms
+  #601 later GET_INTERFACE interface 2 at +19073.810 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 23 (rz)
+  bus resets: 1
+  #617 SET_INTERFACE interface 2 alternate 1 at +242.098 ms
+  #620 SET_INTERFACE interface 2 alternate 1 at +242.589 ms
+  #622 SET_INTERFACE interface 2 alternate 0 at +1287.844 ms
+  #623 probe GET_INTERFACE interface 2 at +13931.709 ms: the board returns alternate 0
+  #625 SET_INTERFACE interface 2 alternate 1 at +13996.176 ms
+  #628 SET_INTERFACE interface 2 alternate 1 at +13996.507 ms
+  #629 later GET_INTERFACE interface 2 at +17555.280 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 24 (rc)
+  bus resets: 1
+  #645 SET_INTERFACE interface 2 alternate 1 at +279.821 ms
+  #648 SET_INTERFACE interface 2 alternate 1 at +280.153 ms
+  #650 SET_INTERFACE interface 2 alternate 0 at +1289.823 ms
+  #651 probe GET_INTERFACE interface 2 at +13930.492 ms: the board returns alternate 0
+  #653 SET_INTERFACE interface 2 alternate 1 at +13994.372 ms
+  #656 SET_INTERFACE interface 2 alternate 1 at +13994.679 ms
+  #657 later GET_INTERFACE interface 2 at +77903.976 ms: the board returns alternate 1
+  #659 later GET_INTERFACE interface 2 at +80970.011 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 25 (rz)
+  bus resets: 1
+  #676 probe GET_INTERFACE interface 2 at +15428.660 ms: the board returns alternate 0
+  #678 SET_INTERFACE interface 2 alternate 1 at +15498.881 ms
+  #681 SET_INTERFACE interface 2 alternate 1 at +15499.168 ms
+  #682 later GET_INTERFACE interface 2 at +19072.104 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 26 (rc)
+  bus resets: 1
+  #699 probe GET_INTERFACE interface 2 at +15242.092 ms: the board returns alternate 1
+  #701 SET_INTERFACE interface 2 alternate 1 at +15311.362 ms
+  #704 SET_INTERFACE interface 2 alternate 1 at +15311.763 ms
+  #705 later GET_INTERFACE interface 2 at +18874.260 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 27 (rz)
+  bus resets: 1
+  #721 SET_INTERFACE interface 2 alternate 1 at +210.595 ms
+  #724 SET_INTERFACE interface 2 alternate 1 at +210.970 ms
+  #726 SET_INTERFACE interface 2 alternate 0 at +1044.876 ms
+  #727 probe GET_INTERFACE interface 2 at +13932.593 ms: the board returns alternate 0
+  #729 SET_INTERFACE interface 2 alternate 1 at +13995.431 ms
+  #732 SET_INTERFACE interface 2 alternate 1 at +13995.856 ms
+  #733 later GET_INTERFACE interface 2 at +17585.882 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 28 (rc)
+  bus resets: 1
+  #750 probe GET_INTERFACE interface 2 at +15237.457 ms: the board returns alternate 1
+  #752 SET_INTERFACE interface 2 alternate 1 at +15296.850 ms
+  #755 SET_INTERFACE interface 2 alternate 1 at +15297.241 ms
+  #756 later GET_INTERFACE interface 2 at +18859.425 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 29 (rz)
+  bus resets: 1
+  #772 SET_INTERFACE interface 2 alternate 1 at +248.163 ms
+  #775 SET_INTERFACE interface 2 alternate 1 at +248.829 ms
+  #777 SET_INTERFACE interface 2 alternate 0 at +1287.441 ms
+  #778 probe GET_INTERFACE interface 2 at +13931.379 ms: the board returns alternate 0
+  #780 SET_INTERFACE interface 2 alternate 1 at +13993.377 ms
+  #783 SET_INTERFACE interface 2 alternate 1 at +13993.710 ms
+  #784 later GET_INTERFACE interface 2 at +17568.349 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 30 (rc)
+  bus resets: 1
+  #800 SET_INTERFACE interface 2 alternate 1 at +265.407 ms
+  #803 SET_INTERFACE interface 2 alternate 1 at +265.960 ms
+  #805 SET_INTERFACE interface 2 alternate 0 at +1260.092 ms
+  #806 probe GET_INTERFACE interface 2 at +13949.812 ms: the board returns alternate 0
+  #808 SET_INTERFACE interface 2 alternate 1 at +14015.756 ms
+  #811 SET_INTERFACE interface 2 alternate 1 at +14016.083 ms
+  #812 later GET_INTERFACE interface 2 at +77924.293 ms: the board returns alternate 1
+  #814 later GET_INTERFACE interface 2 at +81005.043 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 31 (rz)
+  bus resets: 1
+  #830 SET_INTERFACE interface 2 alternate 1 at +338.914 ms
+  #833 SET_INTERFACE interface 2 alternate 1 at +339.564 ms
+  #835 SET_INTERFACE interface 2 alternate 0 at +1078.088 ms
+  #836 probe GET_INTERFACE interface 2 at +13948.298 ms: the board returns alternate 0
+  #838 SET_INTERFACE interface 2 alternate 1 at +14016.302 ms
+  #841 SET_INTERFACE interface 2 alternate 1 at +14016.690 ms
+  #842 later GET_INTERFACE interface 2 at +17581.247 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 32 (rc)
+  bus resets: 1
+  #858 SET_INTERFACE interface 2 alternate 1 at +361.548 ms
+  #861 SET_INTERFACE interface 2 alternate 1 at +362.033 ms
+  #863 SET_INTERFACE interface 2 alternate 0 at +1286.975 ms
+  #864 probe GET_INTERFACE interface 2 at +13938.813 ms: the board returns alternate 0
+  #866 SET_INTERFACE interface 2 alternate 1 at +14007.740 ms
+  #869 SET_INTERFACE interface 2 alternate 1 at +14008.114 ms
+  #870 later GET_INTERFACE interface 2 at +17571.711 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 33 (rz)
+  bus resets: 1
+  #886 SET_INTERFACE interface 2 alternate 1 at +396.337 ms
+  #889 SET_INTERFACE interface 2 alternate 1 at +396.942 ms
+  #891 SET_INTERFACE interface 2 alternate 0 at +1285.554 ms
+  #892 probe GET_INTERFACE interface 2 at +13932.147 ms: the board returns alternate 0
+  #894 SET_INTERFACE interface 2 alternate 1 at +13999.671 ms
+  #897 SET_INTERFACE interface 2 alternate 1 at +14000.001 ms
+  #898 later GET_INTERFACE interface 2 at +17568.510 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 34 (rc)
+  bus resets: 1
+  #915 probe GET_INTERFACE interface 2 at +15444.936 ms: the board returns alternate 1
+  #917 SET_INTERFACE interface 2 alternate 1 at +15518.989 ms
+  #920 SET_INTERFACE interface 2 alternate 1 at +15519.457 ms
+  #921 later GET_INTERFACE interface 2 at +19083.315 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 35 (rz)
+  bus resets: 1
+  #938 probe GET_INTERFACE interface 2 at +15226.963 ms: the board returns alternate 0
+  #940 SET_INTERFACE interface 2 alternate 1 at +15284.366 ms
+  #943 SET_INTERFACE interface 2 alternate 1 at +15284.698 ms
+  #944 later GET_INTERFACE interface 2 at +19207.248 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 36 (rc)
+  bus resets: 1
+  #961 probe GET_INTERFACE interface 2 at +15405.876 ms: the board returns alternate 1
+  #963 SET_INTERFACE interface 2 alternate 1 at +15470.517 ms
+  #966 SET_INTERFACE interface 2 alternate 1 at +15470.849 ms
+  #967 later GET_INTERFACE interface 2 at +79454.248 ms: the board returns alternate 1
+  #969 later GET_INTERFACE interface 2 at +82514.265 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 37 (rz)
+  bus resets: 1
+  #986 probe GET_INTERFACE interface 2 at +15272.232 ms: the board returns alternate 0
+  #988 SET_INTERFACE interface 2 alternate 1 at +15339.931 ms
+  #991 SET_INTERFACE interface 2 alternate 1 at +15340.322 ms
+  #992 later GET_INTERFACE interface 2 at +18902.650 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 38 (rc)
+  bus resets: 1
+  #1008 SET_INTERFACE interface 2 alternate 1 at +225.015 ms
+  #1011 SET_INTERFACE interface 2 alternate 1 at +225.497 ms
+  #1013 SET_INTERFACE interface 2 alternate 0 at +1285.711 ms
+  #1014 probe GET_INTERFACE interface 2 at +13933.261 ms: the board returns alternate 0
+  #1016 SET_INTERFACE interface 2 alternate 1 at +13997.394 ms
+  #1019 SET_INTERFACE interface 2 alternate 1 at +13997.753 ms
+  #1020 later GET_INTERFACE interface 2 at +17566.381 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 39 (rz)
+  bus resets: 1
+  #1036 SET_INTERFACE interface 2 alternate 1 at +255.221 ms
+  #1039 SET_INTERFACE interface 2 alternate 1 at +255.883 ms
+  #1041 SET_INTERFACE interface 2 alternate 0 at +1272.176 ms
+  #1042 probe GET_INTERFACE interface 2 at +13939.815 ms: the board returns alternate 0
+  #1044 SET_INTERFACE interface 2 alternate 1 at +13998.014 ms
+  #1047 SET_INTERFACE interface 2 alternate 1 at +13998.349 ms
+  #1048 later GET_INTERFACE interface 2 at +17565.774 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 40 (rc)
+  bus resets: 1
+  #1064 SET_INTERFACE interface 2 alternate 1 at +279.355 ms
+  #1067 SET_INTERFACE interface 2 alternate 1 at +279.853 ms
+  #1069 SET_INTERFACE interface 2 alternate 0 at +1273.948 ms
+  #1070 probe GET_INTERFACE interface 2 at +13930.059 ms: the board returns alternate 0
+  #1072 SET_INTERFACE interface 2 alternate 1 at +13997.059 ms
+  #1075 SET_INTERFACE interface 2 alternate 1 at +13997.406 ms
+  #1076 later GET_INTERFACE interface 2 at +17626.089 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 41 (rz)
+  bus resets: 1
+  #1092 SET_INTERFACE interface 2 alternate 1 at +247.007 ms
+  #1095 SET_INTERFACE interface 2 alternate 1 at +247.557 ms
+  #1097 SET_INTERFACE interface 2 alternate 0 at +1209.852 ms
+  #1098 probe GET_INTERFACE interface 2 at +13927.333 ms: the board returns alternate 0
+  #1100 SET_INTERFACE interface 2 alternate 1 at +13976.783 ms
+  #1103 SET_INTERFACE interface 2 alternate 1 at +13977.094 ms
+  #1104 later GET_INTERFACE interface 2 at +17535.138 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 42 (rc)
+  bus resets: 1
+  #1120 SET_INTERFACE interface 2 alternate 1 at +308.597 ms
+  #1123 SET_INTERFACE interface 2 alternate 1 at +308.932 ms
+  #1125 SET_INTERFACE interface 2 alternate 0 at +1295.525 ms
+  #1126 probe GET_INTERFACE interface 2 at +13935.368 ms: the board returns alternate 0
+  #1128 SET_INTERFACE interface 2 alternate 1 at +13996.471 ms
+  #1131 SET_INTERFACE interface 2 alternate 1 at +13996.777 ms
+  #1132 later GET_INTERFACE interface 2 at +77946.331 ms: the board returns alternate 1
+  #1134 later GET_INTERFACE interface 2 at +81008.992 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 43 (rz)
+  bus resets: 1
+  #1151 probe GET_INTERFACE interface 2 at +15428.049 ms: the board returns alternate 0
+  #1153 SET_INTERFACE interface 2 alternate 1 at +15500.452 ms
+  #1156 SET_INTERFACE interface 2 alternate 1 at +15500.884 ms
+  #1157 later GET_INTERFACE interface 2 at +19064.507 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 44 (rc)
+  bus resets: 1
+  #1174 probe GET_INTERFACE interface 2 at +15241.698 ms: the board returns alternate 1
+  #1176 SET_INTERFACE interface 2 alternate 1 at +15312.923 ms
+  #1179 SET_INTERFACE interface 2 alternate 1 at +15313.367 ms
+  #1180 later GET_INTERFACE interface 2 at +18881.232 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 45 (rz)
+  bus resets: 1
+  #1196 SET_INTERFACE interface 2 alternate 1 at +202.293 ms
+  #1199 SET_INTERFACE interface 2 alternate 1 at +202.681 ms
+  #1201 SET_INTERFACE interface 2 alternate 0 at +1280.787 ms
+  #1202 probe GET_INTERFACE interface 2 at +13926.500 ms: the board returns alternate 0
+  #1204 SET_INTERFACE interface 2 alternate 1 at +13998.209 ms
+  #1207 SET_INTERFACE interface 2 alternate 1 at +13998.677 ms
+  #1208 later GET_INTERFACE interface 2 at +17558.756 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 46 (rc)
+  bus resets: 1
+  #1224 SET_INTERFACE interface 2 alternate 1 at +249.505 ms
+  #1227 SET_INTERFACE interface 2 alternate 1 at +250.040 ms
+  #1229 SET_INTERFACE interface 2 alternate 0 at +1289.372 ms
+  #1230 probe GET_INTERFACE interface 2 at +13936.770 ms: the board returns alternate 0
+  #1232 SET_INTERFACE interface 2 alternate 1 at +14000.323 ms
+  #1235 SET_INTERFACE interface 2 alternate 1 at +14000.656 ms
+  #1236 later GET_INTERFACE interface 2 at +17592.106 ms: the board returns alternate 1
+  alternate on the board just before the next detach: 1
+attachment 47 (rz)
+  bus resets: 1
+  #1253 probe GET_INTERFACE interface 2 at +15263.038 ms: the board returns alternate 0
+  #1255 SET_INTERFACE interface 2 alternate 1 at +15326.450 ms
+  #1258 SET_INTERFACE interface 2 alternate 1 at +15326.857 ms
+  #1259 later GET_INTERFACE interface 2 at +18910.981 ms: the board returns alternate 1
+  the board accepted no SET_INTERFACE on interface 2 before the probe read it
+  alternate on the board just before the next detach: 1
+attachment 48 (rc)
+  bus resets: 1
+  #1275 SET_INTERFACE interface 2 alternate 1 at +211.853 ms
+  #1278 SET_INTERFACE interface 2 alternate 1 at +212.316 ms
+  #1280 SET_INTERFACE interface 2 alternate 0 at +1251.082 ms
+  #1281 probe GET_INTERFACE interface 2 at +13956.340 ms: the board returns alternate 0
+  #1283 SET_INTERFACE interface 2 alternate 1 at +14025.918 ms
+  #1286 SET_INTERFACE interface 2 alternate 1 at +14026.304 ms
+  alternate on the board when the dump started: 1
+attachments since boot: 48
+1287 records, t0 = 316964 us

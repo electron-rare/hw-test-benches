@@ -1,0 +1,20 @@
+AUD t=204301 rx_alt=0 tx_alt=0 graph_updates=344 usb_in_updates=0 rxR_blocks=0 rxL_peak=0.0000 rxL_rms=0.0000 rxL_hz=0.0 rxR_peak=0.0000 rxR_rms=0.0000 rxR_hz=0.0 underruns=344 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=205301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=0 rxR_blocks=0 rxL_peak=0.0000 rxL_rms=0.0000 rxL_hz=0.0 rxR_peak=0.0000 rxR_rms=0.0000 rxR_hz=0.0 underruns=345 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=206301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=336 rxR_blocks=336 rxL_peak=0.5000 rxL_rms=0.3495 rxL_hz=1000.3 rxR_peak=0.5000 rxR_rms=0.3493 rxR_hz=1501.6 underruns=8 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=207301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3539 rxL_hz=1100.2 rxR_peak=0.5000 rxR_rms=0.3535 rxR_hz=1477.8 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUDID env=midi2_audio_serial_audio core=de46013b built="Dec 27 2026 18:47:31" fs=44100 txL_hz=440 txR_hz=880 tx_amp=0.50
+AUD t=208301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3540 rxL_hz=1002.7 rxR_peak=0.5000 rxR_rms=0.3535 rxR_hz=1501.1 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=209301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3539 rxL_hz=999.4 rxR_peak=0.5000 rxR_rms=0.3535 rxR_hz=1500.0 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=210301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3539 rxL_hz=1001.5 rxR_peak=0.5000 rxR_rms=0.3535 rxR_hz=1500.6 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=211301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3540 rxL_hz=999.0 rxR_peak=0.5000 rxR_rms=0.3535 rxR_hz=1500.7 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=212301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3539 rxL_hz=1066.3 rxR_peak=0.5000 rxR_rms=0.3534 rxR_hz=1486.6 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUDID env=midi2_audio_serial_audio core=de46013b built="Dec 27 2026 18:47:31" fs=44100 txL_hz=440 txR_hz=880 tx_amp=0.50
+AUD t=213301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3535 rxL_hz=998.6 rxR_peak=0.5000 rxR_rms=0.3535 rxR_hz=1497.1 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=214301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3531 rxL_hz=997.7 rxR_peak=0.5000 rxR_rms=0.3536 rxR_hz=1501.0 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=215301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3529 rxL_hz=1002.4 rxR_peak=0.5000 rxR_rms=0.3537 rxR_hz=1502.4 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=216301 rx_alt=1 tx_alt=0 graph_updates=344 usb_in_updates=344 rxR_blocks=344 rxL_peak=0.5000 rxL_rms=0.3532 rxL_hz=996.0 rxR_peak=0.5000 rxR_rms=0.3537 rxR_hz=1502.8 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=217301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3538 rxL_hz=1002.7 rxR_peak=0.5000 rxR_rms=0.3534 rxR_hz=1501.6 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUDID env=midi2_audio_serial_audio core=de46013b built="Dec 27 2026 18:47:31" fs=44100 txL_hz=440 txR_hz=880 tx_amp=0.50
+AUD t=218301 rx_alt=1 tx_alt=0 graph_updates=345 usb_in_updates=345 rxR_blocks=345 rxL_peak=0.5000 rxL_rms=0.3540 rxL_hz=1001.0 rxR_peak=0.5000 rxR_rms=0.3533 rxR_hz=1501.0 underruns=0 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=219301 rx_alt=0 tx_alt=0 graph_updates=344 usb_in_updates=339 rxR_blocks=339 rxL_peak=0.5000 rxL_rms=0.3513 rxL_hz=1093.7 rxR_peak=0.5000 rxR_rms=0.3510 rxR_hz=1463.7 underruns=5 overruns=0 usb_vol=0.000 mem_max=54
+AUD t=220301 rx_alt=0 tx_alt=0 graph_updates=345 usb_in_updates=0 rxR_blocks=0 rxL_peak=0.0000 rxL_rms=0.0000 rxL_hz=0.0 rxR_peak=0.0000 rxR_rms=0.0000 rxR_hz=0.0 underruns=345 overruns=0 usb_vol=0.000 mem_max=54

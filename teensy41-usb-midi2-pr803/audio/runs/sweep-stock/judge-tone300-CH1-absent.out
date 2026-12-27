@@ -1,0 +1,17 @@
+capture scope-tone300.csv channel CH1 rate 1000000 Hz, 1048576 samples
+skipped 1000; 2 segment(s) of 0.5 s; 47576 samples ignored at the end; averaged by 10 to 100000 Hz
+mode: absent
+carrier alias lines in the band: 3144 Hz (harmonic 17), 6288 Hz (harmonic 34), 9432 Hz (harmonic 51), 12576 Hz (harmonic 68), 15720 Hz (harmonic 85)
+amplitudes corrected for the 10-sample average: x 1.0000 at 450 Hz
+segment 1
+  low=0.1078 high=0.4608 swing=0.3529 duty=0.501 (indicative) min=-0.0098 max=0.5784
+  carrier 352756 Hz amplitude 0.17831 (0.51 of swing)
+  strongest line 300 Hz amplitude 0.07721; share at 450 Hz 0.000
+  at 450 Hz: amplitude 0.00019 depth 0.0005
+segment 2
+  low=0.1078 high=0.4608 swing=0.3529 duty=0.501 (indicative) min=-0.0098 max=0.5784
+  carrier 352756 Hz amplitude 0.17844 (0.51 of swing)
+  strongest line 300 Hz amplitude 0.07703; share at 450 Hz 0.000
+  at 450 Hz: amplitude 0.00018 depth 0.0005
+tone absent: PASS
+status 0

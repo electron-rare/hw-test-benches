@@ -1,0 +1,33 @@
+2026-12-27T18:50:56Z series plan=sweep repeat=1 env=midi2_audio_serial_audio
+2026-12-27T18:51:08Z preflight serial exit status 1
+2026-12-27T18:51:08Z start noplay (none)
+2026-12-27T18:51:16Z captured noplay
+2026-12-27T18:51:20Z serial noplay exit status 1
+2026-12-27T18:51:22Z start tone100 (tone-100-150.wav)
+2026-12-27T18:51:30Z captured tone100
+2026-12-27T18:51:34Z serial tone100 exit status 1
+2026-12-27T18:51:34Z stopped ffmpeg for tone100, exit status 255
+2026-12-27T18:51:36Z start tone300 (tone-300-450.wav)
+2026-12-27T18:51:45Z captured tone300
+2026-12-27T18:51:49Z serial tone300 exit status 1
+2026-12-27T18:51:49Z stopped ffmpeg for tone300, exit status 255
+2026-12-27T18:51:51Z start tone1000 (tone-1000-1500.wav)
+2026-12-27T18:51:59Z captured tone1000
+2026-12-27T18:52:03Z serial tone1000 exit status 0
+2026-12-27T18:52:04Z stopped ffmpeg for tone1000, exit status 255
+2026-12-27T18:52:06Z start tone3000 (tone-3000-4500.wav)
+2026-12-27T18:52:14Z captured tone3000
+2026-12-27T18:52:18Z serial tone3000 exit status 1
+2026-12-27T18:52:18Z stopped ffmpeg for tone3000, exit status 255
+2026-12-27T18:52:20Z start tone6000 (tone-6000-9000.wav)
+2026-12-27T18:52:29Z captured tone6000
+2026-12-27T18:52:32Z serial tone6000 exit status 1
+2026-12-27T18:52:33Z stopped ffmpeg for tone6000, exit status 255
+2026-12-27T18:52:35Z start tone10000 (tone-10000-15000.wav)
+2026-12-27T18:52:43Z captured tone10000
+2026-12-27T18:52:47Z serial tone10000 exit status 1
+2026-12-27T18:52:47Z stopped ffmpeg for tone10000, exit status 255
+2026-12-27T18:52:49Z start zeros (zeros.wav)
+2026-12-27T18:52:58Z captured zeros
+2026-12-27T18:53:01Z serial zeros exit status 1
+2026-12-27T18:53:02Z stopped ffmpeg for zeros, exit status 255
