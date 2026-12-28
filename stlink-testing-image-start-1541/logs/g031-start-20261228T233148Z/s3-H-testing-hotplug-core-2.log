@@ -1,0 +1,28 @@
+Open On-Chip Debugger 0.12.0
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "hla_swd". To override use 'transport select <transport>'.
+Info : The selected transport took over low-level target control. The results might differ compared to plain JTAG/SWD
+Info : clock speed 2000 kHz
+Info : STLINK V2J34M25 (API v2) VID:PID 0483:374B
+Info : Target voltage: 3.208900
+Info : [stm32g0x.cpu] Cortex-M0+ r0p1 processor detected
+Info : [stm32g0x.cpu] target has 4 breakpoints, 2 watchpoints
+Info : starting gdb server for stm32g0x.cpu on 3333
+Info : Listening on port 3333 for gdb connections
+0xe000edf0: 01000001 
+
+[stm32g0x.cpu] halted due to debug-request, current mode: Thread 
+xPSR: 0x81000000 pc: 0x08000a78 msp: 0x20000450
+pc (/32): 0x08000a78
+
+msp (/32): 0x20000450
+
+xPSR (/32): 0x81000000
+
+0x40022020: f7fffeaa 
+
+0x40022000: 00040702 
+
+shutdown command invoked

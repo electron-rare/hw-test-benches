@@ -1,0 +1,24 @@
+start-core	mode=Thread	pc=0x080006dc	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s1-A-rc1-core-1	mode=Handler HardFault	pc=0x08000f72	msp=0xffffffd8	xPSR=0x21000003	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040600
+s1-A-rc1-core-2	mode=Handler HardFault	pc=0x08000f72	msp=0xffffffd8	xPSR=0x21000003	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040600
+s1-T-testing-core-after-erase	mode=Handler HardFault	pc=0xfffffffe	msp=0xffffffd8	xPSR=0xf1000003	DHCSR_before_halt=01080001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040600
+s1-T-testing-core-1	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s1-T-testing-core-2	mode=Thread	pc=0x080006dc	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s1-H-testing-hotplug-core-after-erase	mode=Handler HardFault	pc=0xfffffffe	msp=0xffffffd8	xPSR=0xf1000003	DHCSR_before_halt=01080001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040600
+s1-H-testing-hotplug-core-1	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s1-H-testing-hotplug-core-2	mode=Thread	pc=0x080006e0	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s1-G-testing-rewrite-core-1	mode=Thread	pc=0x080006dc	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s1-G-testing-rewrite-core-2	mode=Thread	pc=0x080006e0	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-G-testing-rewrite-core-1	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-G-testing-rewrite-core-2	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-H-testing-hotplug-core-1	mode=Thread	pc=0x080006dc	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-H-testing-hotplug-core-2	mode=Thread	pc=0x080006e0	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-T-testing-core-1	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-T-testing-core-2	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s2-A-rc1-core-1	mode=Handler HardFault	pc=0x08000f72	msp=0xffffffd8	xPSR=0x21000003	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040600
+s2-A-rc1-core-2	mode=Handler HardFault	pc=0x08000f72	msp=0xffffffd8	xPSR=0x21000003	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040600
+s3-T-testing-core-1	mode=Thread	pc=0x080006e0	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s3-T-testing-core-2	mode=Thread	pc=0x080006e0	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s3-H-testing-hotplug-core-1	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+s3-H-testing-hotplug-core-2	mode=Thread	pc=0x08000a78	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702
+final-core	mode=Thread	pc=0x08000a7c	msp=0x20000450	xPSR=0x81000000	DHCSR_before_halt=01000001	FLASH_OPTR=f7fffeaa	FLASH_ACR=00040702

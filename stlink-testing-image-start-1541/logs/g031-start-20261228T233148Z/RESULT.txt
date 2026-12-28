@@ -1,0 +1,12 @@
+s1-A-rc1: mode 'Handler HardFault', MSP 0xffffffd8, as-expected
+s1-T-testing: mode 'Thread', MSP 0x20000450, as-expected
+s1-H-testing-hotplug: mode 'Thread', MSP 0x20000450, as-expected
+s1-G-testing-rewrite: mode 'Thread', MSP 0x20000450, as-expected
+s2-G-testing-rewrite: mode 'Thread', MSP 0x20000450, as-expected
+s2-H-testing-hotplug: mode 'Thread', MSP 0x20000450, as-expected
+s2-T-testing: mode 'Thread', MSP 0x20000450, as-expected
+s2-A-rc1: mode 'Handler HardFault', MSP 0xffffffd8, as-expected
+s3-T-testing: mode 'Thread', MSP 0x20000450, as-expected
+s3-H-testing-hotplug: mode 'Thread', MSP 0x20000450, as-expected
+DONE: all steps ran; flash and option bytes identical to the saved ones; core in Thread mode
+every variant ended as expected

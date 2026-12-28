@@ -1,0 +1,3 @@
+core-before	code=0	state=runs	mode=Thread	pc=0x08000a78	msp=0x20000450	DHCSR_before_halt=01000001
+core-after-1	code=0	state=runs	mode=Thread	pc=0x08000a78	msp=0x20000450	DHCSR_before_halt=01000001
+core-after-2	code=0	state=runs	mode=Thread	pc=0x080006dc	msp=0x20000450	DHCSR_before_halt=01000001

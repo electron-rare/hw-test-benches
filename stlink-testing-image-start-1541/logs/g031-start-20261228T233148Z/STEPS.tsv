@@ -1,0 +1,68 @@
+23:31:48Z	probe	0	-	st-info --probe --hot-plug
+23:31:49Z	start-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/start-flash.bin 0x08000000 0x8000
+23:31:49Z	start-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/start-options.bin 0x1fff7800 128
+23:31:49Z	start-core	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:31:49Z	s1-A-rc1-erase	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --debug erase
+23:31:53Z	s1-A-rc1-write	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:31:53Z	s1-A-rc1-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:31:54Z	s1-A-rc1-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:31:54Z	s1-A-rc1-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-A-rc1-flash.bin 0x08000000 0x8000
+23:31:54Z	s1-A-rc1-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-A-rc1-options.bin 0x1fff7800 128
+23:31:54Z	s1-T-testing-erase	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug erase
+23:31:55Z	s1-T-testing-core-after-erase	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:31:58Z	s1-T-testing-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:31:58Z	s1-T-testing-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:00Z	s1-T-testing-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:00Z	s1-T-testing-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-T-testing-flash.bin 0x08000000 0x8000
+23:32:00Z	s1-T-testing-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-T-testing-options.bin 0x1fff7800 128
+23:32:00Z	s1-H-testing-hotplug-erase	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug erase
+23:32:00Z	s1-H-testing-hotplug-core-after-erase	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:04Z	s1-H-testing-hotplug-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug --hot-plug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:04Z	s1-H-testing-hotplug-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:05Z	s1-H-testing-hotplug-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:06Z	s1-H-testing-hotplug-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-H-testing-hotplug-flash.bin 0x08000000 0x8000
+23:32:06Z	s1-H-testing-hotplug-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-H-testing-hotplug-options.bin 0x1fff7800 128
+23:32:09Z	s1-G-testing-rewrite-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:09Z	s1-G-testing-rewrite-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:11Z	s1-G-testing-rewrite-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:11Z	s1-G-testing-rewrite-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-G-testing-rewrite-flash.bin 0x08000000 0x8000
+23:32:11Z	s1-G-testing-rewrite-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s1-G-testing-rewrite-options.bin 0x1fff7800 128
+23:32:15Z	s2-G-testing-rewrite-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:15Z	s2-G-testing-rewrite-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:16Z	s2-G-testing-rewrite-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:16Z	s2-G-testing-rewrite-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-G-testing-rewrite-flash.bin 0x08000000 0x8000
+23:32:16Z	s2-G-testing-rewrite-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-G-testing-rewrite-options.bin 0x1fff7800 128
+23:32:16Z	s2-H-testing-hotplug-erase	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug erase
+23:32:20Z	s2-H-testing-hotplug-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug --hot-plug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:20Z	s2-H-testing-hotplug-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:21Z	s2-H-testing-hotplug-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:22Z	s2-H-testing-hotplug-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-H-testing-hotplug-flash.bin 0x08000000 0x8000
+23:32:22Z	s2-H-testing-hotplug-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-H-testing-hotplug-options.bin 0x1fff7800 128
+23:32:22Z	s2-T-testing-erase	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug erase
+23:32:25Z	s2-T-testing-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:26Z	s2-T-testing-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:27Z	s2-T-testing-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:27Z	s2-T-testing-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-T-testing-flash.bin 0x08000000 0x8000
+23:32:27Z	s2-T-testing-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-T-testing-options.bin 0x1fff7800 128
+23:32:27Z	s2-A-rc1-erase	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --debug erase
+23:32:31Z	s2-A-rc1-write	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:31Z	s2-A-rc1-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:32Z	s2-A-rc1-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:33Z	s2-A-rc1-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-A-rc1-flash.bin 0x08000000 0x8000
+23:32:33Z	s2-A-rc1-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s2-A-rc1-options.bin 0x1fff7800 128
+23:32:33Z	s3-T-testing-erase	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug erase
+23:32:36Z	s3-T-testing-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:36Z	s3-T-testing-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:38Z	s3-T-testing-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:38Z	s3-T-testing-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s3-T-testing-flash.bin 0x08000000 0x8000
+23:32:38Z	s3-T-testing-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s3-T-testing-options.bin 0x1fff7800 128
+23:32:38Z	s3-H-testing-hotplug-erase	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug erase
+23:32:42Z	s3-H-testing-hotplug-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug --hot-plug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:42Z	s3-H-testing-hotplug-core-1	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:43Z	s3-H-testing-hotplug-core-2	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:43Z	s3-H-testing-hotplug-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s3-H-testing-hotplug-flash.bin 0x08000000 0x8000
+23:32:44Z	s3-H-testing-hotplug-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/s3-H-testing-hotplug-options.bin 0x1fff7800 128
+23:32:47Z	final-write	0	<work>/stlink-testing/config/chips	<work>/build-testing/bin/st-flash --debug write <rc1>/bench/runs/g031-20261227T195229Z/before/flash.bin 0x08000000
+23:32:47Z	final-core	0	<rc1>/stlink-rc1/config/chips	openocd -f interface/stlink.cfg -f target/stm32g0x.cfg -c init -c mdw 0xe000edf0 -c halt -c reg pc -c reg msp -c reg xPSR -c mdw 0x40022020 -c mdw 0x40022000 -c resume -c shutdown
+23:32:48Z	final-read-flash	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/final-flash.bin 0x08000000 0x8000
+23:32:48Z	final-read-options	0	<rc1>/stlink-rc1/config/chips	<rc1>/build-rc1/bin/st-flash --hot-plug read <work>/bench/runs/g031-start-20261228T233148Z/final-options.bin 0x1fff7800 128

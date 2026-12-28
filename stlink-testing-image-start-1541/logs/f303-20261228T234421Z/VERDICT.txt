@@ -1,0 +1,21 @@
+hw_check.sh exit code: 0
+hw_check.sh: PASS  write 1 bytes
+hw_check.sh: PASS  write 7 bytes
+hw_check.sh: PASS  write 8 bytes
+hw_check.sh: PASS  write 13 bytes
+hw_check.sh: PASS  write 255 bytes
+hw_check.sh: PASS  write 1023 bytes
+hw_check.sh: PASS  write 1025 bytes
+hw_check.sh: PASS  write 2049 bytes
+hw_check.sh: PASS  write 4097 bytes
+hw_check.sh: PASS  write 12345 bytes
+hw_check.sh: PASS  write 20000 bytes 20 times (0 errors)
+hw_check.sh: PASS  mass erase
+hw_check.sh: PASS  restore
+flash restored: yes (by hw_check.sh)
+option bytes unchanged: yes
+hw_check.sh backup equals the reading before: yes
+flash.bin before 45f38971dfcab1f8314f7f2839a7371adcbf6552d34cd4a9710bf8e8586097a3
+flash.bin after  45f38971dfcab1f8314f7f2839a7371adcbf6552d34cd4a9710bf8e8586097a3
+options.bin before aa039199b4ef726205a0fd6867164157a6ceb966d177e3c797425805e4d09274
+options.bin after  aa039199b4ef726205a0fd6867164157a6ceb966d177e3c797425805e4d09274
