@@ -1,0 +1,14 @@
+  1 rz clean        
+  2 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  3 rz clean        
+  4 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  5 rz clean        
+  6 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  7 rz clean        
+  8 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  9 rz clean        
+ 10 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+{"attempted": 10, "confirmed": 10, "clean": 5, "bad": 5, "inconclusive": 0, "contaminated": 5, "shifted": 0, "unknown_messages": 5, "silent_after_switch": 0, "dropped": 0}
+rc {"attempted": 5, "confirmed": 5, "clean": 0, "bad": 5, "inconclusive": 0, "contaminated": 5, "shifted": 0, "unknown_messages": 5, "silent_after_switch": 0, "dropped": 0}
+rz {"attempted": 5, "confirmed": 5, "clean": 5, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+exit=1

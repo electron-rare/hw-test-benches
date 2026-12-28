@@ -1,0 +1,84 @@
+ok   recorded ioreg: one Teensy, PID 0x0483, 3 interfaces, high speed
+ok   known bad: serial-only firmware fails the midi2 checks
+ok   known good (synthetic): descriptors and CoreMIDI pass
+ok   known bad: only an offline CoreMIDI device
+ok   known bad: no CoreMIDI device
+ok   known bad: two online CoreMIDI devices
+ok   known bad: two USB devices with the same PID
+ok   known bad: duplicate capture of one device
+ok   known bad: capture from another location
+ok   known bad: full speed link against high speed descriptor
+ok   known bad: unknown link speed
+ok   known bad: wrong bcdDevice
+ok   known bad: answer from the wrong interface
+ok   status decoder: 32-bit value
+ok   flex data: derived split starts D(2), 1, 2, C(3)
+ok   flex data: read whole
+ok   flex data: split as usb_midi2.c
+ok   known bad: 0xD read as 3 words
+ok   known bad: 0xD payload altered
+ok   control: SysEx8 read whole
+ok   known bad: SysEx8 altered
+ok   known bad: log message missing
+ok   known bad: log never opened
+ok   recorded: SysEx8 control read whole
+ok   recorded: type 0xD split as usb_midi2.c
+ok   known bad (recorded): two sources without tags give a doubled log, device counted one
+ok   recorded: one source alone gives the same answer
+ok   known bad: sources that disagree
+ok   known bad: unmeasured experiment gives a nonzero code
+ok   known bad: failed experiment
+ok   known good verdict
+ok   identity: matching build id may transmit
+ok   known bad: failed identity check blocks transmission
+ok   known bad: other build id blocks transmission
+ok   known bad: no build id blocks transmission
+ok   known bad: failed identity, no listen at all, nonzero code
+ok   hex: matching image accepted
+ok   known bad: .hex of another variant
+ok   known bad: .hex without build id
+ok   known bad: corrupted .hex record
+ok   traffic: good capture
+ok   known bad: echo on an undeclared group
+ok   known bad: drops during the test
+ok   known bad: empty capture
+ok   velocity not judged on a MIDI 1.0 endpoint
+ok   re-enumeration: 3 and 3
+ok   known bad: alternate 1 left by the core
+ok   known bad: image without the after-reset witness
+ok   known bad: witness latched nothing
+ok   known bad: alternate already 0 on entry of a run
+ok   known bad: one pass missing
+ok   known bad: control not zero
+ok   alternate 0 calls: all returned 0
+ok   known bad: a UMP call at alternate 0 returned nonzero
+ok   known bad: no call at alternate 0, or no counter
+ok   guard: one explicit environment
+ok   known bad: guard refuses no -e
+ok   known bad: guard refuses two -e
+ok   known bad: guard refuses nobuild
+ok   known bad: guard refuses link probe
+ok   known bad: guard refuses variable unset
+ok   known bad: core at another commit
+ok   known bad: core tree modified
+ok   core at the PR head and clean
+ok   midi2: ELF descriptors are consistent, 1 group(s)
+ok   midi2_serial: ELF descriptors are consistent, 1 group(s)
+ok   midi2_audio_serial: ELF descriptors are consistent, 1 group(s)
+ok   midi2_x4: ELF descriptors are consistent, 4 group(s)
+ok   midi2_x16: ELF descriptors are consistent, 16 group(s)
+ok   midi2 config480: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2 config12: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_serial config480: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_serial config12: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_audio_serial config480: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_audio_serial config12: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_x4 config480: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_x4 config12: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_x16 config480: ELF has MS header wTotalLength 7 on alternate 1
+ok   midi2_x16 config12: ELF has MS header wTotalLength 7 on alternate 1
+ok   known bad: truncated configuration is rejected
+ok   known bad: zero bLength is rejected
+ok   known bad: truncated block descriptor is rejected
+ok   redaction removes serial, port, host and path in any case
+0 failure(s)

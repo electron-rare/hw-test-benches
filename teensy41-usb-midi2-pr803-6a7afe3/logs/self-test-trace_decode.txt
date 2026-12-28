@@ -1,0 +1,36 @@
+ok   known good: exit 0 with several passes, notes and states interleaved
+ok   known good: the pass used is named, with the reason
+ok   rz: kind, no SET_INTERFACE, alternate 0 returned
+ok   rc normal: SET_INTERFACE 0 with its delay, alternate 0 returned
+ok   rc disagreement: no SET_INTERFACE, alternate 1 returned
+ok   value before the next detach kept, under its new name
+ok   time goes on across the micros() wrap
+ok   class request shown in hex
+ok   two sources carrying the same pass
+ok   early GET then SET 0 then probe GET: no disagreement
+ok   SET on another interface only: still none on the MIDI interface, listed apart
+ok   no GET at +10 s or later: said, the early one is not taken
+ok   threshold is shown
+ok   --only 2-3: those attachments, no record lines
+ok   records between detach and attach listed apart
+ok   known bad refused: empty capture -> ERROR unreadable capture: no complete trace pass (0 started)
+ok   known bad refused: empty trace -> ERROR the trace is empty
+ok   known bad refused: truncated pass -> ERROR unreadable capture: no complete trace pass (1 started)
+ok   known bad refused: cut line -> ERROR unreadable capture: last line is cut (no end of line)
+ok   known bad refused: garbled line -> ERROR unreadable capture: line 55: 'rx@1 30067d5'
+ok   known bad refused: foreign line -> ERROR unreadable capture: line 1: 'error 0 online Teensy MIDI devices'
+ok   known bad refused: one message missing -> ERROR unreadable capture: no complete trace pass (1 started)
+ok   known bad refused: records lost -> ERROR 7 records lost (buffer overwritten)
+ok   known bad refused: newer pass cut off -> ERROR a later pass with 25 records is incomplete, only 19 decoded
+ok   known bad refused: fewer attach records than reconnects -> ERROR 3 attach records but the sketch counts reconnects=4 (restart, lost records or a dump older than the last re-attach)
+ok   known bad refused: more attach records than reconnects -> ERROR 3 attach records but the sketch counts reconnects=0 (restart, lost records or a dump older than the last re-attach)
+ok   known bad refused: restart during the capture -> ERROR unreadable capture: "reconnects" went backwards: the board restarted during the capture
+ok   known bad refused: passes that disagree -> ERROR unreadable capture: two complete passes disagree on record 0: the board restarted during the capture
+ok   known bad refused: no build id -> ERROR unreadable capture: 0 build ids in the capture, need exactly one
+ok   known bad refused: no reconnects -> ERROR unreadable capture: no "reconnects" status in the capture
+ok   known bad refused: --only beyond the trace -> ['ERROR attachment 4 asked, the trace ends at 3']
+ok   known bad refused: halves of two records across passes -> ERROR unreadable capture: no complete trace pass (2 started)
+ok   known bad refused: stray word before a message -> ERROR unreadable capture: no complete trace pass (1 started)
+ok   damaged passes set aside, the intact one decoded with its own values
+ok   command line: nonzero exit on losses
+self-test passed

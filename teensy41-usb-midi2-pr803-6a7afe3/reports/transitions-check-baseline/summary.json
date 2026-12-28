@@ -1,0 +1,123 @@
+{
+ "head": [
+  "alternate 0 to 1, series started 2026-12-28T20:37:50Z",
+  "image: sha256 4f472c7b6efe4e5fcbe5e4a73b68ef024a65e04694d5f9e7997f42f165e27792",
+  "build id: BENCHID|midi2|6a7afe39|Dec 28 2026 21:28:22",
+  "order: baseline"
+ ],
+ "asked": 2,
+ "counts": {
+  "attempted": 2,
+  "confirmed": 2,
+  "clean": 2,
+  "bad": 0,
+  "inconclusive": 0,
+  "contaminated": 0,
+  "shifted": 0,
+  "unknown_messages": 0,
+  "silent_after_switch": 0,
+  "dropped": 0
+ },
+ "attempts": [
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 756,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 8126,
+    "dropped": 0,
+    "reconnects": 6,
+    "alt_at_reconfig": 0,
+    "vel_ok": 12,
+    "vel_bad": 0,
+    "arms": 2,
+    "rx_type_1": 6,
+    "rx_type_3": 22,
+    "rx_type_4": 32,
+    "rx_type_5": 1,
+    "rx_type_D": 1,
+    "rx_type_F": 14,
+    "build": "BENCHID|midi2|6a7afe39|Dec 28 2026 21:28:22"
+   },
+   "number": 1
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 756,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 9210,
+    "dropped": 0,
+    "reconnects": 7,
+    "alt_at_reconfig": 1,
+    "vel_ok": 14,
+    "vel_bad": 0,
+    "arms": 2,
+    "rx_type_1": 6,
+    "rx_type_3": 25,
+    "rx_type_4": 36,
+    "rx_type_5": 1,
+    "rx_type_D": 1,
+    "rx_type_F": 16,
+    "build": "BENCHID|midi2|6a7afe39|Dec 28 2026 21:28:22"
+   },
+   "number": 2
+  }
+ ]
+}

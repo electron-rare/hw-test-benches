@@ -1,0 +1,130 @@
+{
+ "head": [
+  "alternate 0 to 1, series started 2026-12-28T21:35:20Z",
+  "image: sha256 2bf9d6171811b88d69ab9a009781835610473d86512cae842796b534bbe753f3",
+  "build id: BENCHID|midi2|6a7afe39|Dec 28 2026 22:20:13 race",
+  "order: baseline"
+ ],
+ "asked": 2,
+ "counts": {
+  "attempted": 2,
+  "confirmed": 2,
+  "clean": 1,
+  "bad": 1,
+  "inconclusive": 0,
+  "contaminated": 1,
+  "shifted": 0,
+  "unknown_messages": 1,
+  "silent_after_switch": 0,
+  "dropped": 0
+ },
+ "attempts": [
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 56,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 572,
+    "dropped": 0,
+    "reconnects": 1,
+    "alt_at_reconfig": 1,
+    "primed": 131073,
+    "race": 2,
+    "later_requests": 0,
+    "vel_ok": 2,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 4,
+    "rx_type_F": 3,
+    "build": "BENCHID|midi2|6a7afe39|Dec 28 2026 22:20:13 race",
+    "rx_type_4": 4
+   },
+   "number": 1
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "bad",
+   "why": [
+    "MIDI 1.0 words after the switch",
+    "3 message(s) the sketch does not send"
+   ],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 116,
+   "first": {
+    "empty": false,
+    "midi1": true,
+    "shifted": false,
+    "unknown": [
+     "@2 643c9009",
+     "@2 643c9009",
+     "@2 643c9009"
+    ],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "643c9009",
+      "643c9009",
+      "643c9009",
+      "40903c00"
+     ]
+    },
+    "clean": false
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 1040,
+    "dropped": 0,
+    "reconnects": 2,
+    "alt_at_reconfig": 1,
+    "primed": 131328,
+    "race": 1,
+    "later_requests": 0,
+    "vel_ok": 4,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 7,
+    "rx_type_4": 8,
+    "rx_type_F": 5,
+    "build": "BENCHID|midi2|6a7afe39|Dec 28 2026 22:20:13 race"
+   },
+   "number": 2
+  }
+ ]
+}

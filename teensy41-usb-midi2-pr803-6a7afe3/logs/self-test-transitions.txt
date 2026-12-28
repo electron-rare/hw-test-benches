@@ -1,0 +1,39 @@
+ok   known good: two sources, clean
+ok   known bad: MIDI 1.0 words first, on one source
+ok   known bad: MIDI 1.0 words after a valid message
+ok   known bad: MIDI 1.0 SysEx start only
+ok   known bad: residual tail of a MIDI 1.0 SysEx is not clean
+ok   known bad: shifted stream
+ok   known bad: velocity altered
+ok   known bad: no note at all is not clean
+ok   known bad: empty capture
+ok   known good: confirmed switch
+ok   already at alternate 1: inconclusive
+ok   no answer before: inconclusive
+ok   switch not observed after: inconclusive
+ok   empty capture: inconclusive
+ok   no re-attach counted: inconclusive
+ok   no traffic at alternate 0: inconclusive
+ok   state missing: inconclusive
+ok   known bad: contaminated, even with no state left
+ok   known bad: shifted
+ok   known bad: contaminated, last GET_INTERFACE lost
+ok   known bad: first capture empty, second contaminated
+ok   known bad: unknown message in a later capture only
+ok   contaminated but already at alternate 1: not a switch
+ok   first "sent" of a capture, not the last
+ok   known bad: dropped message
+ok   known bad: no echo
+ok   known bad: velocity to the device
+ok   race: outcome as asked, no call count needed
+ok   known bad: race that did not take place
+ok   known bad: MIDI 1.0 note on cable 15
+ok   known good: notes of 16 groups
+ok   tally: attempts, not sources
+ok   tally: silence after a confirmed switch is counted apart
+ok   exit codes
+     baseline replay: 72 first listens after alternate 0, 72 with MIDI 1.0 words, 3 shifted
+ok   known bad (recorded): every baseline switch is contaminated
+ok   known good (recorded): 11 unshifted listens of midi2 at alternate 1 are clean
+ok   known good (recorded): 42 real switches of a sketch silent at alternate 0 are clean
+0 failure(s)

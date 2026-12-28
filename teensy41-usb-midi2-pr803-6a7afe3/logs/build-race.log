@@ -1,0 +1,34 @@
+********************************************************************************
+Obsolete PIO Core v6.1.19 is used (previous was 6.2.0)
+Please remove multiple PIO Cores from a system:
+https://docs.platformio.org/en/latest/core/installation/troubleshooting.html
+********************************************************************************
+Processing midi2 (build_flags: -DUSB_MIDI2; platform: teensy@6.0.0; board: teensy41; framework: arduino; extra_scripts: pre:scripts/use_pr_core.py, pre:scripts/upload_guard.py; upload_protocol: teensy-cli; build_unflags: -DUSB_SERIAL)
+--------------------------------------------------------------------------------
+PR core: .fw-overlay/cores/teensy4 -> ../cores-pr/teensy4
+bench targets: [], -e: []
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (6.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: 
+ - framework-arduinoteensy @ 1.162.0 (1.62) 
+ - tool-teensy @ 1.162.0 (1.62) 
+ - toolchain-gccarmnoneeabi-teensy @ 1.150201.0 (15.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+arm-none-eabi-g++ -o .pio/build/midi2/src/main.cpp.o -c -fno-exceptions -felide-constructors -fno-rtti -std=gnu++17 -Wno-error=narrowing -fpermissive -Wno-psabi -Wno-maybe-uninitialized -fno-threadsafe-statics -Wall -ffunction-sections -fdata-sections -mthumb -mcpu=cortex-m7 -nostdlib -mfloat-abi=hard -mfpu=fpv5-d16 -O2 -DBENCH_ENV=\"midi2\" -DBENCH_CORE_SHA=\"6a7afe39\" -DPLATFORMIO=60119 -D__IMXRT1062__ -DARDUINO_TEENSY41 -DUSB_MIDI2 -DARDUINO=10805 -DTEENSYDUINO=162 -DCORE_TEENSY -DF_CPU=600000000 -DLAYOUT_US_ENGLISH -Isrc -I.fw-overlay/cores/teensy4 src/main.cpp
+arm-none-eabi-g++ -o .pio/build/midi2/firmware.elf -T imxrt1062_t41.ld -Wl,--wrap=usb_midi_read_message -Wl,--wrap=usb_midi_configure -Wl,--wrap=usb_start_sof_interrupts -Wl,--wrap=usb_midi2_configure -Wl,--gc-sections,--relax,--no-warn-rwx-segments -mthumb -mcpu=cortex-m7 -Wl,--defsym=__rtc_localtime=1798492813 -mfloat-abi=hard -mfpu=fpv5-d16 -O2 .pio/build/midi2/src/main.cpp.o -L.fw-overlay/cores/teensy4 -L.pio/build/midi2 -Wl,--start-group .pio/build/midi2/libFrameworkArduino.a -larm_cortexM7lfsp_math -lm -lstdc++ -Wl,--end-group
+MethodWrapper(["checkprogsize"], [".pio/build/midi2/firmware.elf"])
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size .pio/build/midi2/firmware.elf
+arm-none-eabi-objcopy -O ihex -R .eeprom .pio/build/midi2/firmware.elf .pio/build/midi2/firmware.hex
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:42720, data:6240, headers:8380   free for files:8069124
+teensy_size:    RAM1: variables:8576, code:40168, padding:25368   free for local variables:450176
+teensy_size:    RAM2: variables:6304  free for malloc/new:517984
+========================= [SUCCESS] Took 0.59 seconds =========================

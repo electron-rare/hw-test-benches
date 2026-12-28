@@ -1,0 +1,4 @@
+2026-12-28 21:54:31 series: type=midi2 hex_sha256=ddf6c78ff57f68be11369bcecb870a310b7faa20d86ed201465742f2e49c2de5 runs=3 expect_start=0
+2026-12-28 21:57:46 run midi2-01: report=usb-midi2-after-20261228-215645.txt (exit 0); trace=trace-midi2-01.txt (exit 0); decoder=exit 0; ok, attachments 1..6 = passes 1..6; probe read 1(rz)=0 2(rc)=0 3(rz)=0 4(rc)=0 5(rz)=0 6(rc)=0
+2026-12-28 22:01:00 run midi2-02: report=usb-midi2-after-20261228-220000.txt (exit 0); trace=trace-midi2-02.txt (exit 0); decoder=exit 0; ok, attachments 7..12 = passes 1..6; probe read 7(rz)=0 8(rc)=0 9(rz)=0 10(rc)=0 11(rz)=0 12(rc)=0
+2026-12-28 22:04:14 run midi2-03: report=usb-midi2-after-20261228-220314.txt (exit 0); trace=trace-midi2-03.txt (exit 0); decoder=exit 0; ok, attachments 13..18 = passes 1..6; probe read 13(rz)=0 14(rc)=0 15(rz)=0 16(rc)=0 17(rz)=0 18(rc)=0

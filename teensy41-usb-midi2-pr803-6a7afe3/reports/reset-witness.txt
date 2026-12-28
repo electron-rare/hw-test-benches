@@ -1,0 +1,37 @@
+attach  1 rz  #37 SET_CONFIGURATION arrives with alt=0; next SETUP #38 SET_INTERFACE arrives with alt=0
+attach  2 rc  #68 SET_CONFIGURATION arrives with alt=1; next SETUP #69 SET_INTERFACE arrives with alt=0
+attach  3 rz  #99 SET_CONFIGURATION arrives with alt=0; next SETUP #100 SET_INTERFACE arrives with alt=0
+attach  4 rc  #130 SET_CONFIGURATION arrives with alt=1; next SETUP #131 SET_INTERFACE arrives with alt=0
+attach  5 rz  #161 SET_CONFIGURATION arrives with alt=0; next SETUP #162 SET_INTERFACE arrives with alt=0
+attach  6 rc  #192 SET_CONFIGURATION arrives with alt=1; next SETUP #193 SET_INTERFACE arrives with alt=0
+attach  7 rz  #225 SET_CONFIGURATION arrives with alt=0; next SETUP #226 SET_INTERFACE arrives with alt=0
+attach  8 rc  #256 SET_CONFIGURATION arrives with alt=1; next SETUP #257 SET_INTERFACE arrives with alt=0
+attach  9 rz  #287 SET_CONFIGURATION arrives with alt=0; next SETUP #288 SET_INTERFACE arrives with alt=0
+attach 10 rc  #318 SET_CONFIGURATION arrives with alt=1; next SETUP #319 SET_INTERFACE arrives with alt=0
+attach 11 rz  #349 SET_CONFIGURATION arrives with alt=0; next SETUP #350 SET_INTERFACE arrives with alt=0
+attach 12 rc  #380 SET_CONFIGURATION arrives with alt=1; next SETUP #381 SET_INTERFACE arrives with alt=0
+attach 13 rz  #413 SET_CONFIGURATION arrives with alt=0; next SETUP #414 SET_INTERFACE arrives with alt=0
+attach 14 rc  #444 SET_CONFIGURATION arrives with alt=1; next SETUP #445 SET_INTERFACE arrives with alt=0
+attach 15 rz  #475 SET_CONFIGURATION arrives with alt=0; next SETUP #476 SET_INTERFACE arrives with alt=0
+attach 16 rc  #506 SET_CONFIGURATION arrives with alt=1; next SETUP #507 SET_INTERFACE arrives with alt=0
+attach 17 rz  #537 SET_CONFIGURATION arrives with alt=0; next SETUP #538 SET_INTERFACE arrives with alt=0
+attach 18 rc  #568 SET_CONFIGURATION arrives with alt=1; next SETUP #569 SET_INTERFACE arrives with alt=0
+SETUP trace: alternate 0 right after SET_CONFIGURATION in 18 of 18
+attach  1 rz  in the interrupt: before={0} after={0}
+attach  2 rc  in the interrupt: before={1} after={0}
+attach  3 rz  in the interrupt: before={0} after={0}
+attach  4 rc  in the interrupt: before={1} after={0}
+attach  5 rz  in the interrupt: before={0} after={0}
+attach  6 rc  in the interrupt: before={1} after={0}
+attach  7 rz  in the interrupt: before={0} after={0}
+attach  8 rc  in the interrupt: before={1} after={0}
+attach  9 rz  in the interrupt: before={0} after={0}
+attach 10 rc  in the interrupt: before={1} after={0}
+attach 11 rz  in the interrupt: before={0} after={0}
+attach 12 rc  in the interrupt: before={1} after={0}
+attach 13 rz  in the interrupt: before={0} after={0}
+attach 14 rc  in the interrupt: before={1} after={0}
+attach 15 rz  in the interrupt: before={0} after={0}
+attach 16 rc  in the interrupt: before={1} after={0}
+attach 17 rz  in the interrupt: before={0} after={0}
+attach 18 rc  in the interrupt: before={1} after={0}

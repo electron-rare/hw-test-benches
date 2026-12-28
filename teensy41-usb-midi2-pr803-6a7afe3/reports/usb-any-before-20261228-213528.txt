@@ -1,0 +1,52 @@
+Teensy USB report 2026-12-28T20:35:28Z
+phase: before
+variant under test: none
+macOS 27.3
+
+== ioreg
+idVendor=0x16c0 idProduct=0x0483 bcdDevice=0x0280 speed=480000000 location=0x03140000 product='USB Serial'
+  interface 0 alt=0 endpoints=1 class=2 subclass=2 protocol=1
+  interface 1 alt=0 endpoints=2 class=10 subclass=0 protocol=0
+  interface 2 alt=0 endpoints=2 class=255 subclass=106 protocol=199
+  serial port /dev/cu.usbmodem<serial>
+
+== system_profiler SPUSBHostDataType
+
+              Connection Type: Removable
+              Manufacturer: Teensyduino
+              Serial Number: <serial>
+              Link Speed: 480 Mb/s
+              USB Vendor ID: 0x16c0
+              USB Product ID: 0x0483
+              USB Product Version: 0x0280
+
+
+== teensy_probe midi (exit 1)
+device offline=1 protocol=-1 location=0x00130000 entities=1 name="Teensy MIDI"
+  entity 0 name="Teensy MIDI"
+    source name="Teensy MIDI" protocol=1
+    destination name="Teensy MIDI" protocol=1
+device offline=1 protocol=-1 location=0x03110000 entities=2 name="Teensy MIDI 2.0"
+  entity 0 name="Main"
+    source name="Main" protocol=2
+    destination name="Main" protocol=2
+  entity 1 name="MIDI 2.0"
+    source name="MIDI 2.0" protocol=2
+    destination name="MIDI 2.0" protocol=2
+device offline=1 protocol=-1 location=0x03110000 entities=2 name="Teensy MIDI 2.0/Audio"
+  entity 0 name="Main"
+    source name="Main" protocol=2
+    destination name="Main" protocol=2
+  entity 1 name="MIDI 2.0"
+    source name="MIDI 2.0" protocol=2
+    destination name="MIDI 2.0" protocol=2
+device offline=1 protocol=-1 location=0x03110000 entities=2 name="Teensy MIDI 2.0"
+  entity 0 name="Main"
+    source name="Main" protocol=2
+    destination name="Main" protocol=2
+  entity 1 name="MIDI 2.0"
+    source name="MIDI 2.0" protocol=2
+    destination name="MIDI 2.0" protocol=2
+no online CoreMIDI device named Teensy
+
+verdict: information only

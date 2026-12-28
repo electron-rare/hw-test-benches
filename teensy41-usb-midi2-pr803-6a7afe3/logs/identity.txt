@@ -1,0 +1,16 @@
+2026-12-28T20:30:03Z
+bench base f3c1fa06c8bda4ce3b47831aa8e1feda3333ca0b
+core 6a7afe392d9bac9e3c7d0c27d83596548d9e4278 dirty=0
+PlatformIO Core, version 6.1.19
+ProductName:		macOS
+ProductVersion:		27.3
+BuildVersion:		26C62
+  "version": "1.162.0",
+df3e9b62d76f0ac7d5c5772aa7bb0a8cb878916906b761e1540979c712992f8f  bench/.pio/build/midi2_audio_serial/firmware.hex
+651c557bff546e3bc08ca898325f84eb6f9bafcb4946487e62f06fca35fc780a  bench/.pio/build/midi2_serial/firmware.hex
+1204ffbae75cfc589f5a276dd4988d3363d56dde5a3f5fba78df2585c7064934  bench/.pio/build/midi2_x16/firmware.hex
+51e7ce70630e160a9f67b151dcdeb04a3b20976266326cd146baf92aa851d783  bench/.pio/build/midi2_x4/firmware.hex
+4f472c7b6efe4e5fcbe5e4a73b68ef024a65e04694d5f9e7997f42f165e27792  bench/.pio/build/midi2/firmware.hex
+024643ad32cab419cf5c68361ef59fc9f907c4050b8a7b1758c4c6deb6a733da  bench/.pio/build/probe_usbmidi2_symbol/firmware.hex
+ddf6c78ff57f68be11369bcecb870a310b7faa20d86ed201465742f2e49c2de5  trace/.pio/build/midi2/firmware.hex
+2feac36232461480bfebc1c139b111fb371ab2779f649bc5f57cb6f952cf5abf  host/build/teensy_probe
