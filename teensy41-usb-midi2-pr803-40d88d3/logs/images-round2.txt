@@ -1,0 +1,5 @@
+a26ab8d4fdff26f77312b941a6cefe18232e5f856ffda2d5430fd9cbdd1c1a85  both/.pio/build/midi2_audio_serial/firmware.hex
+3df799ada795254e1a44f28e1b3c93172d4c0641da1cd8a13ecfe551d7b375a0  both/.pio/build/midi2_serial/firmware.hex
+f1b1923249016915c0ae8f40a6282876ef63cf126ba2d1f3b0e6498e3576b9e5  both/.pio/build/midi2_x16/firmware.hex
+01e61b2320127f60b645f5e32aa9b0fb09e1f117068a88633acac7c90c92e40c  both/.pio/build/midi2_x4/firmware.hex
+34f7abf46765cde191108a64ae0e16562ebf13016dadbbfdb89bea2290faf3c1  reset/.pio/build/midi2/firmware.hex

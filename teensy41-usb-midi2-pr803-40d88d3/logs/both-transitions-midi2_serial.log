@@ -1,0 +1,11 @@
+  1 rz clean        
+  2 rc clean        
+  3 rz clean        
+  4 rc clean        
+  5 rz clean        
+  6 rc clean        
+  7 rz clean        
+  8 rc clean        
+  9 rz clean        
+ 10 rc clean        
+{"attempted": 10, "confirmed": 10, "clean": 10, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}

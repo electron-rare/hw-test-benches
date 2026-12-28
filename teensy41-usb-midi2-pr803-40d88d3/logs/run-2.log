@@ -1,0 +1,41 @@
+c57de95fc55379e311a4ec3a97d75efa413f166bb5f606444f1efc027613fafd  control-6a7afe3/both/.pio/build/midi2/firmware.hex
+both-control-6a7afe3 1 exit=1 midi1_words=11 "dropped": 0 "midi1_sent_at_1": 16 "midi1_took_at_1": 5 "vel_ok": 2 
+    FAIL control, type 0x5 packet: log incomplete, or the words received differ from the words sent
+    RESULT traffic: observed - notes on the declared groups, both directions
+    RESULT flexdata: inconclusive - the control failed: log incomplete, or the words received differ from the words sent
+both-control-6a7afe3 2 exit=1 midi1_words=11 "dropped": 0 "midi1_sent_at_1": 36 "midi1_took_at_1": 13 "vel_ok": 2 
+    FAIL host notes echoed on exactly the declared groups: []
+    FAIL 16-bit velocity preserved to the device: ok +0 bad +0
+    FAIL control, type 0x5 packet: log incomplete, or the words received differ from the words sent
+    RESULT traffic: failed - notes on the declared groups, both directions
+    RESULT flexdata: inconclusive - the control failed: log incomplete, or the words received differ from the words sent
+both-control-6a7afe3 3 exit=1 midi1_words=10 "dropped": 0 "midi1_sent_at_1": 58 "midi1_took_at_1": 24 "vel_ok": 2 
+    FAIL host notes echoed on exactly the declared groups: []
+    FAIL 16-bit velocity preserved to the device: ok +0 bad +0
+    FAIL control, type 0x5 packet: log incomplete, or the words received differ from the words sent
+    RESULT traffic: failed - notes on the declared groups, both directions
+    RESULT flexdata: inconclusive - the control failed: log incomplete, or the words received differ from the words sent
+87ef55503b93f8483f1a8b8e8d8bfba189a0e0fb26aff3f8bbf1a4c41aea0b90  both/.pio/build/midi2/firmware.hex
+both-40d88d3 1 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 14 "midi1_took_at_1": 0 "vel_ok": 2 
+    RESULT traffic: observed - notes on the declared groups, both directions
+    RESULT flexdata: observed - type 0xD packet: read correctly
+both-40d88d3 2 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 40 "midi1_took_at_1": 0 "vel_ok": 4 
+    RESULT traffic: observed - notes on the declared groups, both directions
+    RESULT flexdata: observed - type 0xD packet: read correctly
+both-40d88d3 3 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 68 "midi1_took_at_1": 0 "vel_ok": 6 
+    RESULT traffic: observed - notes on the declared groups, both directions
+    RESULT flexdata: observed - type 0xD packet: read correctly
+both-40d88d3 4 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 94 "midi1_took_at_1": 0 "vel_ok": 8 
+    RESULT traffic: observed - notes on the declared groups, both directions
+    RESULT flexdata: observed - type 0xD packet: read correctly
+both-40d88d3 5 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 120 "midi1_took_at_1": 0 "vel_ok": 10 
+    RESULT traffic: observed - notes on the declared groups, both directions
+    RESULT flexdata: observed - type 0xD packet: read correctly
+  1 rz clean        
+  2 rc clean        
+  3 rz clean        
+  4 rc clean        
+  5 rz clean        
+{"attempted": 5, "confirmed": 5, "clean": 5, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+transitions exit=0
+RUN-2-DONE

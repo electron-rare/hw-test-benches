@@ -1,0 +1,7 @@
+2dac62b6ed5b4771ffcbf6069f6313c412704a41b7c39b001d77aa8986891adc  bench/.pio/build/midi2/firmware.hex
+a7973f91edd3382ed83d1601e8b8c2340417847c292bb8f38463d1a1415dd83f  race/.pio/build/midi2/firmware.hex
+265c9c23fb465776701302ba8615b9209bea45ec4c8cee0e3f346a4eb4a5834d  both/.pio/build/midi2/firmware.hex
+87ef55503b93f8483f1a8b8e8d8bfba189a0e0fb26aff3f8bbf1a4c41aea0b90  both/.pio/build/midi2/firmware.hex
+BENCHID|midi2|40d88d3c|Dec 28 2026 23:13:45 both
+c57de95fc55379e311a4ec3a97d75efa413f166bb5f606444f1efc027613fafd  control-6a7afe3/both/.pio/build/midi2/firmware.hex
+BENCHID|midi2|6a7afe39|Dec 28 2026 23:13:45 both

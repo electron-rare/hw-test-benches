@@ -1,0 +1,558 @@
+{
+ "head": [
+  "alternate 0 to 1, series started 2026-12-28T22:16:08Z",
+  "image: sha256 a7973f91edd3382ed83d1601e8b8c2340417847c292bb8f38463d1a1415dd83f",
+  "build id: BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race",
+  "order: baseline"
+ ],
+ "asked": 10,
+ "counts": {
+  "attempted": 10,
+  "confirmed": 10,
+  "clean": 5,
+  "bad": 5,
+  "inconclusive": 0,
+  "contaminated": 5,
+  "shifted": 0,
+  "unknown_messages": 5,
+  "silent_after_switch": 0,
+  "dropped": 0
+ },
+ "attempts": [
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 56,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 572,
+    "dropped": 0,
+    "reconnects": 1,
+    "alt_at_reconfig": 1,
+    "primed": 131073,
+    "race": 2,
+    "later_requests": 0,
+    "vel_ok": 2,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 3,
+    "rx_type_F": 2,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race",
+    "rx_type_4": 4
+   },
+   "number": 1
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "bad",
+   "why": [
+    "MIDI 1.0 words after the switch",
+    "3 message(s) the sketch does not send"
+   ],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": true,
+    "shifted": false,
+    "unknown": [
+     "@2 643c9009",
+     "@2 643c9009",
+     "@2 643c9009"
+    ],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "643c9009",
+      "643c9009",
+      "643c9009",
+      "40903c00"
+     ]
+    },
+    "clean": false
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 982,
+    "dropped": 0,
+    "reconnects": 2,
+    "alt_at_reconfig": 1,
+    "primed": 131328,
+    "race": 1,
+    "later_requests": 0,
+    "vel_ok": 4,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 6,
+    "rx_type_4": 8,
+    "rx_type_F": 4,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 2
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 1392,
+    "dropped": 0,
+    "reconnects": 3,
+    "alt_at_reconfig": 1,
+    "primed": 131073,
+    "race": 2,
+    "later_requests": 0,
+    "vel_ok": 6,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 8,
+    "rx_type_4": 12,
+    "rx_type_F": 5,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 3
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "bad",
+   "why": [
+    "MIDI 1.0 words after the switch",
+    "3 message(s) the sketch does not send"
+   ],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": true,
+    "shifted": false,
+    "unknown": [
+     "@2 643c9009",
+     "@2 643c9009",
+     "@2 643c9009"
+    ],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "643c9009",
+      "643c9009",
+      "643c9009",
+      "40903c00"
+     ]
+    },
+    "clean": false
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 1802,
+    "dropped": 0,
+    "reconnects": 4,
+    "alt_at_reconfig": 1,
+    "primed": 131328,
+    "race": 1,
+    "later_requests": 0,
+    "vel_ok": 8,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 11,
+    "rx_type_4": 16,
+    "rx_type_F": 7,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 4
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 2212,
+    "dropped": 0,
+    "reconnects": 5,
+    "alt_at_reconfig": 1,
+    "primed": 131073,
+    "race": 2,
+    "later_requests": 0,
+    "vel_ok": 10,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 14,
+    "rx_type_4": 20,
+    "rx_type_F": 9,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 5
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "bad",
+   "why": [
+    "MIDI 1.0 words after the switch",
+    "3 message(s) the sketch does not send"
+   ],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": true,
+    "shifted": false,
+    "unknown": [
+     "@2 643c9009",
+     "@2 643c9009",
+     "@2 643c9009"
+    ],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "643c9009",
+      "643c9009",
+      "643c9009",
+      "40903c00"
+     ]
+    },
+    "clean": false
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 2622,
+    "dropped": 0,
+    "reconnects": 6,
+    "alt_at_reconfig": 1,
+    "primed": 131328,
+    "race": 1,
+    "later_requests": 0,
+    "vel_ok": 12,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 17,
+    "rx_type_4": 24,
+    "rx_type_F": 11,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 6
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 3032,
+    "dropped": 0,
+    "reconnects": 7,
+    "alt_at_reconfig": 1,
+    "primed": 131073,
+    "race": 2,
+    "later_requests": 0,
+    "vel_ok": 14,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 20,
+    "rx_type_4": 28,
+    "rx_type_F": 13,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 7
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "bad",
+   "why": [
+    "MIDI 1.0 words after the switch",
+    "3 message(s) the sketch does not send"
+   ],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": true,
+    "shifted": false,
+    "unknown": [
+     "@2 643c9009",
+     "@2 643c9009",
+     "@2 643c9009"
+    ],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "643c9009",
+      "643c9009",
+      "643c9009",
+      "40903c00"
+     ]
+    },
+    "clean": false
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 3442,
+    "dropped": 0,
+    "reconnects": 8,
+    "alt_at_reconfig": 1,
+    "primed": 131328,
+    "race": 1,
+    "later_requests": 0,
+    "vel_ok": 16,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 23,
+    "rx_type_4": 32,
+    "rx_type_F": 15,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 8
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 3852,
+    "dropped": 0,
+    "reconnects": 9,
+    "alt_at_reconfig": 1,
+    "primed": 131073,
+    "race": 2,
+    "later_requests": 0,
+    "vel_ok": 18,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 26,
+    "rx_type_4": 36,
+    "rx_type_F": 17,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 9
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "bad",
+   "why": [
+    "MIDI 1.0 words after the switch",
+    "3 message(s) the sketch does not send"
+   ],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 58,
+   "first": {
+    "empty": false,
+    "midi1": true,
+    "shifted": false,
+    "unknown": [
+     "@2 643c9009",
+     "@2 643c9009",
+     "@2 643c9009"
+    ],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "643c9009",
+      "643c9009",
+      "643c9009",
+      "40903c00"
+     ]
+    },
+    "clean": false
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 4262,
+    "dropped": 0,
+    "reconnects": 10,
+    "alt_at_reconfig": 1,
+    "primed": 131328,
+    "race": 1,
+    "later_requests": 0,
+    "vel_ok": 20,
+    "vel_bad": 0,
+    "arms": 0,
+    "rx_type_3": 29,
+    "rx_type_4": 40,
+    "rx_type_F": 19,
+    "build": "BENCHID|midi2|40d88d3c|Dec 28 2026 23:10:44 race"
+   },
+   "number": 10
+  }
+ ]
+}

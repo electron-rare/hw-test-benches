@@ -1,0 +1,543 @@
+{
+ "head": [
+  "alternate 0 to 1, series started 2026-12-28T22:53:47Z",
+  "image: sha256 a26ab8d4fdff26f77312b941a6cefe18232e5f856ffda2d5430fd9cbdd1c1a85",
+  "build id: BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both",
+  "order: baseline"
+ ],
+ "asked": 10,
+ "counts": {
+  "attempted": 10,
+  "confirmed": 10,
+  "clean": 10,
+  "bad": 0,
+  "inconclusive": 0,
+  "contaminated": 0,
+  "shifted": 0,
+  "unknown_messages": 0,
+  "silent_after_switch": 0,
+  "dropped": 0
+ },
+ "attempts": [
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 5086,
+    "dropped": 0,
+    "reconnects": 1,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 100,
+    "vel_ok": 8,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 10,
+    "rx_type_4": 40,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 3,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 1
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1088,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 6,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 6518,
+    "dropped": 0,
+    "reconnects": 2,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 112,
+    "vel_ok": 10,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 12,
+    "rx_type_4": 44,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 4,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 2
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1156,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 8086,
+    "dropped": 0,
+    "reconnects": 3,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 128,
+    "vel_ok": 12,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 14,
+    "rx_type_4": 48,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 5,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 3
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 9450,
+    "dropped": 0,
+    "reconnects": 4,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 142,
+    "vel_ok": 14,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 17,
+    "rx_type_4": 52,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 7,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 4
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1088,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 6,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 10882,
+    "dropped": 0,
+    "reconnects": 5,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 154,
+    "vel_ok": 16,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 19,
+    "rx_type_4": 56,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 8,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 5
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 12246,
+    "dropped": 0,
+    "reconnects": 6,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 168,
+    "vel_ok": 18,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 22,
+    "rx_type_4": 60,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 10,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 6
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 13610,
+    "dropped": 0,
+    "reconnects": 7,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 182,
+    "vel_ok": 20,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 25,
+    "rx_type_4": 64,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 12,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 7
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 14974,
+    "dropped": 0,
+    "reconnects": 8,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 196,
+    "vel_ok": 22,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 28,
+    "rx_type_4": 68,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 14,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 8
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 16338,
+    "dropped": 0,
+    "reconnects": 9,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 212,
+    "vel_ok": 24,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 31,
+    "rx_type_4": 72,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 16,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 9
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 952,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 1,
+    "sent": 17702,
+    "dropped": 0,
+    "reconnects": 10,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 226,
+    "vel_ok": 26,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 34,
+    "rx_type_4": 76,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 18,
+    "build": "BENCHID|midi2_audio_serial|40d88d3c|Dec 28 2026 23:40:31 both"
+   },
+   "number": 10
+  }
+ ]
+}

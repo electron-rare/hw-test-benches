@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>IOObjectClass</key>
+		<string>IOUSBHostDevice</string>
+		<key>IORegistryEntryChildren</key>
+		<array>
+			<dict>
+				<key>IOObjectClass</key>
+				<string>IOUSBHostInterface</string>
+				<key>bAlternateSetting</key>
+				<integer>1</integer>
+				<key>bInterfaceClass</key>
+				<integer>1</integer>
+				<key>bInterfaceNumber</key>
+				<integer>0</integer>
+				<key>bInterfaceProtocol</key>
+				<integer>0</integer>
+				<key>bInterfaceSubClass</key>
+				<integer>3</integer>
+				<key>bNumEndpoints</key>
+				<integer>2</integer>
+			</dict>
+			<dict>
+				<key>IOObjectClass</key>
+				<string>IOUSBHostInterface</string>
+				<key>bAlternateSetting</key>
+				<integer>0</integer>
+				<key>bInterfaceClass</key>
+				<integer>3</integer>
+				<key>bInterfaceNumber</key>
+				<integer>1</integer>
+				<key>bInterfaceProtocol</key>
+				<integer>0</integer>
+				<key>bInterfaceSubClass</key>
+				<integer>0</integer>
+				<key>bNumEndpoints</key>
+				<integer>2</integer>
+			</dict>
+		</array>
+		<key>UsbLinkSpeed</key>
+		<integer>480000000</integer>
+		<key>bcdDevice</key>
+		<integer>544</integer>
+		<key>idProduct</key>
+		<integer>1157</integer>
+		<key>idVendor</key>
+		<integer>5824</integer>
+		<key>locationID</key>
+		<integer>1</integer>
+	</dict>
+</array>
+</plist>

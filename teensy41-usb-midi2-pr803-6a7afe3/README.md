@@ -44,8 +44,11 @@ write, 0 out of 5 (`rz`).
 The window is stretched, or it would hardly ever be hit: the sketch wraps
 `usb_start_sof_interrupts()`, which the core calls near the end of the write, and
 waits there for the switch. The core is not modified. This shows what happens,
-not how often. macOS sends SET_INTERFACE twice within 1 ms and the sketch waits
-for both; from reading the code, the second one would normally discard the words.
+not how often. When a program uses MIDI, macOS sends SET_INTERFACE twice, 0.3 to
+0.6 ms apart, and the sketch waits for both; from reading the code, the second one
+would normally discard the words. Just after the attach the two are 5 to 9 ms
+apart (17 times out of 18), so it may protect less there. The gaps come from
+`reports/reset-trace/trace-midi2-0*.summary.txt`.
 
 ## Build and run
 

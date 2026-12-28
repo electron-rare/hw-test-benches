@@ -27,7 +27,8 @@
 // the host has come back to it.
 //   command 52 43 (rc): the wait is inside the third write (the race)
 //   command 52 5A (rz): same words, the wait is after the third write (control)
-// macOS sends SET_INTERFACE 1 twice, less than 1 ms apart, and the second one
+// macOS sends SET_INTERFACE 1 twice (less than 1 ms apart when a program uses
+// MIDI, 5 to 9 ms apart just after the attach), and the second one
 // discards whatever the first one let through. So the wait ends SETTLE_MS after
 // the last request: the result is what a host sending it once would see.
 // Two readings of ENDPTSTAT tell, without the host, whether the endpoint holds

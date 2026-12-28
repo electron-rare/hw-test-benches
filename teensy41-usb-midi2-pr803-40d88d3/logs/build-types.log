@@ -1,0 +1,519 @@
+********************************************************************************
+Obsolete PIO Core v6.1.19 is used (previous was 6.2.0)
+Please remove multiple PIO Cores from a system:
+https://docs.platformio.org/en/latest/core/installation/troubleshooting.html
+********************************************************************************
+Processing midi2 (platform: teensy@6.0.0; board: teensy41; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+PR core: .fw-overlay/cores/teensy4 -> ../cores-pr/teensy4
+bench targets: [], -e: []
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (6.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: 
+ - framework-arduinoteensy @ 1.162.0 (1.62) 
+ - tool-teensy @ 1.162.0 (1.62) 
+ - toolchain-gccarmnoneeabi-teensy @ 1.150201.0 (15.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Linking .pio/build/midi2/firmware.elf
+Calculating size .pio/build/midi2/firmware.elf
+Checking size .pio/build/midi2/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+Building .pio/build/midi2/firmware.hex
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:42528, data:6240, headers:8572   free for files:8069124
+teensy_size:    RAM1: variables:8576, code:39976, padding:25560   free for local variables:450176
+teensy_size:    RAM2: variables:6304  free for malloc/new:517984
+========================= [SUCCESS] Took 0.33 seconds =========================
+
+Processing midi2_serial (platform: teensy@6.0.0; board: teensy41; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+PR core: .fw-overlay/cores/teensy4 -> ../cores-pr/teensy4
+bench targets: [], -e: []
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (6.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: 
+ - framework-arduinoteensy @ 1.162.0 (1.62) 
+ - tool-teensy @ 1.162.0 (1.62) 
+ - toolchain-gccarmnoneeabi-teensy @ 1.150201.0 (15.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling .pio/build/midi2_serial/src/main.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/AudioStream.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/CrashReport.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/DMAChannel.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/EventResponder.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial1.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial2.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial3.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial4.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial5.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial6.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial7.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/HardwareSerial8.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/IntervalTimer.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/MTP_Storage.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/MTP_Teensy.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/Time.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/analog.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/bootdata.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/clockspeed.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/debugprintf.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/delay.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/digital.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/eeprom.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/extmem.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/fuse.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/interrupt.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/keylayouts.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/libc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/main.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/memcpy-armv7m.S.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/memset.S.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/new.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/nonstd.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/pwm.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/rtc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent1.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent2.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent3.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent4.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent5.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent6.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent7.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEvent8.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEventUSB1.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/serialEventUSB2.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_alloc_valid.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_calloc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_free.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_hash.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_malloc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_malloc_stats.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_pool.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_realloc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_realloc_i.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_realloc_move.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_szalloc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_util.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/sm_zalloc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/startup.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/tempmon.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_audio.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_desc.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_flightsim.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_inst.cpp.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_joystick.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_keyboard.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_midi.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_midi2.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_mouse.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_mtp.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_rawhid.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_seremu.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_serial.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_serial2.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_serial3.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/usb_touch.c.o
+Compiling .pio/build/midi2_serial/FrameworkArduino/yield.cpp.o
+Archiving .pio/build/midi2_serial/libFrameworkArduino.a
+Indexing .pio/build/midi2_serial/libFrameworkArduino.a
+Linking .pio/build/midi2_serial/firmware.elf
+Calculating size .pio/build/midi2_serial/firmware.elf
+Checking size .pio/build/midi2_serial/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:43232, data:6312, headers:8820   free for files:8068100
+teensy_size:    RAM1: variables:8352, code:40680, padding:24856   free for local variables:450400
+teensy_size:    RAM2: variables:17600  free for malloc/new:506688
+Building .pio/build/midi2_serial/firmware.hex
+========================= [SUCCESS] Took 1.61 seconds =========================
+
+Processing midi2_audio_serial (platform: teensy@6.0.0; board: teensy41; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+PR core: .fw-overlay/cores/teensy4 -> ../cores-pr/teensy4
+bench targets: [], -e: []
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (6.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: 
+ - framework-arduinoteensy @ 1.162.0 (1.62) 
+ - tool-teensy @ 1.162.0 (1.62) 
+ - toolchain-gccarmnoneeabi-teensy @ 1.150201.0 (15.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling .pio/build/midi2_audio_serial/src/main.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/AudioStream.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/CrashReport.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/DMAChannel.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/EventResponder.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial1.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial2.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial3.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial4.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial5.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial6.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial7.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/HardwareSerial8.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/IntervalTimer.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/MTP_Storage.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/MTP_Teensy.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/Time.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/analog.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/bootdata.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/clockspeed.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/debugprintf.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/delay.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/digital.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/eeprom.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/extmem.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/fuse.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/interrupt.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/keylayouts.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/libc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/main.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/memcpy-armv7m.S.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/memset.S.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/new.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/nonstd.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/pwm.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/rtc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent1.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent2.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent3.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent4.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent5.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent6.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent7.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEvent8.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEventUSB1.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/serialEventUSB2.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_alloc_valid.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_calloc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_free.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_hash.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_malloc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_malloc_stats.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_pool.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_realloc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_realloc_i.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_realloc_move.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_szalloc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_util.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/sm_zalloc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/startup.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/tempmon.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_audio.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_desc.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_flightsim.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_inst.cpp.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_joystick.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_keyboard.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_midi.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_midi2.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_mouse.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_mtp.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_rawhid.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_seremu.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_serial.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_serial2.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_serial3.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/usb_touch.c.o
+Compiling .pio/build/midi2_audio_serial/FrameworkArduino/yield.cpp.o
+Archiving .pio/build/midi2_audio_serial/libFrameworkArduino.a
+Indexing .pio/build/midi2_audio_serial/libFrameworkArduino.a
+Linking .pio/build/midi2_audio_serial/firmware.elf
+Calculating size .pio/build/midi2_audio_serial/firmware.elf
+Checking size .pio/build/midi2_audio_serial/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:45924, data:6708, headers:8804   free for files:8065028
+teensy_size:    RAM1: variables:9280, code:43368, padding:22168   free for local variables:449472
+teensy_size:    RAM2: variables:18208  free for malloc/new:506080
+Building .pio/build/midi2_audio_serial/firmware.hex
+========================= [SUCCESS] Took 1.52 seconds =========================
+
+Processing midi2_x4 (platform: teensy@6.0.0; board: teensy41; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+PR core: .fw-overlay/cores/teensy4 -> ../cores-pr/teensy4
+bench targets: [], -e: []
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (6.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: 
+ - framework-arduinoteensy @ 1.162.0 (1.62) 
+ - tool-teensy @ 1.162.0 (1.62) 
+ - toolchain-gccarmnoneeabi-teensy @ 1.150201.0 (15.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling .pio/build/midi2_x4/src/main.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/AudioStream.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/CrashReport.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/DMAChannel.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/EventResponder.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial1.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial2.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial3.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial4.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial5.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial6.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial7.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/HardwareSerial8.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/IntervalTimer.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/MTP_Storage.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/MTP_Teensy.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/Time.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/analog.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/bootdata.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/clockspeed.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/debugprintf.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/delay.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/digital.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/eeprom.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/extmem.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/fuse.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/interrupt.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/keylayouts.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/libc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/main.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/memcpy-armv7m.S.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/memset.S.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/new.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/nonstd.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/pwm.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/rtc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent1.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent2.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent3.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent4.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent5.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent6.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent7.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEvent8.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEventUSB1.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/serialEventUSB2.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_alloc_valid.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_calloc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_free.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_hash.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_malloc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_malloc_stats.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_pool.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_realloc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_realloc_i.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_realloc_move.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_szalloc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_util.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/sm_zalloc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/startup.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/tempmon.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_audio.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_desc.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_flightsim.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_inst.cpp.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_joystick.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_keyboard.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_midi.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_midi2.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_mouse.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_mtp.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_rawhid.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_seremu.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_serial.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_serial2.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_serial3.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/usb_touch.c.o
+Compiling .pio/build/midi2_x4/FrameworkArduino/yield.cpp.o
+Archiving .pio/build/midi2_x4/libFrameworkArduino.a
+Indexing .pio/build/midi2_x4/libFrameworkArduino.a
+Linking .pio/build/midi2_x4/firmware.elf
+Calculating size .pio/build/midi2_x4/firmware.elf
+Checking size .pio/build/midi2_x4/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:42592, data:6496, headers:8252   free for files:8069124
+teensy_size:    RAM1: variables:8576, code:40040, padding:25496   free for local variables:450176
+teensy_size:    RAM2: variables:6432  free for malloc/new:517856
+Building .pio/build/midi2_x4/firmware.hex
+========================= [SUCCESS] Took 1.51 seconds =========================
+
+Processing midi2_x16 (platform: teensy@6.0.0; board: teensy41; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+PR core: .fw-overlay/cores/teensy4 -> ../cores-pr/teensy4
+bench targets: [], -e: []
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy41.html
+PLATFORM: Teensy (6.0.0) > Teensy 4.1
+HARDWARE: IMXRT1062 600MHz, 512KB RAM, 7.75MB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: 
+ - framework-arduinoteensy @ 1.162.0 (1.62) 
+ - tool-teensy @ 1.162.0 (1.62) 
+ - toolchain-gccarmnoneeabi-teensy @ 1.150201.0 (15.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Compiling .pio/build/midi2_x16/src/main.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/AudioStream.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/CrashReport.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/DMAChannel.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/EventResponder.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial1.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial2.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial3.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial4.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial5.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial6.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial7.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/HardwareSerial8.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/IPAddress.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/IntervalTimer.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/MTP_Storage.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/MTP_Teensy.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/Print.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/Stream.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/Time.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/Tone.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/WMath.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/WString.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/analog.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/bootdata.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/clockspeed.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/debugprintf.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/delay.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/digital.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/eeprom.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/extmem.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/fuse.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/interrupt.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/keylayouts.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/libc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/main.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/memcpy-armv7m.S.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/memset.S.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/new.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/nonstd.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/pwm.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/rtc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent1.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent2.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent3.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent4.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent5.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent6.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent7.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEvent8.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEventUSB1.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/serialEventUSB2.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_alloc_valid.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_calloc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_free.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_hash.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_malloc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_malloc_stats.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_pool.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_realloc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_realloc_i.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_realloc_move.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_szalloc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_util.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/sm_zalloc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/startup.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/tempmon.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_audio.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_desc.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_flightsim.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_inst.cpp.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_joystick.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_keyboard.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_midi.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_midi2.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_mouse.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_mtp.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_rawhid.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_seremu.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_serial.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_serial2.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_serial3.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/usb_touch.c.o
+Compiling .pio/build/midi2_x16/FrameworkArduino/yield.cpp.o
+Archiving .pio/build/midi2_x16/libFrameworkArduino.a
+Indexing .pio/build/midi2_x16/libFrameworkArduino.a
+Linking .pio/build/midi2_x16/firmware.elf
+Calculating size .pio/build/midi2_x16/firmware.elf
+Checking size .pio/build/midi2_x16/firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+teensy_size: Memory Usage on Teensy 4.1:
+teensy_size:   FLASH: code:42592, data:7468, headers:8304   free for files:8068100
+teensy_size:    RAM1: variables:8576, code:40040, padding:25496   free for local variables:450176
+teensy_size:    RAM2: variables:6816  free for malloc/new:517472
+Building .pio/build/midi2_x16/firmware.hex
+========================= [SUCCESS] Took 1.57 seconds =========================
+
+Environment         Status    Duration
+------------------  --------  ------------
+midi2               SUCCESS   00:00:00.331
+midi2_serial        SUCCESS   00:00:01.612
+midi2_audio_serial  SUCCESS   00:00:01.525
+midi2_x4            SUCCESS   00:00:01.510
+midi2_x16           SUCCESS   00:00:01.574
+========================= 5 succeeded in 00:00:06.552 =========================

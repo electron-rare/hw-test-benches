@@ -40,7 +40,8 @@ the three notes `643c9009` reach the host; the board's own endpoint state
 just after the write, nothing goes out.
 
 - The window is stretched on purpose: this says nothing about how often it happens.
-- macOS sends SET_INTERFACE 1 twice within 1 ms. The bench waits 20 ms after the
+- macOS sends SET_INTERFACE 1 twice: 0.27 to 0.55 ms apart when a program uses
+  MIDI, 5 to 9 ms apart just after the attach (17 of 18). The bench waits 20 ms after the
   last one. Without that, the second request would probably discard the words
   (code reading, not measured).
 - The other wait in the core, for a free buffer when the queue is full, was not tried.

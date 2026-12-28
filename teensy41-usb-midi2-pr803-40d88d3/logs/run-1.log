@@ -1,0 +1,34 @@
+2dac62b6ed5b4771ffcbf6069f6313c412704a41b7c39b001d77aa8986891adc  bench/.pio/build/midi2/firmware.hex
+traffic exit=0
+PASS MS header wTotalLength on alternate 1, read from the board: 7 (USB MIDI 2.0 Table 5-2: 7)
+RESULT traffic: observed - notes on the declared groups, both directions
+RESULT flexdata: observed - type 0xD packet: read correctly
+verdict: bench checks passed, see RESULT lines
+  1 rz clean        
+  2 rc clean        
+  3 rz clean        
+  4 rc clean        
+  5 rz clean        
+  6 rc clean        
+  7 rz clean        
+  8 rc clean        
+  9 rz clean        
+ 10 rc clean        
+{"attempted": 10, "confirmed": 10, "clean": 10, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+transitions exit=0
+a7973f91edd3382ed83d1601e8b8c2340417847c292bb8f38463d1a1415dd83f  race/.pio/build/midi2/firmware.hex
+  1 rz clean        
+  2 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  3 rz clean        
+  4 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  5 rz clean        
+  6 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  7 rz clean        
+  8 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+  9 rz clean        
+ 10 rc bad          MIDI 1.0 words after the switch; 3 message(s) the sketch does not send
+{"attempted": 10, "confirmed": 10, "clean": 5, "bad": 5, "inconclusive": 0, "contaminated": 5, "shifted": 0, "unknown_messages": 5, "silent_after_switch": 0, "dropped": 0}
+rc {"attempted": 5, "confirmed": 5, "clean": 0, "bad": 5, "inconclusive": 0, "contaminated": 5, "shifted": 0, "unknown_messages": 5, "silent_after_switch": 0, "dropped": 0}
+rz {"attempted": 5, "confirmed": 5, "clean": 5, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+race exit=1
+RUN-1-DONE

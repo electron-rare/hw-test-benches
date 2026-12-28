@@ -1,0 +1,31 @@
+34f7abf46765cde191108a64ae0e16562ebf13016dadbbfdb89bea2290faf3c1  reset/.pio/build/midi2/firmware.hex
+reset 1 exit=0
+    RESULT reenum: observed - alternate 1 on entry, 0 at the end of SET_CONFIGURATION, 3 of 3
+    RESULT alt0 io: observed - 156 UMP calls at alternate 0, half write() and half read(), all returned 0 (nothing was pending to read)
+reset 2 exit=0
+    RESULT reenum: observed - alternate 1 on entry, 0 at the end of SET_CONFIGURATION, 3 of 3
+    RESULT alt0 io: observed - 156 UMP calls at alternate 0, half write() and half read(), all returned 0 (nothing was pending to read)
+reset 3 exit=0
+    RESULT reenum: observed - alternate 1 on entry, 0 at the end of SET_CONFIGURATION, 3 of 3
+    RESULT alt0 io: observed - 154 UMP calls at alternate 0, half write() and half read(), all returned 0 (nothing was pending to read)
+3df799ada795254e1a44f28e1b3c93172d4c0641da1cd8a13ecfe551d7b375a0  both/.pio/build/midi2_serial/firmware.hex
+midi2_serial 1 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 16 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 2 read from the board: 7
+midi2_serial 2 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 44 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 4 read from the board: 7
+midi2_serial 3 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 70 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 6 read from the board: 7
+midi2_serial transitions exit=0 {"attempted": 10, "confirmed": 10, "clean": 10, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+a26ab8d4fdff26f77312b941a6cefe18232e5f856ffda2d5430fd9cbdd1c1a85  both/.pio/build/midi2_audio_serial/firmware.hex
+midi2_audio_serial 1 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 14 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 2 read from the board: 7
+midi2_audio_serial 2 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 42 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 4 read from the board: 7
+midi2_audio_serial 3 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 68 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 6 read from the board: 7
+midi2_audio_serial transitions exit=0 {"attempted": 10, "confirmed": 10, "clean": 10, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+01e61b2320127f60b645f5e32aa9b0fb09e1f117068a88633acac7c90c92e40c  both/.pio/build/midi2_x4/firmware.hex
+midi2_x4 1 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 14 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 8 read from the board: 7
+midi2_x4 2 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 42 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 16 read from the board: 7
+midi2_x4 3 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 68 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 24 read from the board: 7
+midi2_x4 transitions exit=0 {"attempted": 10, "confirmed": 10, "clean": 10, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+f1b1923249016915c0ae8f40a6282876ef63cf126ba2d1f3b0e6498e3576b9e5  both/.pio/build/midi2_x16/firmware.hex
+midi2_x16 1 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 14 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 32 read from the board: 7
+midi2_x16 2 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 42 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 64 read from the board: 7
+midi2_x16 3 exit=0 midi1_words=0 "dropped": 0 "midi1_sent_at_1": 68 "midi1_took_at_1": 0 "vel_bad": 0 "vel_ok": 96 read from the board: 7
+midi2_x16 transitions exit=0 {"attempted": 10, "confirmed": 10, "clean": 10, "bad": 0, "inconclusive": 0, "contaminated": 0, "shifted": 0, "unknown_messages": 0, "silent_after_switch": 0, "dropped": 0}
+RUN-3-DONE

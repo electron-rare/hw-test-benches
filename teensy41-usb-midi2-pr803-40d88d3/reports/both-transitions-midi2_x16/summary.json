@@ -1,0 +1,543 @@
+{
+ "head": [
+  "alternate 0 to 1, series started 2026-12-28T23:05:13Z",
+  "image: sha256 f1b1923249016915c0ae8f40a6282876ef63cf126ba2d1f3b0e6498e3576b9e5",
+  "build id: BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both",
+  "order: baseline"
+ ],
+ "asked": 10,
+ "counts": {
+  "attempted": 10,
+  "confirmed": 10,
+  "clean": 10,
+  "bad": 0,
+  "inconclusive": 0,
+  "contaminated": 0,
+  "shifted": 0,
+  "unknown_messages": 0,
+  "silent_after_switch": 0,
+  "dropped": 0
+ },
+ "attempts": [
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 7270,
+    "dropped": 0,
+    "reconnects": 1,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 102,
+    "vel_ok": 128,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 10,
+    "rx_type_4": 280,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 3,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 1
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 9214,
+    "dropped": 0,
+    "reconnects": 2,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 116,
+    "vel_ok": 160,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 13,
+    "rx_type_4": 344,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 5,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 2
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 11158,
+    "dropped": 0,
+    "reconnects": 3,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 130,
+    "vel_ok": 192,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 16,
+    "rx_type_4": 408,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 7,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 3
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1504,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 6,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 13196,
+    "dropped": 0,
+    "reconnects": 4,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 142,
+    "vel_ok": 224,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 18,
+    "rx_type_4": 472,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 8,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 4
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 15140,
+    "dropped": 0,
+    "reconnects": 5,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 156,
+    "vel_ok": 256,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 21,
+    "rx_type_4": 536,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 10,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 5
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 17084,
+    "dropped": 0,
+    "reconnects": 6,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 170,
+    "vel_ok": 288,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 24,
+    "rx_type_4": 600,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 12,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 6
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 19028,
+    "dropped": 0,
+    "reconnects": 7,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 184,
+    "vel_ok": 320,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 27,
+    "rx_type_4": 664,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 14,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 7
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 20972,
+    "dropped": 0,
+    "reconnects": 8,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 198,
+    "vel_ok": 352,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 30,
+    "rx_type_4": 728,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 16,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 8
+  },
+  {
+   "command": "rz",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 22916,
+    "dropped": 0,
+    "reconnects": 9,
+    "alt_at_reconfig": 0,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 212,
+    "vel_ok": 384,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 33,
+    "rx_type_4": 792,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 18,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 9
+  },
+  {
+   "command": "rc",
+   "order": "baseline",
+   "status": "clean",
+   "why": [],
+   "alt_before": 0,
+   "alt_after": 1,
+   "calls": 1316,
+   "first": {
+    "empty": false,
+    "midi1": false,
+    "shifted": false,
+    "unknown": [],
+    "notes": 8,
+    "first_words": {
+     "@1": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ],
+     "@2": [
+      "40903c00",
+      "c1230000",
+      "40803c00",
+      "00000000"
+     ]
+    },
+    "clean": true
+   },
+   "state": {
+    "alt": 1,
+    "groups": 16,
+    "sent": 24860,
+    "dropped": 0,
+    "reconnects": 10,
+    "alt_at_reconfig": 1,
+    "midi1_took_at_1": 0,
+    "midi1_sent_at_1": 226,
+    "vel_ok": 416,
+    "vel_bad": 0,
+    "arms": 6,
+    "rx_type_1": 18,
+    "rx_type_3": 36,
+    "rx_type_4": 856,
+    "rx_type_5": 3,
+    "rx_type_D": 3,
+    "rx_type_F": 20,
+    "build": "BENCHID|midi2_x16|40d88d3c|Dec 28 2026 23:40:34 both"
+   },
+   "number": 10
+  }
+ ]
+}
